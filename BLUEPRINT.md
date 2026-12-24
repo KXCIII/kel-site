@@ -915,10 +915,16 @@ _Plan details (free-tier limits) get re-checked at build start; plans change._
 - **Contact shown:** **email** (tap to email) and **phone** (tap to call). Kel asked what else is worth adding (see below).
 - **Budget field:** Kel asked for pros and cons first (no set budget yet beyond Fiverr work). See below.
 
-### ❓ Open (round 2)
+### ✅ Decided (round 2, 2026-12-23)
+- **Reply line added** to Let's Talk: _"I reply within one business day."_ (Kel liked it; wording final in Section 11.)
+- **No Fiverr link on the site** for now (Kel: no buyers there yet, so it wouldn't help). Kel may share the Fiverr profile so Claude can see the prices as a reference for later "starting at" pricing. _(The link sent was Fiverr's homepage, not the profile.)_
+- **Instagram:** Kel's account is personal and private, so a link would hit a "This account is private" wall. Claude recommends leaving it off until there's a public or work account.
+- Sketch updated: Let's Talk says "A 20-minute video call"; the footer reads Email · Phone.
+
+### ❓ Open (round 3)
 - Budget field: optional free-text "budget in mind?" vs none.
-- Extra contact options: Instagram, LinkedIn, Fiverr link, reply-time line.
-- Phone: personal number or a free second number (e.g. Google Voice) to keep the personal one private.
+- Phone: personal number or a free Google Voice number (Kel sets it up; not set up yet).
+- Instagram: leave off, or make a public/work account later.
 
 ---
 

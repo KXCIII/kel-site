@@ -989,7 +989,7 @@ Legend: 🔒 Kel's approved words · ✅ Kel approved in review · ✍️ Claude
 | **Campaigns** | "Ads, start to finish. Pick one." + cards | ✍️ intro · 🔒 card lines |
 | **Case studies** | PlayStation + Tayst write-ups, titles, lit lines | ✅ approved 2026-12-19 |
 | **The Fun** | "Quick ideas that keep the creative juices flowing." | ✍️ (from the old site's spirit) |
-| **The Fun pieces** | Dove write-up + lines · Taco Bell write-up · movie poster write-ups | 🔒 / ✅ (Dove credit open) |
+| **The Fun pieces** | Dove write-up + lines · Taco Bell write-up · movie poster write-ups | 🔒 / ✅ |
 | **About** | Headline "Who says you can't do it all?" · bio · languages | 🔒 headline + bio · ⬜ languages line · ⬜ rest of the page |
 | **Let's Talk** | "Book a call first; send an inquiry if you prefer. I reply within one business day." · tab lines · "Prefer email or a quick call?" | ✍️ (reply line ✅) |
 | **How I work** | Talk · Ideas · Make it work (+ one line each) | ✍️ |
@@ -1014,9 +1014,9 @@ Legend: 🔒 Kel's approved words · ✅ Kel approved in review · ✍️ Claude
 
 ### ✅ Round 2 (2026-12-23)
 - **Copywriting & Creative Concepts** (Kel's line, copy-edited: capital I, colon): _"This is where I bring words to life with the ideas to execute them: taglines, headlines, campaign concepts, ads that people actually remember."_
-- **Hosting / MC** (Kel's base line, copy-edited): _"Whether it's an event, a launch or a night out, I know how to bring a group together for a night to remember."_ Kel asked for help adding the fun and business side: three options offered; Kel picks.
+- **Hosting / MC** (Kel's base line, copy-edited): _"Whether it's an event, a launch or a night out, I know how to bring a group together for a night to remember."_ Kel picked **option B**, added: _"I keep the energy up and the run-of-show on track, so people remember the night and who threw it."_ ✍️→✅
 - **Content Creation, Writing:** current lines kept (Kel: "they are ok").
-- **Dove Promises** (from Kel's new PDF): Kel's write-up added in full ("mid bite" → "mid-bite"); the three new full-foil wrappers (1290 px) replace the old cut-outs; **the animation stays first** (Kel: don't remove it). Captions use each wrapper's line. _Open: credit (solo or with Aimee)._
+- **Dove Promises** (from Kel's new PDF): Kel's write-up added in full ("mid bite" → "mid-bite"); the three new full-foil wrappers (1290 px) replace the old cut-outs; **the animation stays first** (Kel: don't remove it). Captions use each wrapper's line. Credit: **Copywriter: Kelvin Attabuatsi · Creative Director: Aimee Hernandez** (Kel).
 - **Brand Voice:** install card shown again; not installed yet (installs happen on Kel's side).
 
 ---

@@ -197,7 +197,7 @@ MCP connectors link Claude to outside services (calendars, hosts, design tools).
 7. **Thumb test** (Kel does this): hand the site on a phone to someone new and say "book me from this". If their thumb doesn't go straight to the main button, that's the next fix.
 8. **Never invent unknowns.** Anything only Kel can answer (prices, contact details, client names, results) goes on a question list. It's never made up.
 9. **No secrets** (keys, passwords) in browser code or in the repository.
-10. **Save points.** The project is in git, backed up to Kel's **private** GitHub repository `KXCIII/kel-site` (set up 2026-12-23). Commit at every milestone (each section locked, plan approved, v1, polish, tests pass) and push to it. The repository stays **private**, and GitHub Pages stays **off** (go-live hold, §2c). Commits use Kel's GitHub no-reply email, never a personal one.
+10. **Save points.** The project is in git, on Kel's GitHub repository `KXCIII/kel-site` (set up 2026-12-23; **made public by Kel 2026-12-23** to share with other devs). Commit at every milestone (each section locked, plan approved, v1, polish, tests pass) and push to it. Because the repository is public, **never commit secrets, contact details or anything Kel hasn't approved for public view**. GitHub Pages stays **off** (go-live hold, §2c): a public repo is not a live site. Commits use Kel's GitHub no-reply email, never a personal one.
 
 ## 6. Review Checklist (run on every update)
 

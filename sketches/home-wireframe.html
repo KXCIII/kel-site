@@ -149,6 +149,10 @@
   .svc-detail .btn{padding:.45rem .95rem;font-size:.9rem;border:0;cursor:pointer;font:inherit;font-weight:600}
   .how-title{margin:2.6rem 0 1rem;font-size:1.35rem}
   .zoom[hidden]{display:none}
+  .nav-switch{position:fixed;left:50%;bottom:64px;transform:translateX(-50%);z-index:30;display:flex;gap:.35rem;align-items:center;flex-wrap:wrap;justify-content:center;max-width:calc(100% - 1rem);font-size:.78rem;color:var(--mid);background:rgba(255,255,255,.85);border:1px solid var(--line);border-radius:18px;padding:.35rem .5rem;backdrop-filter:blur(8px)}
+  .nav-switch a{color:var(--ink);text-decoration:none;font-weight:600;border:1px solid var(--line);border-radius:999px;padding:.2rem .6rem;background:#fff}
+  .nav-switch a[aria-current="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+  body:has(.panel.show) .nav-switch{display:none}
 
   /* ---------- The Fun: layout options (?fun=A|B|C|D) + one shared item view ---------- */
   .fun-switch{display:flex;gap:.35rem;align-items:center;flex-wrap:wrap;margin:0 0 1.2rem;font-size:.82rem;color:var(--soft)}
@@ -431,6 +435,8 @@
   ];
   const ANG=[-62,18,138,212];
 
+  const NAV=(new URLSearchParams(location.search).get('nav')||'C').toUpperCase(); // A direct · B peek on hover, click goes straight · C click shows options (current)
+  const canHover=matchMedia('(hover:hover)').matches;
   const web=document.getElementById('web'), svg=document.getElementById('lines'), center=document.getElementById('center'), panel=document.getElementById('panel'), prev=document.getElementById('preview');
   const isPhone=()=>innerWidth<=700, reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
   let openId=null, current=null, shift=0;
@@ -444,7 +450,11 @@
       a.addEventListener('click',()=>{hidePrev(); openTopic(o[1]);});
       a.addEventListener('mouseenter',e=>showPrev(o,e)); a.addEventListener('mousemove',movePrev); a.addEventListener('mouseleave',hidePrev);
       return a;});
-    el.querySelector('button').addEventListener('click',()=>{ if(current) openTopic(n.id); else toggle(n.id); });
+    el.querySelector('button').addEventListener('click',()=>{ if(current||NAV==='A'||NAV==='B') openTopic(n.id); else toggle(n.id); });
+    if(NAV==='B'&&canHover){ // desktop peek: options show while you hover the node or its options
+      let t=null; const on=()=>{ clearTimeout(t); if(!current&&openId!==n.id) toggle(n.id); }, off=()=>{ t=setTimeout(()=>{ if(openId===n.id) toggle(n.id); },260); };
+      [el,...n.optEls].forEach(x=>{ x.addEventListener('mouseenter',on); x.addEventListener('mouseleave',off); });
+    }
     [el,...n.optEls].forEach(x=>{x.addEventListener('mouseenter',()=>n.hover=true);x.addEventListener('mouseleave',()=>n.hover=false);});
   });
   function toggle(id){
@@ -590,7 +600,7 @@
   const fontParam=new URLSearchParams(location.search).get('font');
   const palParam=new URLSearchParams(location.search).get('palette');
   const lifeParam=new URLSearchParams(location.search).get('life');
-  const keepFont=()=>(new URLSearchParams(location.search).get('fun')?'&fun='+new URLSearchParams(location.search).get('fun'):'')+(fontParam?'&font='+fontParam:'')+(palParam?'&palette='+palParam:'')+(lifeParam?'&life='+lifeParam:''); const keepFontQ=()=>{const k=keepFont(); return k?'?'+k.slice(1):'';};
+  const keepFont=()=>(new URLSearchParams(location.search).get('nav')?'&nav='+new URLSearchParams(location.search).get('nav'):'')+(new URLSearchParams(location.search).get('fun')?'&fun='+new URLSearchParams(location.search).get('fun'):'')+(fontParam?'&font='+fontParam:'')+(palParam?'&palette='+palParam:'')+(lifeParam?'&life='+lifeParam:''); const keepFontQ=()=>{const k=keepFont(); return k?'?'+k.slice(1):'';};
   panel.addEventListener('click',e=>{const g=e.target.closest('[data-go]'); if(g) openTopic(g.dataset.go); if(e.target.closest('[data-close]')) closeTopic();});
   center.addEventListener('click',e=>{e.preventDefault(); if(current!=='about') openTopic('about');}); // photo always means About (Kel, 2026-12-23); "Kel" and Close go home
   document.querySelectorAll('nav a,.bar>.btn').forEach(a=>a.addEventListener('click',e=>{e.preventDefault(); const u=new URL(a.href); openTopic(u.searchParams.get('p')+(u.hash||''));
@@ -705,6 +715,12 @@
   function line(d,op,cls){ if(!THREADS||op<0.02) return; const p=document.createElementNS('http://www.w3.org/2000/svg','path'); p.setAttribute('d',d); p.setAttribute('stroke-opacity',op); if(cls)p.setAttribute('class',cls); svg.appendChild(p); }
   requestAnimationFrame(frame);
 
+  // Sketch only: compare how a node behaves when clicked (?nav=A|B|C)
+  if(new URLSearchParams(location.search).get('nav')){
+    const bar=document.createElement('div'); bar.className='nav-switch';
+    bar.innerHTML='Sketch only, compare: '+[['A','Straight to the page'],['B','Peek on hover, click goes in'],['C','Click shows options (now)']].map(([k,l])=>{const u=new URL(location.href); u.searchParams.set('nav',k); u.searchParams.delete('p'); u.hash=''; return `<a href="${u.pathname+u.search}" aria-current="${k===NAV}">${k}. ${l}</a>`;}).join('');
+    document.body.appendChild(bar);
+  }
   // Arriving on a shared link (?p=tayst) opens that topic straight away
   (function(){const p=new URLSearchParams(location.search).get('p'); if(p) openTopic(p+(location.hash||''),true);})();
 
@@ -712,7 +728,7 @@
   (function(){
     let touched=false; ['pointerdown','keydown','wheel','touchstart'].forEach(e=>addEventListener(e,()=>touched=true,{once:true,passive:true}));
     let seen=false; try{seen=localStorage.getItem('kel-hint-seen')==='1';}catch(e){}
-    if((seen && !location.search.includes('hint')) || current) return;
+    if((seen && !location.search.includes('hint')) || current || NAV==='A' || (NAV==='B'&&!canHover)) return;
     setTimeout(()=>{ if(touched||openId||current) return; toggle('services'); setTimeout(()=>{ if(openId==='services') toggle('services'); },2000);
       try{localStorage.setItem('kel-hint-seen','1');}catch(e){} },1650); // the last beat of the wake-up, not a second moment
   })();

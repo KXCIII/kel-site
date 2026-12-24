@@ -52,7 +52,7 @@ _Everything still to review, finish, or revisit, sorted by section. Checked at t
 | **4. Site map** | Book-a-call level: revisit A vs. B vs. middle ground | To revisit | End review |
 | **10. Functionality** | Business email: Gmail as is / forward from the name domain / buy workwithktoday.com; phone: Google Voice or personal | Kel's call | Before build |
 | **10. Functionality** | Kel sets up Calendly (free): one 20-min video intro call; Claude embeds it at build | To complete | Before build |
-| **14. Hosting** | Cloudflare account (Kel creates it; Claude guides): host the site on Pages and switch on Web Analytics | Go-live | Go-live |
+| **14. Hosting** | Cloudflare account (Kel creates it; Claude guides): host the site on Pages and switch on Web Analytics. **At go-live, Claude writes a setup brief (PDF) Kel can hand to another agent** (Kel asked 2026-12-23; tabled because nothing exists to set up yet) | Go-live | Go-live |
 | **14. Hosting** | Form service: email delivery, file uploads or a share-a-link field, spam protection | Decide at go-live review | Go-live |
 | **12. Mobile & Accessibility** | ~~Sticky ‹ Back / Close float over the text when you scroll~~ ✅ 2026-12-23: frosted strip added | Polish | Done |
 | **5. Interface** | ~~**Node click on Home**~~ ✅ 2026-12-23: **A, straight to the page** (Kel: "perfect"), plus a **‹ Back** button on every page | Kel's call | Done |

@@ -153,7 +153,7 @@ MCP connectors link Claude to outside services (calendars, hosts, design tools).
   - **First visit:** Services opens by itself once (~1.5 s), closes ~2.5 s later; skipped if the visitor acts first.
   - **The name "Kel" is not in the center**; it stays top-left in the header as "Kel · Multicreative Artist".
   - **Topics open in place:** clicking an option opens its panel on the Home screen; the photo shrinks to the top-left and the four nodes float up into **one row at the top** beside it _(changed 2026-12-19: no bottom dock)_.
-  - **Sections appear once:** the nucleus is the menu. No separate menu in the header (only "Kel · Multicreative Artist" and Book a call). Close / photo / wordmark / Esc / browser back return to the nucleus. Every topic keeps its own address (`?p=…`).
+  - **Sections appear once:** the nucleus is the menu. No separate menu in the header (only "Kel · Multicreative Artist" and Book a call). **The photo always opens About** (from Home and from inside any topic; Kel, 2026-12-23). Close / the "Kel" wordmark / Esc / browser back return to the nucleus. Every topic keeps its own address (`?p=…`).
   - **Each topic shows only itself:** its content, the next item in the same topic, a small Book a call.
   - **Click any picture to expand it** (full screen, caption, n of N; arrows/swipe/keys move through the topic; Close/Esc/tap outside returns to the same spot).
   - **Services is an offer page:** one-line intro · **split view** (services listed left; the selected one's what it is, proof, who it's for, what you get, Book a call about this on the right; chips on phones; click-only, swaps in place) · How I work (Talk → Ideas → Make it work) · closing Book a call.

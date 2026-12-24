@@ -464,7 +464,7 @@
   const lifeParam=new URLSearchParams(location.search).get('life');
   const keepFont=()=>(fontParam?'&font='+fontParam:'')+(palParam?'&palette='+palParam:'')+(lifeParam?'&life='+lifeParam:''); const keepFontQ=()=>{const k=keepFont(); return k?'?'+k.slice(1):'';};
   panel.addEventListener('click',e=>{const g=e.target.closest('[data-go]'); if(g) openTopic(g.dataset.go); if(e.target.closest('[data-close]')) closeTopic();});
-  center.addEventListener('click',e=>{e.preventDefault(); if(current) closeTopic(); else openTopic('about');}); // photo: About from the nucleus; back to the nucleus from a topic
+  center.addEventListener('click',e=>{e.preventDefault(); if(current!=='about') openTopic('about');}); // photo always means About (Kel, 2026-12-23); "Kel" and Close go home
   document.querySelectorAll('nav a,.bar>.btn').forEach(a=>a.addEventListener('click',e=>{e.preventDefault(); const u=new URL(a.href); openTopic(u.searchParams.get('p')+(u.hash||''));
     document.getElementById('menu').classList.remove('open');}));
   document.querySelector('[data-home]').addEventListener('click',e=>{e.preventDefault(); closeTopic();});

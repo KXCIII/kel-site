@@ -1022,7 +1022,7 @@ Legend: 🔒 Kel's approved words · ✅ Kel approved in review · ✍️ Claude
 ### ✅ Round 3 (2026-12-23)
 - **Hosting / MC** now includes shows (Kel): _"Whether it's an event, a launch, a show or a night out, I know how to bring a group together for a night to remember."_ The add-on line (A/B/C) is still Kel's pick; option B was applied by a mis-click and undone.
 - **Dove credit** (Kel): _Copywriter: Kelvin Attabuatsi · Editing & Creative Direction: Aimee Hernandez_ (Kel said "Edit/Creative direction").
-- **About = Kel's original write-up** (from the old site), Kel's words with light punctuation only (comma after "Kelvin", space after "…", comma after "one another"). Last line set in bold. **This replaces the Section 1 "Version B" bio on About, on purpose (Kel, 2026-12-23).** Version B stays on file in Section 1.
+- **About = Kel's original write-up** (from the old site), Kel's words with light punctuation only (comma after "Kelvin", space after "…", comma after "one another"). Last line set in bold. _2026-12-24: "Hey!" removed; now opens "I'm Kelvin (Kel) Attabuatsi, and I believe…" (Kel). Open: a hosting add-on in the "So if you're looking for…" sentence; where On the Mic moves; Dove credit wording for Aimee._ **This replaces the Section 1 "Version B" bio on About, on purpose (Kel, 2026-12-23).** Version B stays on file in Section 1.
 
 ---
 

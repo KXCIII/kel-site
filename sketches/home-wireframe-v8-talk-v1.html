@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kel · Home wireframe v7</title>
+<style>
+  /* WIREFRAME v7: topics open in place (the nucleus becomes a dock) + hover previews. Greys only; real fonts via ?font=E. */
+  :root{--ink:#222;--mid:#6b6b6b;--soft:#9a9a9a;--line:#c9c9c9;--fill:#ececec;--paper:#fafafa;--action:#222}
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--paper);line-height:1.5;display:flex;flex-direction:column}
+  a{color:inherit}
+  :focus-visible{outline:2px dashed var(--ink);outline-offset:4px}
+  .note{background:#fff3c4;color:#5a4a00;font-size:.85rem;text-align:center;padding:.4rem 1rem}
+
+  header{position:relative;z-index:20;border-bottom:1px solid var(--line)}
+  .bar{max-width:1180px;margin:auto;display:flex;align-items:center;gap:1.5rem;padding:.8rem 1.25rem}
+  .mark{font-weight:700;text-decoration:none;font-size:1.1rem}
+  .mark small{font-weight:400;color:var(--mid);margin-left:.4rem}
+  nav{margin-left:auto;display:flex;gap:1.25rem}
+  nav a{text-decoration:none;color:var(--mid)}
+  nav a:hover{color:var(--ink)}
+  .btn{display:inline-block;border:1.5px solid var(--action);border-radius:999px;padding:.55rem 1.1rem;text-decoration:none;font-weight:600;background:var(--action);color:#fff;white-space:nowrap}
+  .menu-toggle{display:none;margin-left:auto;background:none;border:1.5px solid var(--line);border-radius:999px;padding:.45rem .9rem;font:inherit}
+
+  main{flex:1;display:flex}
+  .web{position:relative;flex:1;min-height:560px;overflow:hidden}
+  .web svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+  .web path{fill:none;stroke:var(--ink);stroke-width:1.5}
+  .web path.optline{stroke-dasharray:3 4;stroke-width:1}
+  .center{position:absolute;transform:translate(-50%,-50%);text-align:center;text-decoration:none;z-index:6}
+  .photo{width:170px;height:170px;margin:auto;border-radius:50%;background:var(--fill);border:1.5px dashed var(--soft);display:grid;place-items:center;color:var(--mid);font-size:.8rem;transition:width .45s,height .45s,font-size .45s}
+  .center small{display:table;margin:auto;color:var(--mid);font-size:.8rem;background:var(--paper);padding:0 .4rem;transition:opacity .3s}
+  .node{position:absolute;transform:translate(-50%,-50%);z-index:6;text-align:center}
+  .node>button{font:inherit;font-weight:600;cursor:pointer;white-space:nowrap;background:var(--paper);color:var(--ink);border:1.5px solid var(--ink);border-radius:999px;padding:.55rem 1.1rem;transition:padding .4s,font-size .4s}
+  .node.action>button{background:var(--action);color:#fff}
+  .node.open>button,.node.current>button{box-shadow:0 0 0 6px rgba(0,0,0,.07)}
+  .node .hint{display:block;font-size:.8rem;color:var(--mid);margin-top:.3rem;white-space:nowrap;transition:opacity .3s}
+  .opt{position:absolute;transform:translate(-50%,-50%) scale(.85);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:7;
+       font:inherit;font-size:.85rem;cursor:pointer;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem;white-space:nowrap;color:var(--ink)}
+  .opt.show{opacity:1;transform:translate(-50%,-50%) scale(1);pointer-events:auto}
+  .opt:hover{border-color:var(--ink)}
+
+  /* Docked: a topic is open in place. Photo small top-left, nodes in a row at the bottom */
+  .web.docked .photo{width:56px;height:56px;font-size:0}
+  .web.docked .center small,.web.docked .node .hint{opacity:0}
+  .web.docked .node>button{padding:.4rem .9rem;font-size:.9rem}
+  .panel{position:absolute;left:50%;transform:translate(-50%,16px);top:86px;bottom:74px;width:min(820px,calc(100% - 2rem));overflow:auto;z-index:5;
+         background:#fff;border:1px solid var(--line);border-radius:26px;padding:2rem 2.2rem 2.5rem;opacity:0;pointer-events:none;transition:opacity .35s,transform .35s}
+  .panel.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+  .panel .back{position:sticky;top:0;float:left;z-index:2;font:inherit;font-weight:600;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:.3rem .85rem;cursor:pointer;color:var(--ink)}
+  .panel .back:hover,.panel .close:hover{border-color:var(--ink)}
+  .panel .back~h1{clear:both;padding-top:.6rem}
+  .panel .close{position:sticky;top:0;float:right;font:inherit;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:.3rem .8rem;cursor:pointer}
+  .panel h1{font-size:clamp(1.9rem,4.5vw,3rem);line-height:1.05;margin:.2rem 0 .4rem}
+  .panel .meta{color:var(--soft);font-size:.88rem;margin:0 0 1rem}
+  .panel .lede{color:var(--mid);max-width:60ch;margin:0 0 1.6rem}
+  .panel .block{padding:1.3rem 0;border-top:1px solid var(--line);scroll-margin-top:3rem}
+  .panel .block h2{margin:0 0 .25rem;font-size:1.25rem}
+  .panel .block p{margin:0;color:var(--mid);max-width:60ch}
+  .panel .img{background:var(--fill);border-radius:18px;aspect-ratio:16/9;display:grid;place-items:center;color:var(--mid);font-size:.85rem;overflow:hidden;margin-bottom:.4rem}
+  .panel .img img{width:100%;height:100%;object-fit:cover}
+  .panel .cap{font-size:.85rem;color:var(--soft)}
+  .panel .soft{margin:2rem 0 0;padding-top:1.2rem;border-top:1px solid var(--line);color:var(--mid)}
+  .panel .soft .linkish{font-weight:600;color:var(--ink)}
+  body.on-talk .bar>.btn{visibility:hidden} /* on Let's Talk you're already there */
+  .panel .end{margin-top:2rem;padding-top:1.4rem;border-top:1px solid var(--line);display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+  .panel .end .btn{margin-left:auto;padding:.4rem .9rem;font-size:.9rem}
+  .panel .linkish{font:inherit;background:none;border:0;padding:0;text-decoration:underline;cursor:pointer;color:var(--ink)}
+
+  /* Hover preview (desktop): a card that floats up next to the cursor */
+  .preview{position:fixed;z-index:30;width:260px;pointer-events:none;background:#fff;border:1px solid var(--line);border-radius:16px;padding:.5rem;
+           box-shadow:0 18px 40px -18px rgba(0,0,0,.35);opacity:0;transform:translate(-50%,-50%) rotate(-3deg) scale(.9);transition:opacity .2s,transform .2s}
+  .preview.show{opacity:1;transform:translate(-50%,-50%) rotate(-3deg) scale(1)}
+  .preview img{width:100%;display:block;border-radius:11px;aspect-ratio:4/3;object-fit:cover;background:var(--fill)}
+  .preview p{margin:.45rem .3rem .2rem;font-size:.85rem}
+  .preview.textonly{width:220px}
+
+  /* Case studies: facts row, then the story in short sections, the work, and the rest of the story */
+  .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin:.6rem 0 1.6rem;padding:1rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .facts dt{font-size:.78rem;color:var(--soft)}
+  .facts dd{margin:.15rem 0 0;font-size:.92rem}
+  .story{max-width:62ch;margin:0 0 1.5rem}
+  .story h2{font-size:1.15rem;margin:0 0 .35rem}
+  .story p{margin:0;color:var(--mid);line-height:1.65}
+  .story q{display:block;quotes:none;font-style:normal;color:var(--ink);border-left:2px solid var(--ink);padding-left:1rem}
+  .work-title{font-size:1.15rem;margin:2rem 0 .2rem}
+  @media (max-width:700px){ .facts{grid-template-columns:1fr 1fr} }
+  /* Campaigns: two big visual cards */
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:.4rem}
+  .card{font:inherit;text-align:left;cursor:pointer;background:rgba(255,255,255,.6);border:1px solid rgba(255,255,255,.9);border-radius:20px;padding:.7rem .7rem 1rem;color:var(--ink);
+        box-shadow:0 22px 44px -28px rgba(20,21,26,.45);transition:transform .25s,box-shadow .25s}
+  .card:hover{transform:translateY(-3px);box-shadow:0 28px 50px -26px rgba(112,82,245,.5)}
+  .card img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px;display:block}
+  .card-t{display:block;font-weight:600;font-size:1.15rem;margin:.7rem .2rem 0}
+  .card-m{display:block;font-size:.82rem;color:var(--soft);margin:.1rem .2rem}
+  .card-l{display:block;font-size:.92rem;color:var(--mid);margin:.3rem .2rem 0}
+  @media (max-width:700px){ .cards{grid-template-columns:1fr} }
+  /* Section 9: gentle float-in (no snapping) */
+  .panel .fl{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+  .panel .fl.in{opacity:1;transform:none}
+  /* the lit line: words go from soft to ink as you reach them */
+  .litline .w{color:color-mix(in srgb,var(--ink) 28%,transparent);transition:color .35s}
+  .litline .w.on{color:var(--ink)}
+  /* The work: a swipeable carousel */
+  .carousel{margin:.4rem 0 1.8rem}
+  .track{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:.4rem .2rem 1rem;scrollbar-width:none}
+  .track::-webkit-scrollbar{display:none}
+  .slide{flex:none;scroll-snap-align:start;margin:0;max-width:85%}
+  .slide .zoom{background:transparent;padding:0;border:0;cursor:zoom-in;display:block}
+  .slide img,.slide video{display:block;height:min(340px,46vh);width:auto;max-width:100%;object-fit:contain;border-radius:14px;box-shadow:0 22px 44px -26px rgba(20,21,26,.45)}
+  .slide figcaption{font-size:.82rem;color:var(--soft);margin-top:.5rem;max-width:40ch}
+  .car-nav{display:flex;align-items:center;gap:.8rem;justify-content:flex-end}
+  .car-nav button{font:inherit;width:2.4rem;height:2.4rem;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.7);cursor:pointer;font-size:1.3rem;line-height:1}
+  .car-count{font-size:.85rem;color:var(--soft);min-width:3.5em;text-align:center}
+  @media (max-width:700px){ .slide img,.slide video{height:220px} .car-nav{justify-content:center} }
+  @media (prefers-reduced-motion:reduce){ .panel .fl{opacity:1;transform:none;transition:none} }
+  /* Images: shown at their real size or smaller, never stretched */
+  .panel .img{aspect-ratio:auto;min-height:120px;padding:0;border:0;width:100%;cursor:zoom-in;display:flex;align-items:center;justify-content:center;background:var(--fill)}
+  .panel .img img,.panel .img video{width:auto;max-width:100%;height:auto;max-height:70vh;object-fit:contain;display:block}
+  .panel .ph{color:var(--soft);font-size:.8rem}
+  /* Services */
+  .svc{border-top:1px solid var(--line)}
+  .svc summary{list-style:none;display:flex;align-items:center;gap:1rem;padding:1.1rem 0;cursor:pointer}
+  .svc summary::-webkit-details-marker{display:none}
+  .svc-name{font-size:clamp(1.15rem,2.6vw,1.5rem);font-weight:600}
+  .svc-plus{margin-left:auto;font-size:1.4rem;color:var(--mid);transition:transform .25s}
+  .svc[open] .svc-plus{transform:rotate(45deg)}
+  .svc-body{display:grid;grid-template-columns:1.2fr 1fr;gap:1.6rem;padding:0 0 1.4rem}
+  .svc-text p{margin:0 0 .6rem;color:var(--mid)}
+  .svc-text h3{margin:.8rem 0 .15rem;font-size:.95rem}
+  .svc-text .btn{margin-top:.8rem;padding:.45rem .95rem;font-size:.9rem;border:0;cursor:pointer;font:inherit;font-weight:600}
+  .svc-proof{margin:0}
+  .svc-proof .proof{display:block;width:100%;padding:0;border:0;border-radius:16px;overflow:hidden;background:var(--fill);cursor:pointer}
+  .svc-proof img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+  .svc-proof figcaption{font-size:.82rem;color:var(--soft);margin-top:.35rem}
+  .svc-proof.empty .proof{aspect-ratio:16/9;max-height:210px;display:grid;place-items:center;color:var(--soft);font-size:.85rem;cursor:default}
+  .svc-split{display:grid;grid-template-columns:minmax(200px,0.85fr) 1.4fr;gap:2rem;margin-top:.5rem;align-items:start}
+  .svc-list{display:flex;flex-direction:column;border-top:1px solid var(--line);position:sticky;top:3rem}
+  .svc-tab{font:inherit;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:1rem .2rem;font-size:1.05rem;font-weight:600;color:var(--mid);cursor:pointer;transition:color .2s,padding .2s}
+  .svc-tab[aria-selected="true"]{color:var(--ink);padding-left:.8rem;box-shadow:inset 3px 0 0 var(--ink)}
+  .svc-tab:hover{color:var(--ink)}
+  .svc-detail{min-height:420px;transition:opacity .14s}
+  .svc-detail.swap{opacity:0}
+  .svc-detail h2{margin:0 0 .4rem;font-size:1.4rem}
+  .svc-detail .svc-proof img{aspect-ratio:16/9;max-height:210px} /* proof stays modest so the details are visible without scrolling */
+  .svc-what{margin:0 0 1rem;color:var(--mid);max-width:52ch}
+  .svc-detail dl{margin:1rem 0 1rem}
+  .svc-detail dt{font-weight:600;font-size:.95rem;margin-top:.6rem}
+  .svc-detail dd{margin:.1rem 0 0;color:var(--mid)}
+  .svc-detail .btn{padding:.45rem .95rem;font-size:.9rem;border:0;cursor:pointer;font:inherit;font-weight:600}
+  .how-title{margin:2.6rem 0 1rem;font-size:1.35rem}
+  .zoom[hidden]{display:none}
+  .inq{display:grid;gap:1rem;margin-top:1rem;max-width:640px}
+  .inq[hidden],.inq-done[hidden],.inq-err[hidden]{display:none}
+  .inq .row2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  .inq label{display:grid;gap:.35rem;font-weight:600;font-size:.92rem}
+  .inq small{font-weight:400;color:var(--soft)}
+  .inq input:not([type=radio]):not([type=checkbox]),.inq select,.inq textarea{font:inherit;font-weight:400;padding:.6rem .8rem;border:1.5px solid var(--line);border-radius:12px;background:rgba(255,255,255,.85);color:var(--ink)}
+  .inq input:focus,.inq select:focus,.inq textarea:focus{outline:2px solid #7052F5;outline-offset:1px;border-color:transparent}
+  .inq fieldset{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:.45rem}
+  .inq legend{font-weight:600;font-size:.92rem;margin-bottom:.45rem;padding:0}
+  .inq .chip{display:inline-flex;font-weight:500}
+  .inq .chip input{position:absolute;opacity:0;width:1px;height:1px}
+  .inq .chip span{border:1.5px solid var(--line);border-radius:999px;padding:.35rem .8rem;background:rgba(255,255,255,.8);cursor:pointer}
+  .inq .chip input:checked+span{border-color:var(--ink);background:var(--ink);color:#fff}
+  .inq .chip input:focus-visible+span{outline:2px solid #7052F5;outline-offset:2px}
+  .inq .send{justify-self:start;font:inherit;font-weight:600;border:0;border-radius:999px;padding:.65rem 1.3rem;background:var(--ink);color:#fff;cursor:pointer}
+  .inq-err{margin:0;color:#B3261E;font-size:.9rem}
+  .inq-done{margin-top:1rem;padding:1.1rem 1.2rem;border-radius:16px;background:rgba(255,255,255,.75);border:1px solid rgba(255,255,255,.9)}
+  .inq-done h3{margin:0 0 .3rem}
+  .inq-done p{margin:0}
+  @media (max-width:700px){ .inq .row2{grid-template-columns:1fr} }
+  .nav-switch{position:fixed;left:50%;bottom:64px;transform:translateX(-50%);z-index:30;display:flex;gap:.35rem;align-items:center;flex-wrap:wrap;justify-content:center;max-width:calc(100% - 1rem);font-size:.78rem;color:var(--mid);background:rgba(255,255,255,.85);border:1px solid var(--line);border-radius:18px;padding:.35rem .5rem;backdrop-filter:blur(8px)}
+  .nav-switch a{color:var(--ink);text-decoration:none;font-weight:600;border:1px solid var(--line);border-radius:999px;padding:.2rem .6rem;background:#fff}
+  .nav-switch a[aria-current="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+  body:has(.panel.show) .nav-switch{display:none}
+
+  /* ---------- The Fun: layout options (?fun=A|B|C|D) + one shared item view ---------- */
+  .fun-switch{display:flex;gap:.35rem;align-items:center;flex-wrap:wrap;margin:0 0 1.2rem;font-size:.82rem;color:var(--soft)}
+  .fun-switch button{font:inherit;font-weight:600;border:1px solid var(--line);background:rgba(255,255,255,.7);border-radius:999px;padding:.25rem .7rem;cursor:pointer;color:var(--ink)}
+  .fun-switch button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .ftile{font:inherit;text-align:left;cursor:pointer;color:var(--ink);background:rgba(255,255,255,.6);border:1px solid rgba(255,255,255,.9);border-radius:20px;padding:.6rem .6rem .9rem;
+        box-shadow:0 22px 44px -28px rgba(20,21,26,.45);transition:transform .25s,box-shadow .25s;display:block;width:100%}
+  .ftile:hover{transform:translateY(-3px);box-shadow:0 28px 50px -26px rgba(112,82,245,.5)}
+  .ftile .cv{display:block;width:100%;border-radius:14px;object-fit:cover;background:#fff}
+  .ftile .ft{display:block;font-weight:600;font-size:1.02rem;margin:.6rem .2rem 0}
+  .ftile .fl2{display:block;font-size:.85rem;color:var(--mid);margin:.15rem .2rem 0}
+  /* A. Wall: everything on one screen, mixed shapes */
+  .fun-wall{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;align-items:start}
+  .fun-wall .ftile .cv{aspect-ratio:auto;max-height:300px;object-fit:contain}
+  /* B. Shelf: one row, swipe sideways */
+  .fun-shelf{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:.4rem .2rem 1.2rem;margin:0 -.2rem}
+  .fun-shelf .ftile{flex:0 0 min(230px,66%);scroll-snap-align:start}
+  .fun-shelf .ftile .cv{aspect-ratio:4/5}
+  .shelf-nav{margin-top:-.4rem}
+  /* C. Spotlight: one piece big, the rest as a strip (like Services) */
+  .fun-spot{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;align-items:center}
+  .fun-spot .stage{border:0;padding:0;background:none;cursor:zoom-in;display:block;width:100%}
+  .fun-spot .stage .cv{width:100%;max-height:min(40vh,380px);object-fit:contain;border-radius:18px;background:rgba(255,255,255,.6);box-shadow:0 30px 60px -34px rgba(20,21,26,.5);display:block}
+  .fun-spot h2{font-size:1.5rem;margin:0 0 .3rem}
+  .fun-spot .sl{color:var(--mid);margin:0 0 1rem}
+  .ghost{font:inherit;font-weight:600;cursor:pointer;color:var(--ink);background:rgba(255,255,255,.75);border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem}
+  .ghost:hover{border-color:var(--ink)}
+  .fun-c{display:grid;grid-template-columns:200px minmax(0,1fr);gap:1.6rem;align-items:start}
+  .fun-strip{display:flex;flex-direction:column;gap:.5rem;padding:.2rem}
+  .fun-strip button{width:100%}
+  .fun-strip button{flex:0 0 auto;font:inherit;font-size:.85rem;cursor:pointer;border:1.5px solid transparent;background:rgba(255,255,255,.65);border-radius:16px;padding:.35rem;display:flex;gap:.5rem;align-items:center;color:var(--ink)}
+  .fun-strip button img,.fun-strip button video{width:44px;height:44px;object-fit:cover;border-radius:10px}
+  .fun-strip button[aria-selected="true"]{border-color:#7052F5}
+  .fun-strip button span{padding-right:.5rem;font-weight:600}
+  /* D. Float: the pieces drift in their own space, like the nucleus */
+  .fun-float{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;padding:1rem .4rem 2rem}
+  .fun-float .ftile{animation:bob 9s ease-in-out infinite alternate}
+  .fun-float .ftile:nth-child(1){rotate:-2.5deg;margin-top:2.2rem;animation-delay:-1s}
+  .fun-float .ftile:nth-child(2){rotate:1.8deg;animation-delay:-4s}
+  .fun-float .ftile:nth-child(3){rotate:-1.2deg;margin-top:3.4rem;animation-delay:-2.5s}
+  .fun-float .ftile:nth-child(4){rotate:2.2deg;margin-top:.8rem;animation-delay:-6s}
+  .fun-float .ftile .cv{aspect-ratio:4/5}
+  @keyframes bob{from{translate:0 0}to{translate:0 -10px}}
+  @media (prefers-reduced-motion:reduce){ .fun-float .ftile{animation:none} }
+  /* The item view (shared by every option) */
+  .fun-back{margin:0 0 .8rem;font-size:.9rem}
+  .poster-row{display:grid;grid-template-columns:auto minmax(0,1fr);gap:1.8rem;align-items:center;padding:.4rem 0;margin:0}
+  .poster-row img{max-height:min(52vh,460px);width:auto;max-width:100%}
+  .poster-row .zoom{border:0;padding:0;background:none;cursor:zoom-in}
+  .poster-row img{border-radius:14px;display:block;box-shadow:0 26px 50px -30px rgba(20,21,26,.55)}
+  .poster-row h2{font-size:1.2rem;margin:0 0 .4rem}
+  .poster-row p{margin:0;color:var(--mid);line-height:1.6;max-width:46ch}
+  @media (max-width:700px){
+    .fun-wall,.fun-float{grid-template-columns:1fr 1fr}
+    .fun-spot{grid-template-columns:1fr;gap:1rem}
+    .fun-c{grid-template-columns:1fr;gap:1rem}
+    .fun-strip{flex-direction:row;overflow-x:auto}
+    .fun-strip button{width:auto}
+    .fun-spot .stage .cv{max-height:46vh}
+    .poster-row{grid-template-columns:1fr;gap:.8rem}
+    .poster-row .zoom{justify-self:center}
+    .fun-float .ftile:nth-child(n){margin-top:0}
+    .fun-float .ftile:nth-child(even){margin-top:1.6rem}
+  }
+  .wu{max-width:62ch;margin:.9rem 0 0;line-height:1.6}
+  .wu .credit{display:block;margin-top:.7rem;font-size:.85rem;color:var(--mid)}
+  .flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;position:relative}
+  .flow::before{content:"";position:absolute;left:6px;right:6px;top:7px;border-top:1.5px solid var(--line)}
+  .flow li{position:relative;padding-top:1.5rem}
+  .flow li::before{content:"";position:absolute;top:0;left:0;width:14px;height:14px;border-radius:50%;background:#fff;border:1.5px solid var(--ink)}
+  .flow b{display:block;margin-bottom:.25rem}
+  .flow span{color:var(--mid);font-size:.95rem}
+  /* Lightbox */
+  .lightbox{position:fixed;inset:0;z-index:50;background:rgba(250,250,250,.96);display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .2s}
+  .lightbox[hidden]{display:none} /* closed means gone: never sits invisibly over the page */
+  .lightbox.show{opacity:1}
+  .lightbox figure{margin:0;max-width:92vw;max-height:86vh;display:flex;flex-direction:column;align-items:center}
+  .lightbox video{max-width:92vw;max-height:78vh;border-radius:10px}
+  .lightbox img[hidden],.lightbox video[hidden]{display:none}
+  .lightbox img{max-width:92vw;max-height:78vh;width:auto;height:auto;object-fit:contain;border-radius:10px;box-shadow:0 20px 50px -25px rgba(0,0,0,.35)}
+  .lightbox figcaption{margin-top:.7rem;font-size:.9rem;color:var(--mid);text-align:center}
+  .lb-close{position:absolute;top:1rem;right:1rem;font:inherit;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:.35rem .9rem;cursor:pointer}
+  .lb-nav{position:absolute;top:50%;transform:translateY(-50%);font-size:2rem;line-height:1;width:3rem;height:3rem;border-radius:50%;border:1.5px solid var(--line);background:#fff;cursor:pointer}
+  .lb-prev{left:1rem} .lb-next{right:1rem}
+  @media (max-width:700px){ .svc-split{grid-template-columns:1fr;gap:1.2rem} .svc-list{position:static;flex-direction:row;overflow-x:auto;border-top:0;gap:.4rem;padding-bottom:.3rem} .svc-tab{flex:none;border:1.5px solid var(--line);border-radius:999px;padding:.4rem .8rem;font-size:.9rem;white-space:nowrap} .svc-tab[aria-selected="true"]{box-shadow:none;border-color:var(--ink);padding-left:.8rem} .svc-detail{min-height:0} .svc-body{grid-template-columns:1fr} .flow{grid-template-columns:1fr} .flow::before{left:6px;right:auto;top:7px;bottom:7px;border-top:0;border-left:1.5px solid var(--line)} .flow li{padding:0 0 0 1.8rem} .lb-nav{top:auto;bottom:1rem;transform:none} }
+
+  footer{border-top:1px solid var(--line);color:var(--mid);font-size:.85rem}
+  footer .bar{padding:.6rem 1.25rem;flex-wrap:wrap}
+  @media (max-width:1024px){ .node .hint{font-size:.75rem} }
+  @media (max-width:700px){
+    nav,.bar>.btn{display:none}
+    .menu-toggle{display:inline-block}
+    nav.open{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--paper);padding:1rem 1.25rem;border-bottom:1px solid var(--line)}
+    .photo{width:120px;height:120px}
+    .center small{display:none}
+    .node>button{padding:.45rem .85rem;font-size:.95rem}
+    .web.docked .node>button{padding:.35rem .6rem;font-size:.8rem}
+    .node .hint{display:none}
+    .opt{font-size:.9rem;padding:.45rem .9rem}
+    .panel{top:78px;bottom:64px;padding:1.4rem 1.2rem 2rem;border-radius:20px}
+    footer .bar span+span{margin-left:0!important}
+  }
+
+  /* Sections shown once (Kel, 2026-12-19): the nucleus IS the menu. No duplicate menu in the header; when a topic is open,
+     the four sections sit in one row at the top beside the photo, and the panel opens below them. */
+  header nav,.menu-toggle{display:none!important}
+  .bar>.btn{margin-left:auto}
+  .panel{top:84px;bottom:16px}
+  @media (max-width:700px){ .bar>.btn{display:inline-block!important;margin-left:auto;padding:.4rem .8rem;font-size:.85rem} .panel{top:70px;bottom:12px} .web.docked .photo{width:40px;height:40px} .web.docked .node>button{padding:.3rem .5rem;font-size:.74rem} }
+  @media (hover:none){ .preview{display:none} }
+
+  /* ================= Section 7 palette preview: add ?palette=1, 2 or 3 =================
+     Light, clear, almost transparent: a soft daylight gradient that drifts slowly; frosted-glass surfaces; solid ink text; one accent. */
+  body.pal{--ink:var(--p-ink);--mid:color-mix(in srgb,var(--p-ink) 62%,white);--soft:color-mix(in srgb,var(--p-ink) 42%,white);--line:color-mix(in srgb,var(--p-ink) 14%,transparent);
+           --paper:transparent;--action:var(--p-accent);background:var(--p-base);color:var(--p-ink)}
+  body.pal::before{content:"";position:fixed;inset:-20%;z-index:-1;pointer-events:none;
+    background:radial-gradient(40% 45% at 22% 25%,var(--p-a) 0%,transparent 70%),radial-gradient(45% 50% at 78% 70%,var(--p-b) 0%,transparent 70%),radial-gradient(35% 40% at 70% 15%,var(--p-c) 0%,transparent 70%);
+    animation:drift 38s ease-in-out infinite alternate}
+  @keyframes drift{from{transform:translate3d(-3%,-2%,0) scale(1)}to{transform:translate3d(3%,2%,0) scale(1.06)}}
+  body.pal .note{background:color-mix(in srgb,var(--p-accent) 12%,white);color:var(--p-ink)}
+  body.pal header{border-bottom:1px solid var(--line);background:rgba(255,255,255,.35);backdrop-filter:blur(12px)}
+  body.pal footer{border-top:1px solid var(--line)}
+  body.pal .btn{background:var(--p-accent);border-color:var(--p-accent);color:#fff}
+  body.pal .web path{stroke:var(--p-ink)}
+  /* the photo: a glass orb with a soft glow in the accent color */
+  body.pal .photo{background:rgba(255,255,255,.45);border:1px solid rgba(255,255,255,.9);backdrop-filter:blur(10px);
+    box-shadow:0 0 0 8px rgba(255,255,255,.25),0 0 70px 6px color-mix(in srgb,var(--p-accent) 28%,transparent),inset 0 2px 10px rgba(255,255,255,.9);color:var(--soft)}
+  body.pal .center small{background:transparent}
+  /* nodes, options, preview, panel: frosted glass */
+  body.pal .node>button,body.pal .opt,body.pal .svc-tab[aria-selected="true"],body.pal .panel .close,body.pal .lb-close,body.pal .lb-nav{
+    background:rgba(255,255,255,.55);color:var(--p-ink);border:1px solid rgba(255,255,255,.85);backdrop-filter:blur(14px) saturate(140%);
+    box-shadow:0 10px 26px -14px color-mix(in srgb,var(--p-ink) 45%,transparent),inset 0 1px 0 rgba(255,255,255,.95)}
+  body.pal .node.action>button{background:var(--p-accent);color:#fff;border-color:transparent;box-shadow:0 10px 30px -10px color-mix(in srgb,var(--p-accent) 70%,transparent)}
+  body.pal .node.open>button,body.pal .node.current>button{box-shadow:0 0 0 6px color-mix(in srgb,var(--p-accent) 18%,transparent),inset 0 1px 0 rgba(255,255,255,.95)}
+  body.pal .node .hint{color:var(--mid)}
+  body.pal .panel,body.pal .preview{background:rgba(255,255,255,.62);border:1px solid rgba(255,255,255,.9);backdrop-filter:blur(22px) saturate(140%);
+    box-shadow:0 30px 60px -30px color-mix(in srgb,var(--p-ink) 40%,transparent)}
+  body.pal .panel .img,body.pal .svc-proof .proof{background:rgba(255,255,255,.5)}
+  body.pal .story q{border-left-color:var(--p-accent)}
+  body.pal .svc-tab[aria-selected="true"]{box-shadow:inset 3px 0 0 var(--p-accent)}
+  body.pal .flow li::before{border-color:var(--p-accent);background:#fff}
+  body.pal .lightbox{background:color-mix(in srgb,var(--p-base) 88%,transparent);backdrop-filter:blur(16px)}
+  body.pal-1{--p-base:#FFFFFF;--p-a:#ECE7FF;--p-b:#E3F0FF;--p-c:#F4F0FF;--p-ink:#14151A;--p-accent:#7052F5}
+  body.pal-2{--p-base:#FFFFFF;--p-a:#FFEADD;--p-b:#E6F2FF;--p-c:#EEE8FF;--p-ink:#0D0F17;--p-accent:#1F3BFF}
+  body.pal-3{--p-base:#FBFBF7;--p-a:#ECEADF;--p-b:#F3F2EA;--p-c:#E6EDE6;--p-ink:#161815;--p-accent:#4F6B5A}
+  @media (prefers-reduced-motion:reduce){ body.pal::before{animation:none} }
+  /* ================= "More life" for Glass violet: add &life=1 =================
+     Richer drifting color, an iridescent glass orb that breathes, tinted glass, and a little of the work inside the nodes. */
+  body.life::before{background:
+      radial-gradient(38% 42% at 20% 22%,rgba(140,108,255,.42) 0%,transparent 70%),
+      radial-gradient(42% 46% at 80% 72%,rgba(110,195,255,.40) 0%,transparent 70%),
+      radial-gradient(30% 34% at 72% 14%,rgba(255,160,214,.30) 0%,transparent 70%),
+      radial-gradient(34% 38% at 30% 85%,rgba(160,230,255,.30) 0%,transparent 70%);
+    filter:saturate(115%);animation:drift 24s ease-in-out infinite alternate}
+  body.life .web::after{content:"";position:absolute;left:50%;top:50%;width:520px;height:520px;transform:translate(-50%,-50%);pointer-events:none;z-index:0;
+    background:radial-gradient(circle,rgba(124,92,255,.28) 0%,rgba(124,92,255,.10) 35%,transparent 65%);animation:breathe 7s ease-in-out infinite}
+  body.life .web.docked::after{opacity:0;transition:opacity .4s}
+  @keyframes breathe{0%,100%{transform:translate(-50%,-50%) scale(.92);opacity:.8}50%{transform:translate(-50%,-50%) scale(1.06);opacity:1}}
+  /* the photo: an iridescent glass orb */
+  body.life .photo{border:2px solid transparent;
+    background:linear-gradient(rgba(255,255,255,.55),rgba(255,255,255,.35)) padding-box,conic-gradient(from var(--spin,0deg),#c9b8ff,#9fd8ff,#ffc4e6,#bfa8ff,#c9b8ff) border-box;
+    box-shadow:0 0 90px 14px rgba(124,92,255,.30),inset 0 3px 14px rgba(255,255,255,.95);animation:spin 14s linear infinite}
+  @property --spin{syntax:'<angle>';inherits:false;initial-value:0deg}
+  @keyframes spin{to{--spin:360deg}}
+  /* tinted glass nodes with a soft colored edge; they lift a little when you point at them */
+  body.life .node>button{background:linear-gradient(135deg,rgba(255,255,255,.75),rgba(236,231,255,.55));border:1px solid rgba(255,255,255,.95);
+    transition:transform .25s,box-shadow .25s;display:inline-flex;align-items:center;gap:.5rem}
+  body.life .node>button:hover{transform:translateY(-2px);box-shadow:0 16px 34px -14px rgba(112,82,245,.55),inset 0 1px 0 #fff}
+  body.life .node.action>button{background:linear-gradient(135deg,#7052F5,#3F62E8)}
+  body.life .node>button .thumb{width:26px;height:26px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 2px rgba(255,255,255,.9)}
+  body.life .web.docked .node>button .thumb{width:20px;height:20px}
+  body.life .opt{background:linear-gradient(135deg,rgba(255,255,255,.8),rgba(236,231,255,.6))}
+  body.life .btn{background:linear-gradient(135deg,#7052F5,#3F62E8);border-color:transparent}
+  @media (prefers-reduced-motion:reduce){ body.life .photo,body.life .web::after{animation:none} }
+
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="note">Wireframe v8 (Section 9): invisible threads, the wake-up moment, lit lines, gentle float, a carousel for the work. Earlier:  click an option to open it here, click any picture to expand it. Services is now a full offer page. Greys only for now.</div>
+
+<header>
+  <div class="bar">
+    <a class="mark" href="home-wireframe.html" data-home>Kel <small>Multicreative Artist</small></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu"><a href="?p=services">Services</a><a href="?p=campaigns">Campaigns</a><a href="?p=fun">The Fun</a><a href="?p=about">About</a><a href="?p=talk">Let's Talk</a></nav>
+    <a class="btn" href="?p=talk#book">Book a call</a>
+  </div>
+</header>
+
+<main>
+  <div class="web" id="web">
+    <svg id="lines" aria-hidden="true"></svg>
+    <a class="center" id="center" href="?p=about" aria-label="About Kel">
+      <div class="photo">New photo here</div>
+      <small>Tap to meet me</small>
+    </a>
+    <section class="panel" id="panel" aria-live="polite"></section>
+  </div>
+</main>
+
+<footer><div class="bar"><span>Based in Orange County, CA · Working everywhere</span><span style="margin-left:auto">Email · Phone</span></div></footer>
+<div class="preview" id="preview" aria-hidden="true"><img alt=""><p></p></div>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Expanded image" hidden>
+  <button class="lb-close" data-lb="close">Close</button>
+  <button class="lb-nav lb-prev" data-lb="prev" aria-label="Previous piece">‹</button>
+  <figure><img alt=""><video muted loop playsinline controls hidden></video><figcaption></figcaption></figure>
+  <button class="lb-nav lb-next" data-lb="next" aria-label="Next piece">›</button>
+</div>
+
+<script>
+  // Type preview: add ?font=A–E to the address (Section 6; E is the chosen blend)
+  (function(){
+    const k=(new URLSearchParams(location.search).get('font')||'E').toUpperCase(); if(!'ABCDE'.includes(k)) return; // default: Blend E (Section 6)
+    const G='https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..800,100,1&family=Instrument+Sans:wght@400..700&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&display=swap';
+    const F='https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&f[]=clash-display@500,600,700&f[]=satoshi@400,500,700&display=swap';
+    [G,F].forEach(h=>{const l=document.createElement('link');l.rel='stylesheet';l.href=h;document.head.appendChild(l);});
+    const T={A:['"Fraunces",serif;font-variation-settings:"SOFT" 100,"WONK" 1;font-weight:650','"Instrument Sans",sans-serif'],B:['"Bricolage Grotesque",sans-serif;font-weight:750;font-stretch:80%','"Bricolage Grotesque",sans-serif'],
+             C:['"General Sans",sans-serif;font-weight:600','"General Sans",sans-serif'],D:['"Clash Display",sans-serif;font-weight:600','"Satoshi",sans-serif'],E:['"General Sans",sans-serif;font-weight:600','"General Sans",sans-serif']}[k];
+    const disp = (k==='E'||k==='D') ? '"Clash Display",sans-serif;font-weight:600' : T[0];
+    const st=document.createElement('style');
+    st.textContent=`body{font-family:${T[1]}} .node>button{font-family:${T[0]}} .mark,.panel h1{font-family:${disp}} .mark small{font-family:${T[1]};font-weight:400}`;
+    document.head.appendChild(st);
+  })();
+
+  // Palette preview: ?palette=1, 2 or 3 (Section 7)
+  (function(){ const k=new URLSearchParams(location.search).get('palette')||'1'; if(!['1','2','3'].includes(k)) return; // default: Glass violet (Section 7); ?palette=0 shows the grey skeleton
+    document.body.classList.add('pal','pal-'+k);
+    const names={1:'Glass violet',2:'Pastel prism',3:'Stone & glass'};
+    document.querySelector('.note').textContent='Palette '+k+': '+names[k]+'. Light, clear, frosted glass. Compare all three on palette-compare.html';
+  })();
+  // "More life": &life=1 (with palette 1)
+  (function(){ const q=new URLSearchParams(location.search); if((q.get('life')||'1')!=='1' || q.get('palette')==='0') return; // default on; ?life=0 turns it off
+    document.body.classList.add('life'); if(!document.body.classList.contains('pal')) document.body.classList.add('pal','pal-1');
+    document.querySelector('.note').textContent='Sketch: Glass violet with more life (Blend E fonts). Still placeholder photo and copy.';
+    window.__LIFE=true; })();
+  // ---------- Content (each topic shows only itself) ----------
+  const SPEC='Spec campaign. Not affiliated with or produced for the brand.'; // credits already sit in the facts row
+  // one soft line per page, in Kel's voice (placeholder wording until Section 11); the header button is the one Book a call
+  const SOFT={campaigns:['Like what you see?','Let\'s make yours.'],playstation:['Want this for your brand?','Let\'s talk.'],tayst:['Want this for your brand?','Let\'s talk.'],
+              fun:['Got a wild idea?','Let\'s talk.'],about:['Sounds like a fit?','Let\'s talk.']};
+  const YT='https://i.ytimg.com/vi/t_7AbjAEJAU/hqdefault.jpg';
+  const PAGES={
+    services:{t:'Services',custom:'services'},
+    campaigns:{t:'Campaigns',l:'Ads, start to finish. Pick one.',cards:[['playstation','PlayStation','2023 · OOH + Social + Print + Rebrand','"No changes. Just improvements."','previews/lg/ps-billboard.jpg'],['tayst','Tayst Coffee Roaster','2024 · OOH + Social + Partnership + Rebrand','"Don\'t give up your seat."','previews/lg/t-bus.jpg']],b:[]},
+    playstation:{t:'PlayStation: Timelessly ahead.',facts:[['Client','PlayStation'],['Project style','OOH + Social + Print + Rebrand'],['Year','2023'],['Credits','Copywriter: Kelvin Attabuatsi · Creative Director: Aimee Hernandez']],
+      before:[['The context','Since the early \'90s, Sony has commanded the gaming industry. From fresh classics like Crash Bandicoot to Final Fantasy, PlayStation has entertained millions of people worldwide. With its fifth-generation console, PlayStation showed us once again that innovation never goes out of style.'],
+              ['The idea','This is what innovation is about. Aimee and I wanted to show how we see innovation, and we built the whole campaign on one motto: <strong>Innovation Beyond Boundaries.</strong> We brought it to life across print, OOH and social, with one line that stretches across every product: <em>No changes. Just improvements.</em>'],
+              ['The manifesto','<q class="litline">History has shown us that in order to survive, we must continue to reinvent ourselves. Evolution is hardcoded within our DNA and our products. Sony is seamlessly intertwined with the future of gaming. So while the competition attempts to close in, we branch out. That is the beauty of Sony Gaming: innovation beyond boundaries.</q>']],
+      after:[['The event: Run for your life with VR','<q>Come on and take fear to new heights! Will you survive? Take your chances with The Walking Dead: Saints &amp; Sinners VR. Rest in fear.</q> Sony sets up a VR gaming booth beside The Walking Dead maze at Universal Studios, so guests can play the soon-to-be-released <em>The Walking Dead: Saints &amp; Sinners</em> VR game before they walk into the maze.'],
+             ['Behind it','What started as a simple homework presentation in class led to a great friendship and the project you see today. Aimee and I both have an affinity for PlayStation.']],
+      l:'',img:true,spec:true,next:['tayst','Next campaign: Tayst'],b:[
+      ['','Billboard: "No Changes. Just Improvements."','','','previews/lg/ps-billboard.jpg'],['','Magazine: "An Extension of Mankind"','','','previews/lg/ps-magazine.png'],
+      ['','Poster: "Sound You Can Feel"','','','previews/lg/ps-sound.jpg'],['','Poster: "Outpace Evolution"','','','previews/lg/ps-evolution.jpg'],
+      ['','Banner: "No Changes. Just Eye Tracking."','','','previews/lg/ps-eye.jpg'],['','Banner: "No Changes. Just Haptic Feedback."','','','previews/lg/ps-haptic.jpg'],
+      ['','Event: Universal Studios × The Walking Dead VR','','','previews/lg/ps-universal.jpg']]},
+    tayst:{t:'Tayst: Genuine flavor, genuine product.',facts:[['Client','Tayst Coffee Roaster'],['Project style','OOH + Social + Partnership + Rebrand'],['Year','2024'],['Credits','Copywriter: Kelvin Attabuatsi · Creative Director: Aimee Hernandez']],
+      before:[['The context','Tayst\'s mission is clear: flavor for all to enjoy… sustainably. The company prides itself on delivering rich, ethically sourced coffee.'],
+              ['The thinking','A bold coffee deserves a bold rebrand campaign. Working on this one reminded me why I love advertising: the campaign changed with every meeting. At first, we focused on how people weren\'t being sustainable enough and needed to take more action in their everyday lives. Over time, we realized most people already know. Most try to do the right thing. They just need to be reminded, and guided.'],
+              ['The idea','<span class="litline">So how else would we do it than by respectfully calling them out?</span> The out-of-home ads, brought to life by Aimee Hernandez, tell people that if they have to make a choice, it should be Tayst. Every piece signs off the same way: <em>Fuel your fight.</em>']],
+      after:[['The partnerships','Exclusive partnerships with Patagonia and Ben &amp; Jerry\'s carry the message further, showing coffee lovers that Tayst is the ideal choice for drinking coffee ethically, while encouraging everyone to fuel their fight.'],
+             ['Compost Cocoa (Ben &amp; Jerry\'s × Tayst)','<q>From the mug to the pint… chocolate and coffee are reunited once again. With a twist. A twist so bold and brazen, we paired up with Tayst. For Mother Earth and the joy of your tayst buds. The mission is clear… save her!</q>']],
+      l:'',img:true,spec:true,next:['playstation','Next campaign: PlayStation'],b:[
+      ['','Bus shelter: "Don\'t give up your seat."','','','previews/lg/t-bus.jpg'],['','Subway: "Good people drink Tayst."','','','previews/lg/t-subway.jpg'],
+      ['','Sidewalk poster','','','previews/lg/t-sidewalk.jpg'],['','Shopping cart','','','previews/lg/t-cart.jpg'],['','Men\'s Health banner','','','previews/lg/t-menshealth.jpg'],
+      ['','Patagonia × Tayst','','','previews/lg/t-patagonia.jpg'],['','Ben & Jerry\'s × Tayst: "Compost Cocoa"','','','previews/lg/t-bj.jpg'],['','Compost Cocoa pint','','','previews/lg/t-pint.jpg']]},
+    fun:{t:'The Fun',l:'Quick ideas that keep the creative juices flowing.',img:true,spec:'Spec work. Not affiliated with or produced for these brands.',b:[
+      ['dove','Dove: "Yes, there\'s other flavors."','','','previews/lg/dove-animated.mp4',[['previews/lg/dove-1.png','Dove: "Yes, there\'s other flavors."'],['previews/lg/dove-3.png','Dove wrapper'],['previews/lg/dove-4.png','Dove wrapper']]],
+['tacobell','Taco Bell: The Sauce Packets','A sauce packet is the smallest ad surface there is. A few words, a couple of seconds to make a statement, and it either lands or it doesn’t. So I wrote one voice across all four heat levels, with each packet doing a different job. Mild plays with your head. “It’s only spicy if you believe it.” Hot wants you to think twice. “Let’s keep things mild.” Fire sends you to quench the heat. “This calls for a Baja Blast.” And Diablo doesn’t explain anything. It just dares you. “Yearn for the burn.”<span class="credit">Copywriter: Kelvin Attabuatsi</span>','','previews/lg/tb-packets.jpg',[['previews/lg/tb-mild.jpg','Mild: “It’s only spicy if you believe it.”'],['previews/lg/tb-hot.jpg','Hot: “Let’s keep things mild.”'],['previews/lg/tb-fire.jpg','Fire: “This calls for a Baja Blast.”'],['previews/lg/tb-diablo.jpg','Diablo: “Yearn for the burn.”']]],
+      ['ideas','Quick ideas: short spec lines and product copy (more incoming)'],['mic','On the Mic: Boiler Room LA: heds, starting at Kel\'s intro','','',YT]]},
+    about:{t:'Who says you can\'t do it all?',l:'The About page: the multicreativity story, the new photo, and the bio.',b:[]},
+    talk:{t:'Let\'s Talk',l:'Book a call first; send an inquiry if you prefer. I reply within one business day.',b:[['book','Book a call','A 20-minute video call. Pick a time that works (Calendly goes here).'],['inquiry','Send an inquiry','Sketch: nothing is sent yet. The form service gets picked with the host (Section 14).'],['email','Email or call','Email and phone go here (Kel to provide).']]},
+  };
+  // Nodes, their options, and what each option previews on hover
+  const NODES=[
+    {id:'services',label:'Services',hint:'What you can hire me for',opts:[['Copywriting & Creative Concepts','services#copy',0,'Taglines, headlines and campaign ideas people remember.'],['Content Creation','services#content',0,'Content for your channels, built around your brand.'],['Hosting / MC','services#hosting',0,'Events, stages and live moments with energy.'],['Writing','services#writing',0,'Website words, bios, anything that needs to read right.']]},
+    {id:'campaigns',label:'Campaigns',hint:'Ads, start to finish',opts:[['PlayStation','playstation','previews/playstation.jpg','"No changes. Just improvements."'],['Tayst','tayst','previews/tayst.jpg','"Don\'t give up your seat."']]},
+    {id:'fun',label:'The Fun',hint:'Spec ideas + on the mic',opts:[['Dove wrappers','fun#dove','previews/dove.jpg','"Yes, there\'s other flavors."'],['Taco Bell packets','fun#tacobell','previews/tacobell.jpg','"Yearn for the burn."'],['Movie posters','fun#posters','previews/movies.jpg','"Home is never too far."'],['On the Mic','fun#mic',YT,'Boiler Room LA: heds']]},
+    {id:'talk',label:"Let's Talk",hint:'Book a quick intro call',action:true,opts:[['Book a call','talk#book',0,'A quick intro call. No pressure.'],['Send an inquiry','talk#inquiry',0,'Tell me about the project.'],['Email','talk#email',0,'Prefer email? That works too.']]},
+  ];
+  const ANG=[-62,18,138,212];
+
+  const NAV=(new URLSearchParams(location.search).get('nav')||'A').toUpperCase(); // Kel picked A (2026-12-23): a node goes straight to its page. ?nav=B|C still shows the other two
+  const canHover=matchMedia('(hover:hover)').matches;
+  const web=document.getElementById('web'), svg=document.getElementById('lines'), center=document.getElementById('center'), panel=document.getElementById('panel'), prev=document.getElementById('preview');
+  const isPhone=()=>innerWidth<=700, reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let openId=null, current=null, shift=0;
+
+  // ---------- Build nodes + options ----------
+  NODES.forEach((n,i)=>{
+    n.angle=ANG[i]; n.phase=i*1.3; n.glow=0; n.hover=false;
+    const el=document.createElement('div'); el.className='node'+(n.action?' action':''); n.el=el;
+    el.innerHTML=`<button aria-expanded="false">${n.label}</button><span class="hint">${n.hint}</span>`; web.appendChild(el);
+    n.optEls=n.opts.map(o=>{const a=document.createElement('button');a.className='opt';a.textContent=o[0];web.appendChild(a);
+      a.addEventListener('click',()=>{hidePrev(); openTopic(o[1]);});
+      a.addEventListener('mouseenter',e=>showPrev(o,e)); a.addEventListener('mousemove',movePrev); a.addEventListener('mouseleave',hidePrev);
+      return a;});
+    el.querySelector('button').addEventListener('click',()=>{ if(current||NAV==='A'||NAV==='B') openTopic(n.id); else toggle(n.id); });
+    if(NAV==='B'&&canHover){ // desktop peek: options show while you hover the node or its options
+      let t=null; const on=()=>{ clearTimeout(t); if(!current&&openId!==n.id) toggle(n.id); }, off=()=>{ t=setTimeout(()=>{ if(openId===n.id) toggle(n.id); },260); };
+      [el,...n.optEls].forEach(x=>{ x.addEventListener('mouseenter',on); x.addEventListener('mouseleave',off); });
+    }
+    [el,...n.optEls].forEach(x=>{x.addEventListener('mouseenter',()=>n.hover=true);x.addEventListener('mouseleave',()=>n.hover=false);});
+  });
+  function toggle(id){
+    openId = openId===id ? null : id;
+    NODES.forEach(n=>{const on=n.id===openId; n.el.classList.toggle('open',on); n.el.querySelector('button').setAttribute('aria-expanded',on); n.optEls.forEach(o=>o.classList.toggle('show',on));});
+  }
+
+  // ---------- Open a topic in place ----------
+  const topicNode={services:'services',campaigns:'campaigns',playstation:'campaigns',tayst:'campaigns',fun:'fun',talk:'talk',about:null};
+  function svcDetail([id,name,what,who,get,img,cap,go]){
+    const proof=go==='__play__'?`<figure class="svc-proof"><button class="proof" data-play="t_7AbjAEJAU"><img src="${YT}" alt="${cap}"></button><figcaption>${cap}</figcaption></figure>`
+      :img?`<figure class="svc-proof">${go?`<button class="proof" data-go="${go}">`:'<div class="proof">'}<img src="${img==='__YT__'?YT:img}" alt="${cap}">${go?'</button>':'</div>'}<figcaption>${cap}${go?' · see it':''}</figcaption></figure>`
+                    :`<figure class="svc-proof empty"><div class="proof">${cap||'Proof to add'}</div></figure>`;
+    return `<h2>${name}</h2><p class="svc-what">${what}</p>${proof}
+      <dl><dt>Who it's for</dt><dd>${who}</dd><dt>What you get</dt><dd>${get}</dd></dl>`;
+  }
+  function selectSvc(i){
+    const tabs=[...panel.querySelectorAll('.svc-tab')], d=panel.querySelector('.svc-detail'); if(!d) return;
+    tabs.forEach((t,j)=>t.setAttribute('aria-selected',j===i));
+    d.classList.add('swap'); setTimeout(()=>{ d.innerHTML=svcDetail(window.__SV[i]); d.classList.remove('swap'); },140);
+  }
+  panel.addEventListener('click',e=>{const t=e.target.closest('.svc-tab'); if(t) selectSvc(+t.dataset.svc);
+    const pl=e.target.closest('[data-play]'); if(pl){ pl.outerHTML=`<div class="proof"><iframe src="https://www.youtube-nocookie.com/embed/${pl.dataset.play}?autoplay=1&rel=0" title="Boiler Room LA: heds" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen style="width:100%;aspect-ratio:16/9;border:0;display:block"></iframe></div>`; }});
+  function renderServices(){
+    const SV=[
+      ['copy','Copywriting & Creative Concepts','The words and the idea behind them: taglines, headlines, campaign concepts, ads that people actually remember.','Small businesses launching or refreshing · brands with a campaign to land','A tagline + 3–5 headline options · a campaign idea with sample executions · copy for ads, posters and social','previews/lg/ps-billboard.jpg','PlayStation: "No changes. Just improvements."','playstation'],
+      ['content','Content Creation','Social content built around your brand, so you post with a point of view instead of just posting.','Local businesses and creators who want to show up consistently','Content ideas + scripts · captions · a simple posting plan','','Examples coming soon',''],
+      ['hosting','Hosting / MC','Energy for your stage: events, launches, nights out. I keep the room moving and the moment on track.','Event planners, venues, brands hosting a launch','Hosting / MC for your event · run-of-show input · a quick prep call','__YT__','Boiler Room LA: heds · tap to play','__play__'],
+      ['writing','Writing','Website words, bios, about pages, anything that needs to read right and sound like you.','Small businesses and individuals who need their words sharpened','Website copy · bios · about pages · edits of what you already have','','',''],
+    ];
+    window.__SV=SV;
+    const list=SV.map(([id,name],i)=>`<button class="svc-tab" role="tab" id="b-${id}" data-svc="${i}" aria-selected="${i===0}">${name}</button>`).join('');
+    return `<button class="close" data-close aria-label="Close and go back to the nucleus">Close</button>
+      <h1>Services</h1><p class="lede">What you can hire me for. Written for small businesses first. <span class="ph">(Placeholder copy until Section 11)</span></p>
+      <div class="svc-split">
+        <div class="svc-list" role="tablist" aria-label="Services">${list}</div>
+        <div class="svc-detail" role="tabpanel" aria-live="polite">${svcDetail(SV[0])}</div>
+      </div>
+      <p class="soft">Not sure which one fits? <button class="linkish" data-go="talk#book">That's what the call is for.</button></p>`;
+  }
+
+  // ---------- The Fun: items, four layout options, one item view ----------
+  const FUN=[
+    {id:'dove',t:'Dove',line:'"Yes, there\'s other flavors."',cover:'previews/lg/dove-animated.mp4',
+      pieces:[['previews/lg/dove-animated.mp4','Dove: "Yes, there\'s other flavors." (animation)'],['previews/lg/dove-1.png','Dove: "Yes, there\'s other flavors."'],['previews/lg/dove-3.png','Dove wrapper'],['previews/lg/dove-4.png','Dove wrapper']]},
+    {id:'tacobell',t:'Taco Bell: The Sauce Packets',line:'“Yearn for the burn.”',cover:'previews/lg/tb-packets.jpg',
+      pieces:[['previews/lg/tb-packets.jpg','Taco Bell: all four heat levels'],['previews/lg/tb-mild.jpg','Mild: “It’s only spicy if you believe it.”'],['previews/lg/tb-hot.jpg','Hot: “Let’s keep things mild.”'],['previews/lg/tb-fire.jpg','Fire: “This calls for a Baja Blast.”'],['previews/lg/tb-diablo.jpg','Diablo: “Yearn for the burn.”']],
+      wu:'A sauce packet is the smallest ad surface there is. A few words, a couple of seconds to make a statement, and it either lands or it doesn’t. So I wrote one voice across all four heat levels, with each packet doing a different job. Mild plays with your head. “It’s only spicy if you believe it.” Hot wants you to think twice. “Let’s keep things mild.” Fire sends you to quench the heat. “This calls for a Baja Blast.” And Diablo doesn’t explain anything. It just dares you. “Yearn for the burn.”',
+      credit:'Copywriter: Kelvin Attabuatsi'},
+    {id:'posters',t:'Movie posters',line:'“Home is never too far.”',cover:'previews/lg/mp-project-hail-mary.jpg',posters:true,credit:'Copywriter: Kelvin Attabuatsi',
+      pieces:[['previews/lg/mp-project-hail-mary.jpg','Project Hail Mary: “Home is never too far.”','Ryland Grace is sent across the universe on a mission with no real way back. I wanted one line to hold the great distance and the goal at the same time: the one thing he is flying toward. Home.'],
+              ['previews/lg/mp-michael.jpg','Michael: “A stage set for greatness.”','People bought tickets without knowing what they were about to witness. Not many could command an audience like Michael, and the line points at everything that had to be built, rehearsed, and believed before he ever stepped into the light.'],
+              ['previews/lg/mp-gladiator.jpg','Gladiator: “Mercy is optional.”','In the arena, mercy was a real decision, one that was never given. The line gives life to trivial hope… No one comes out alive.'],
+              ['previews/lg/mp-truman-show.jpg','The Truman Show: “Reality starts with him.”','Everything in Truman’s world was built for him, and almost none of it was real. The line says he is the one true thing in it and marks the moment he stops living in their story and starts his own.']]},
+    {id:'mic',t:'On the Mic',line:'Boiler Room LA: heds',cover:YT,mic:true},
+  ];
+  const FUNIDS=FUN.map(f=>f.id); let funItem=null;
+  let funView=(new URLSearchParams(location.search).get('fun')||'B').toUpperCase(); if(!'ABCD'.includes(funView)) funView='B'; // Kel picked B Shelf (2026-12-23); ?fun=A|C|D still shows the others
+  const esc=t=>t.replace(/"/g,'&quot;');
+  const media=(src,alt,cls)=>/\.mp4$/.test(src)?`<video class="${cls}" src="${src}" autoplay muted loop playsinline aria-label="${esc(alt)}"></video>`:`<img class="${cls}" src="${src}" alt="${esc(alt)}" loading="lazy">`;
+  const tile=f=>`<button class="ftile" data-fun="${f.id}">${media(f.cover,f.t,'cv')}<span class="ft">${f.t}</span><span class="fl2">${f.line}</span></button>`;
+  function renderFun(){
+    const head=`<button class="close" data-close aria-label="Close and go back to the nucleus">Close</button><h1>The Fun</h1>`;
+    const tail=`<p class="cap" style="margin-top:1.6rem">${PAGES.fun.spec}</p><p class="soft">${SOFT.fun[0]} <button class="linkish" data-go="talk#book">${SOFT.fun[1]}</button></p>`;
+    if(funItem) return head+renderFunItem(FUN.find(f=>f.id===funItem))+tail;
+    const sw=`<div class="fun-switch" aria-label="Sketch only: compare layouts">Sketch only, compare layouts: ${['A Wall','B Shelf','C Spotlight','D Float'].map(x=>`<button data-funview="${x[0]}" aria-pressed="${x[0]===funView}">${x}</button>`).join('')}</div>`;
+    let body='';
+    if(funView==='A') body=`<div class="fun-wall">${FUN.map(tile).join('')}</div>`;
+    if(funView==='B') body=`<div class="fun-shelf" tabindex="0" aria-label="The Fun: swipe sideways or use the arrows">${FUN.map(tile).join('')}</div>
+      <div class="car-nav shelf-nav"><button data-shelf="-1" aria-label="Previous piece">‹</button><button data-shelf="1" aria-label="Next piece">›</button></div>`;
+    if(funView==='D') body=`<div class="fun-float">${FUN.map(tile).join('')}</div>`;
+    if(funView==='C') body=`<div class="fun-c"><div class="fun-strip" role="tablist" aria-label="The Fun">${FUN.map((f,i)=>`<button role="tab" data-spot="${i}" aria-selected="${i===(window.__funSpot||0)}">${media(f.cover,'','')}<span>${f.t.split(':')[0]}</span></button>`).join('')}</div><div class="fun-spot-wrap">${spot(window.__funSpot||0)}</div></div>`;
+    return head+`<p class="lede">${PAGES.fun.l}</p>`+(new URLSearchParams(location.search).get('fun')?sw:'')+body+tail;
+  }
+  function spot(i){ const f=FUN[i];
+    return `<div class="fun-spot"><button class="stage" data-fun="${f.id}" aria-label="Open ${esc(f.t)}">${media(f.cover,f.t,'cv')}</button>
+      <div><h2>${f.t}</h2><p class="sl">${f.line}</p><button class="ghost" data-fun="${f.id}">See ${f.posters?'all four posters':f.mic?'the clip':'the work'}</button></div></div>`; }
+  // Posters: one at a time, write-up beside it, arrows flip in place (no scrolling)
+  function posterRow(f,i){ const n=f.pieces.length, [src,cap,wu]=f.pieces[i];
+    return `<figure class="poster-row"><button class="zoom" data-zoom="${src}" data-cap="${esc(cap)}" aria-label="Expand: ${esc(cap)}"><img src="${src}" alt="${esc(cap)}"></button>
+      <figcaption><h2>${cap}</h2><p>${wu}</p><div class="car-nav" style="justify-content:flex-start;margin-top:1.2rem"><button data-pstep="${(i-1+n)%n}" aria-label="Previous poster">‹</button><span class="car-count">${i+1} / ${n}</span><button data-pstep="${(i+1)%n}" aria-label="Next poster">›</button></div></figcaption></figure>`; }
+  function renderFunItem(f){
+    const i=FUNIDS.indexOf(f.id), nx=FUN[(i+1)%FUN.length];
+    let body='';
+    if(f.posters) body=`<div class="pstep">${posterRow(f,0)}</div>`;
+    else if(f.mic) body=`<figure class="svc-proof"><button class="proof" data-play="t_7AbjAEJAU"><img src="${YT}" alt="Boiler Room LA: heds"></button><figcaption>Boiler Room LA: heds, starting at my intro · tap to play</figcaption></figure>`;
+    else body=`<div class="carousel"><div class="track" tabindex="0" aria-label="The work: swipe or use the arrows">${f.pieces.map(([src,cap])=>`<figure class="slide fl"><button class="img zoom" data-zoom="${src}" data-cap="${esc(cap)}" aria-label="Expand: ${esc(cap)}">${media(src,cap,'')}</button><figcaption>${cap}</figcaption></figure>`).join('')}</div>
+        <div class="car-nav"><button data-car="-1" aria-label="Previous piece">‹</button><span class="car-count">1 / ${f.pieces.length}</span><button data-car="1" aria-label="Next piece">›</button></div></div>`;
+    return `<h2 style="font-size:clamp(1.5rem,3.4vw,2.2rem);margin:.2rem 0 1rem">${f.t}</h2>${body}
+      ${f.wu?`<p class="wu">${f.wu}</p>`:''}${f.credit?`<p class="cap" style="margin-top:.8rem">${f.credit}</p>`:''}
+      <div class="end"><button class="linkish" data-fun="${nx.id}">Next: ${nx.t}</button></div>`;
+  }
+  panel.addEventListener('click',e=>{
+    const v=e.target.closest('[data-funview]'); if(v){ funView=v.dataset.funview; const u=new URL(location.href); u.searchParams.set('fun',funView); history.replaceState(history.state,'',u); panel.innerHTML=render('fun'); setupMotion(); return; }
+    const sh=e.target.closest('[data-shelf]'); if(sh){ const tr=panel.querySelector('.fun-shelf'), step=tr.children[0].offsetWidth+16; tr.scrollBy({left:step*(+sh.dataset.shelf),behavior:reduce?'auto':'smooth'}); return; }
+    const ps=e.target.closest('[data-pstep]'); if(ps){ const w=panel.querySelector('.pstep'); w.innerHTML=posterRow(FUN.find(x=>x.posters),+ps.dataset.pstep); w.querySelector(`[data-pstep]:${ps.getAttribute('aria-label').startsWith('Next')?'last-of-type':'first-of-type'}`).focus(); return; }
+    const sp=e.target.closest('[data-spot]'); if(sp){ window.__funSpot=+sp.dataset.spot; panel.querySelectorAll('[data-spot]').forEach(b=>b.setAttribute('aria-selected',b===sp)); panel.querySelector('.fun-spot-wrap').innerHTML=spot(window.__funSpot); return; }
+    const f=e.target.closest('[data-fun]'); if(f){ openTopic('fun'+(f.dataset.fun?'#'+f.dataset.fun:'')); }
+  });
+  // Inquiry form (Section 10): short, one optional budget question in free text, thank-you in place. Sketch only: nothing leaves the page.
+  const inquiryForm=()=>`<form class="inq" novalidate>
+    <div class="row2"><label>Your name<input name="name" autocomplete="name" required></label><label>Email<input name="email" type="email" autocomplete="email" required></label></div>
+    <fieldset><legend>Who are you?</legend>${['A local business','A brand','An event','Just me'].map((x,i)=>`<label class="chip"><input type="radio" name="who" value="${x}" ${i?'':'required'}><span>${x}</span></label>`).join('')}</fieldset>
+    <fieldset><legend>What do you need? <small>Pick any</small></legend>${['Copywriting & Creative Concepts','Content Creation','Hosting / MC','Writing','Not sure yet'].map(x=>`<label class="chip"><input type="checkbox" name="need" value="${x}"><span>${x}</span></label>`).join('')}</fieldset>
+    <label>When do you need it?<select name="when"><option value="">Choose one</option><option>As soon as possible</option><option>Within a month</option><option>In 1–3 months</option><option>Just exploring</option></select></label>
+    <label>Do you have a budget in mind? <small>Optional</small><input name="budget" placeholder="A number, a range, or not sure yet"></label>
+    <label>Tell me about the project<textarea name="details" rows="4" required></textarea></label>
+    <p class="inq-err" role="alert" hidden></p>
+    <button class="send" type="submit">Send inquiry</button>
+  </form>
+  <div class="inq-done" hidden tabindex="-1"><h3>Got it, thank you.</h3><p>I reply within one business day. Want to skip the wait? <button class="linkish" data-go="talk#book">Book a call.</button></p></div>`;
+  panel.addEventListener('submit',e=>{ const f=e.target.closest('.inq'); if(!f) return; e.preventDefault();
+    const err=f.querySelector('.inq-err'), bad=[];
+    const E=f.elements; if(!E['name'].value.trim()) bad.push('your name'); if(!/^\S+@\S+\.\S+$/.test(E['email'].value.trim())) bad.push('a valid email'); if(!E['details'].value.trim()) bad.push('a few lines about the project');
+    if(bad.length){ err.textContent='Add '+(bad.length>1?bad.slice(0,-1).join(', ')+' and '+bad.at(-1):bad[0])+' to send.'; err.hidden=false; return; }
+    err.hidden=true; f.hidden=true; const d=f.nextElementSibling; d.hidden=false; d.focus(); });
+  panel.addEventListener('input',e=>{ const f=e.target.closest('.inq'); if(f) f.querySelector('.inq-err').hidden=true; });
+  // How I work: lives on Let's Talk (what happens after you reach out)
+  const STEPS=[['Talk','A quick intro call. You tell me what you need, I ask the questions that matter.'],['Ideas','I come back with directions, not one guess. We pick together and sharpen it.'],['Make it work','Final copy, content or the night itself, delivered and ready to use. Then I stay in touch.']];
+  const howWork=()=>`<h2 class="how-title" id="b-how">How I work</h2><ol class="flow">${STEPS.map(([h,p])=>`<li><b>${h}</b><span>${p}</span></li>`).join('')}</ol>`;
+  function render(key){
+    const P=PAGES[key]; if(!P) return '';
+    if(key==='fun') return renderFun();
+    if(P.custom==='services') return renderServices();
+    const zoomBtn=(img,h)=>`<button class="img zoom" data-zoom="${img}" data-cap="${h.replace(/"/g,'&quot;')}" aria-label="Expand: ${h.replace(/"/g,'&quot;')}">${/\.mp4$/.test(img)?`<video src="${img}" autoplay muted loop playsinline aria-label="${h.replace(/"/g,'&quot;')}"></video>`:`<img src="${img}" alt="${h.replace(/"/g,'&quot;')}" loading="lazy">`}</button>`;
+    if(P.before){ // case study: the work is a swipeable carousel
+      const slides=P.b.filter(b=>b[4]).map(([id,h,p,go,img])=>`<figure class="slide fl">${zoomBtn(img,h)}<figcaption>${h}</figcaption></figure>`).join('');
+      var carousel=`<div class="carousel"><div class="track" tabindex="0" aria-label="The work: swipe or use the arrows">${slides}</div>
+        <div class="car-nav"><button data-car="-1" aria-label="Previous piece">‹</button><span class="car-count">1 / ${P.b.filter(b=>b[4]).length}</span><button data-car="1" aria-label="Next piece">›</button></div></div>`;
+    }
+    if(P.cards){ var cardsHtml=`<div class="cards">${P.cards.map(([go,t,m,line,img])=>`<button class="card fl" data-go="${go}"><img src="${img}" alt="${t} key visual"><span class="card-t">${t}</span><span class="card-m">${m}</span><span class="card-l">${line}</span></button>`).join('')}</div>`; }
+    const more=x=>x?x.map(([im,c])=>`<button class="zoom" hidden data-zoom="${im}" data-cap="${c.replace(/"/g,'&quot;')}" aria-label="Expand: ${c.replace(/"/g,'&quot;')}"></button>`).join(''):'';
+    const blocks=P.cards?cardsHtml:P.before?carousel:P.b.map(([id,h,p,go,img,x])=> P.img
+      ? `<div class="block" ${id?`id="b-${id}"`:''}>${img?`<button class="img zoom" data-zoom="${img}" data-cap="${h.replace(/"/g,'&quot;')}" aria-label="Expand: ${h.replace(/"/g,'&quot;')}">${/\.mp4$/.test(img)?`<video src="${img}" autoplay muted loop playsinline aria-label="${h.replace(/"/g,'&quot;')}"></video>`:`<img src="${img}" alt="${h.replace(/"/g,'&quot;')}" loading="lazy">`}</button>`:`<div class="img">${h}</div>`}${more(x)}<div class="cap">${img?h:(p||'')}${x?` · ${x.length+1} pieces, tap to see them all`:''}</div>${img&&p?`<p class="wu">${p}</p>`:''}</div>`
+      : `<div class="block" ${id?`id="b-${id}"`:''}><h2>${go?`<button class="linkish" data-go="${go}">${h}</button>`:h}</h2><p>${p}</p>${id==='inquiry'?inquiryForm():''}</div>`).join('');
+    const story=arr=>(arr||[]).map(([h,p])=>`<section class="story fl"><h2>${h}</h2><p>${p}</p></section>`).join('');
+    const facts=P.facts?`<dl class="facts">${P.facts.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`:'';
+    return `<button class="close" data-close aria-label="Close and go back to the nucleus">Close</button>
+      <h1>${P.t}</h1>${P.m?`<p class="meta">${P.m}</p>`:''}${facts}${P.l?`<p class="lede">${P.l}</p>`:''}${story(P.before)}
+      ${P.before?'<h2 class="work-title">The work</h2>':''}${blocks}${key==='talk'?howWork():''}${story(P.after)}
+      ${P.spec?`<p class="cap" style="margin-top:1.6rem">${P.spec===true?SPEC:P.spec}</p>`:''}
+      ${P.next?`<div class="end"><button class="linkish" data-go="${P.next[0]}">${P.next[1]}</button></div>`:''}
+      ${SOFT[key]?`<p class="soft">${SOFT[key][0]} <button class="linkish" data-go="talk#book">${SOFT[key][1]}</button></p>`:''}`;
+  }
+  function openTopic(href,fromHistory){
+    const [key,anchor]=href.split('#'); if(!PAGES[key]) return;
+    if(openId) toggle(openId);
+    if(key==='fun'){ funItem=FUNIDS.includes(anchor)?anchor:null; }
+    current=key; document.body.classList.toggle('on-talk',key==='talk'); web.classList.add('docked'); panel.innerHTML=`<button class="back" data-back aria-label="Go back">‹ Back</button>`+render(key); panel.classList.add('show'); panel.scrollTop=0;
+    if(!fromHistory) navStack.push(href);
+    NODES.forEach(n=>n.el.classList.toggle('current',n.id===topicNode[key]));
+    setupMotion();
+    if(anchor&&!(key==='fun'&&funItem)){const t=panel.querySelector('#b-'+anchor); if(t){ if(t.classList.contains('svc-tab')) selectSvc(+t.dataset.svc); else setTimeout(()=>t.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'}),380);}}
+    if(!fromHistory) history.pushState({p:href},'','?p='+key+keepFont()+(anchor?'#'+anchor:''));
+    panel.querySelector('[data-close]').focus({preventScroll:true});
+  }
+  function closeTopic(fromHistory){
+    if(!current) return; current=null; if(!fromHistory) navStack=[]; document.body.classList.remove('on-talk'); web.classList.remove('docked'); panel.classList.remove('show');
+    NODES.forEach(n=>n.el.classList.remove('current'));
+    if(!fromHistory) history.pushState({},'',location.pathname+keepFontQ());
+  }
+  const fontParam=new URLSearchParams(location.search).get('font');
+  const palParam=new URLSearchParams(location.search).get('palette');
+  const lifeParam=new URLSearchParams(location.search).get('life');
+  const keepFont=()=>(new URLSearchParams(location.search).get('nav')?'&nav='+new URLSearchParams(location.search).get('nav'):'')+(new URLSearchParams(location.search).get('fun')?'&fun='+new URLSearchParams(location.search).get('fun'):'')+(fontParam?'&font='+fontParam:'')+(palParam?'&palette='+palParam:'')+(lifeParam?'&life='+lifeParam:''); const keepFontQ=()=>{const k=keepFont(); return k?'?'+k.slice(1):'';};
+  panel.addEventListener('click',e=>{const g=e.target.closest('[data-go]'); if(g) openTopic(g.dataset.go); if(e.target.closest('[data-close]')) closeTopic();});
+  center.addEventListener('click',e=>{e.preventDefault(); if(current!=='about') openTopic('about');}); // photo always means About (Kel, 2026-12-23); "Kel" and Close go home
+  document.querySelectorAll('nav a,.bar>.btn').forEach(a=>a.addEventListener('click',e=>{e.preventDefault(); const u=new URL(a.href); openTopic(u.searchParams.get('p')+(u.hash||''));
+    document.getElementById('menu').classList.remove('open');}));
+  document.querySelector('[data-home]').addEventListener('click',e=>{e.preventDefault(); closeTopic();});
+  // Back: one step back through what you opened; arriving from a shared link, it goes up a level (piece → its section → home)
+  let navStack=[];
+  const parentOf=()=>{ if(current==='fun'&&funItem) return 'fun'; if(current==='playstation'||current==='tayst') return 'campaigns'; return null; };
+  panel.addEventListener('click',e=>{ if(!e.target.closest('[data-back]')) return;
+    if(navStack.length>1) history.back(); else { const up=parentOf(); navStack=[]; up?openTopic(up):closeTopic(); } });
+  addEventListener('popstate',()=>{ navStack.pop();const p=new URLSearchParams(location.search).get('p'); p?openTopic(p+(location.hash||''),true):closeTopic(true);});
+  document.addEventListener('keydown',e=>{ if(e.key!=='Escape') return; if(!lb.hidden){ lbClose(); return; } if(openId) toggle(openId); else if(current) closeTopic(); });
+  web.addEventListener('click',e=>{if((e.target===web||e.target===svg)&&openId)toggle(openId)});
+
+  // ---------- Section 9 motion inside a topic: gentle float-in, lit lines, carousel ----------
+  let floatObs=null;
+  function setupMotion(){
+    // gentle float: each story section and piece rises slightly as it arrives (A, never snapping)
+    if(floatObs) floatObs.disconnect();
+    panel.querySelectorAll('.block').forEach(b=>b.classList.add('fl'));
+    if(reduce||!('IntersectionObserver' in window)){ panel.querySelectorAll('.fl').forEach(e=>e.classList.add('in')); }
+    else { floatObs=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); floatObs.unobserve(e.target);} }),{root:panel,threshold:0.12});
+           panel.querySelectorAll('.fl').forEach(e=>floatObs.observe(e)); }
+    // one key line per case study lights up word by word as you scroll to it
+    panel.querySelectorAll('.litline').forEach(el=>{ el.innerHTML=el.textContent.split(/(\s+)/).map(w=>/\s+/.test(w)?w:`<span class="w">${w}</span>`).join(''); });
+    litUpdate();
+    // carousel arrows + counter
+    const tr=panel.querySelector('.track'); if(tr){ const cnt=panel.querySelector('.car-count'), n=tr.children.length;
+      const idx=()=>{ let best=0,bd=1e9; [...tr.children].forEach((c,i)=>{ const d=Math.abs(c.offsetLeft-tr.scrollLeft); if(d<bd){bd=d;best=i;} }); return best; };
+      tr.addEventListener('scroll',()=>{ cnt.textContent=(idx()+1)+' / '+n; },{passive:true});
+      panel.querySelectorAll('[data-car]').forEach(b=>b.addEventListener('click',()=>{ const i=Math.max(0,Math.min(n-1,idx()+(+b.dataset.car))); tr.scrollTo({left:tr.children[i].offsetLeft-tr.offsetLeft,behavior:reduce?'auto':'smooth'}); }));
+      tr.addEventListener('keydown',e=>{ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){ e.preventDefault(); panel.querySelector(`[data-car="${e.key==='ArrowRight'?1:-1}"]`).click(); } });
+    }
+  }
+  function litUpdate(){
+    const pr=panel.getBoundingClientRect();
+    panel.querySelectorAll('.litline').forEach(el=>{ const r=el.getBoundingClientRect(), ws=el.querySelectorAll('.w');
+      const start=pr.top+pr.height*0.9, end=pr.top+pr.height*0.35; // starts lighting as it enters, fully lit by the upper middle
+      const prog=reduce?1:Math.max(0,Math.min(1,(start-(r.top+r.height/2))/(start-end)));
+      const k=Math.round(prog*ws.length); ws.forEach((w,i)=>w.classList.toggle('on',i<k)); });
+  }
+  panel.addEventListener('scroll',litUpdate,{passive:true});
+
+  // ---------- Expand a picture (lightbox), then go back ----------
+  const lb=document.getElementById('lightbox'), lbImg=lb.querySelector('img'), lbVid=lb.querySelector('video'), lbCap=lb.querySelector('figcaption'); let lbList=[], lbI=0, lbFrom=null;
+  function lbShow(i){ lbI=(i+lbList.length)%lbList.length; const z=lbList[lbI], v=/\.mp4$/.test(z.dataset.zoom); lbImg.hidden=v; lbVid.hidden=!v; if(v){lbVid.src=z.dataset.zoom; lbVid.play();} else {lbVid.pause(); lbVid.removeAttribute('src'); lbImg.src=z.dataset.zoom; lbImg.alt=z.dataset.cap;} lbCap.textContent=z.dataset.cap+'  ·  '+(lbI+1)+' of '+lbList.length; }
+  function lbOpen(btn){ lbList=[...panel.querySelectorAll('[data-zoom]')]; lbFrom=btn; lbShow(lbList.indexOf(btn)); lb.hidden=false; requestAnimationFrame(()=>lb.classList.add('show')); lb.querySelector('.lb-close').focus(); }
+  function lbClose(){ lbVid.pause(); lb.classList.remove('show'); setTimeout(()=>lb.hidden=true,200); if(lbFrom) lbFrom.focus({preventScroll:true}); }
+  panel.addEventListener('click',e=>{const z=e.target.closest('[data-zoom]'); if(z) lbOpen(z);});
+  lb.addEventListener('click',e=>{const a=e.target.closest('[data-lb]'); if(a){ if(a.dataset.lb==='close') lbClose(); else lbShow(lbI+(a.dataset.lb==='next'?1:-1)); } else if(e.target===lb||e.target.tagName==='FIGURE') lbClose(); });
+  document.addEventListener('keydown',e=>{ if(lb.hidden) return; if(e.key==='ArrowRight') lbShow(lbI+1); if(e.key==='ArrowLeft') lbShow(lbI-1); });
+  let tx0=null; lb.addEventListener('touchstart',e=>tx0=e.touches[0].clientX,{passive:true}); lb.addEventListener('touchend',e=>{ if(tx0===null) return; const dx=e.changedTouches[0].clientX-tx0; if(Math.abs(dx)>50) lbShow(lbI+(dx<0?1:-1)); tx0=null; });
+
+  // ---------- Hover preview ----------
+  function showPrev(o,e){ if(matchMedia('(hover:none)').matches) return;
+    const img=prev.querySelector('img'), p=prev.querySelector('p');
+    if(o[2]){img.src=o[2]; img.style.display='block'; prev.classList.remove('textonly');} else {img.removeAttribute('src'); img.style.display='none'; prev.classList.add('textonly');}
+    p.textContent=o[3]; movePrev(e); prev.classList.add('show'); }
+  // The preview appears in the middle of the nucleus, over the photo: the center shows what you're pointing at, and never covers a node
+  function movePrev(){ const r=center.querySelector('.photo').getBoundingClientRect(); prev.style.left=(r.left+r.width/2)+'px'; prev.style.top=(r.top+r.height/2)+'px'; }
+  function hidePrev(){ prev.classList.remove('show'); }
+
+  // ---------- Layout: the nucleus, or the dock when a topic is open ----------
+  const P0={};
+  const WAKE = !reduce && !new URLSearchParams(location.search).get('p') ? performance.now() : null; // Section 9 signature moment
+  const easeOut=x=>1-Math.pow(1-Math.max(0,Math.min(1,x)),3);
+  const ease=(o,k,v)=>{ o[k]=(o[k]===undefined||reduce)?v:o[k]+(v-o[k])*0.16; return o[k]; };
+  function frame(t){
+    svg.innerHTML='';
+    const s=reduce?0:t/1000, phone=isPhone(), stack=innerWidth<=1024, w=web.clientWidth, h=web.clientHeight;
+    NODES.forEach(n=>{const target=current?0:((n.id===openId||n.hover)?0.85:0.28); n.glow=reduce?target:n.glow+(target-n.glow)*0.1;});
+    if(current){
+      web.style.minHeight=phone?'620px':'';
+      ease(P0,'cx',phone?28:52); ease(P0,'cy',phone?34:44);
+      center.style.left=P0.cx+'px'; center.style.top=P0.cy+'px';
+      // dock: the four nodes sit in one row at the bottom, spaced by their real widths so they never overlap
+      // the four sections appear ONCE, in a row at the top next to the photo (they replace the menu)
+      const ws=NODES.map(n=>n.el.querySelector('button').offsetWidth), sp=phone?4:14, tot=ws.reduce((a,b)=>a+b,0)+sp*3;
+      const left=phone?54:96; let xx=phone? Math.max(left,w-8-tot) : left; // phone: right-aligned so nothing touches the edge
+      NODES.forEach((n,i)=>{ const x=ease(n,'px',xx+ws[i]/2), y=ease(n,'py',phone?34:44); xx+=ws[i]+sp; n.el.style.left=x+'px'; n.el.style.top=y+'px'; });
+    } else {
+      const rx=phone?w*0.36:Math.min(w*0.34,400), ry=phone?Math.min(w*0.37,145):Math.min(h*0.33,215), r=ry;
+      const open=NODES.find(n=>n.id===openId);
+      const topOpen=stack&&open&&Math.sin(open.angle*Math.PI/180)<0, listH=open?open.optEls.length*46+10:0;
+      shift+=((topOpen?listH:0)-shift)*(reduce?1:0.15);
+      const cx=w/2, cy=(phone?r+120:(stack?Math.min(h/2,r+150):h/2))+shift;
+      web.style.minHeight=stack?Math.max(560,cy+r+80+(open&&!topOpen?listH+30:0))+'px':'';
+      const turn=Math.sin(s*0.18)*6*Math.PI/180;
+      const ccx=ease(P0,'cx',cx), ccy=ease(P0,'cy',cy+(phone?0:12)); center.style.left=ccx+'px'; center.style.top=ccy+'px';
+      const wt = WAKE!==null ? t-WAKE : 99999; // ms since the page woke up
+      if(wt<1800){ const e0=easeOut(wt/700); center.style.opacity=e0; center.style.transform=`translate(-50%,-50%) scale(${0.86+0.14*e0})`; }
+      else if(center.style.opacity!==''){ center.style.opacity=''; center.style.transform=''; }
+      NODES.forEach(n=>{
+        const a=n.angle*Math.PI/180+turn;
+        const nh=n.el.querySelector('button').offsetWidth/2+8; // keep every node fully on screen, even with a thumbnail inside
+        const x=ease(n,'px',Math.max(nh,Math.min(w-nh,cx+rx*Math.cos(a)+Math.sin(s*0.6+n.phase)*3))), y=ease(n,'py',cy+ry*Math.sin(a)+Math.cos(s*0.5+n.phase)*3);
+        let dx=x, dy=y;
+        if(wt<1800){ const ei=easeOut((wt-350-NODES.indexOf(n)*120)/900); dx=cx+(x-cx)*ei; dy=cy+(y-cy)*ei; n.el.style.opacity=ei; }
+        else if(n.el.style.opacity!=='') n.el.style.opacity='';
+        n.el.style.left=dx+'px'; n.el.style.top=dy+'px';
+        const ey=y<cy? y+n.el.offsetHeight/2+4 : y; // threads stop under the label, never through it
+        line(`M${cx},${cy} Q${(cx+x)/2+(ey-cy)*0.12},${(cy+ey)/2-(x-cx)*0.12} ${x},${ey}`, n.glow);
+        const k=n.optEls.length;
+        n.optEls.forEach((o,j)=>{
+          const half=o.offsetWidth/2+8; let ox,oy;
+          if(stack){ const up=Math.sin(a)<0; ox=x; oy=up? y-58-(k-1-j)*46 : y+58+j*46; }
+          else{ const sx=Math.cos(a)>0?1:-1, nb=n.el.querySelector('button').offsetWidth/2; ox=x+sx*(nb+34+o.offsetWidth/2); oy=y+(j-(k-1)/2)*40+(Math.sin(a)>0?14:-14); }
+          ox=Math.max(half,Math.min(w-half,ox)); oy=Math.max(18,oy);
+          o.style.left=ox+'px'; o.style.top=oy+'px';
+          if(n.id===openId) line(`M${x},${y} L${ox},${oy}`, n.glow, 'optline');
+        });
+      });
+    }
+    requestAnimationFrame(frame);
+  }
+  const THREADS=new URLSearchParams(location.search).get('threads')==='1'; // Section 9: threads are invisible; the nodes keep the shape
+  function line(d,op,cls){ if(!THREADS||op<0.02) return; const p=document.createElementNS('http://www.w3.org/2000/svg','path'); p.setAttribute('d',d); p.setAttribute('stroke-opacity',op); if(cls)p.setAttribute('class',cls); svg.appendChild(p); }
+  requestAnimationFrame(frame);
+
+  // Sketch only: compare how a node behaves when clicked (?nav=A|B|C)
+  if(new URLSearchParams(location.search).get('nav')){
+    const bar=document.createElement('div'); bar.className='nav-switch';
+    bar.innerHTML='Sketch only, compare: '+[['A','Straight to the page'],['B','Peek on hover, click goes in'],['C','Click shows options (now)']].map(([k,l])=>{const u=new URL(location.href); u.searchParams.set('nav',k); u.searchParams.delete('p'); u.hash=''; return `<a href="${u.pathname+u.search}" aria-current="${k===NAV}">${k}. ${l}</a>`;}).join('');
+    document.body.appendChild(bar);
+  }
+  // Arriving on a shared link (?p=tayst) opens that topic straight away
+  (function(){const p=new URLSearchParams(location.search).get('p'); if(p) openTopic(p+(location.hash||''),true);})();
+
+  // First-visit hint: once, Services opens on its own and closes again (skipped if the visitor acts first; ?hint replays it)
+  (function(){
+    let touched=false; ['pointerdown','keydown','wheel','touchstart'].forEach(e=>addEventListener(e,()=>touched=true,{once:true,passive:true}));
+    let seen=false; try{seen=localStorage.getItem('kel-hint-seen')==='1';}catch(e){}
+    if((seen && !location.search.includes('hint')) || current || NAV==='A' || (NAV==='B'&&!canHover)) return;
+    setTimeout(()=>{ if(touched||openId||current) return; toggle('services'); setTimeout(()=>{ if(openId==='services') toggle('services'); },2000);
+      try{localStorage.setItem('kel-hint-seen','1');}catch(e){} },1650); // the last beat of the wake-up, not a second moment
+  })();
+  const tg=document.querySelector('.menu-toggle'), m=document.getElementById('menu');
+  tg.addEventListener('click',()=>{const o=m.classList.toggle('open');tg.setAttribute('aria-expanded',o);});
+</script>
+</body>
+</html>

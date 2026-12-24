@@ -50,7 +50,7 @@ _Everything still to review, finish, or revisit, sorted by section. Checked at t
 | | Fix the Universal event copy typos | To complete | Build |
 | | Compress the large files (29 MB PNG, 26 MB GIF → video) | To complete | Build |
 | **4. Site map** | Book-a-call level: revisit A vs. B vs. middle ground | To revisit | End review |
-| **12. Mobile & Accessibility** | Sticky ‹ Back / Close float over the text when you scroll a page; give them a frosted strip | Polish | Section 12 |
+| **12. Mobile & Accessibility** | ~~Sticky ‹ Back / Close float over the text when you scroll~~ ✅ 2026-12-23: frosted strip added | Polish | Done |
 | **5. Interface** | ~~**Node click on Home**~~ ✅ 2026-12-23: **A, straight to the page** (Kel: "perfect"), plus a **‹ Back** button on every page | Kel's call | Done |
 | **5. Interface** | ~~**The Fun layout:** pick A Wall / B Shelf / C Spotlight / D Float~~ ✅ 2026-12-23: **B Shelf** (Kel: "great! Love that one") | Kel's call | Done |
 | **3. Content** | ~~**Taco Bell packet ad**~~ ✅ 2026-12-23 (in The Fun: one item, 4 packets inside, write-up in full, solo credit) + **movie poster ads** (Kel's copy) → The Fun. ~~Movie posters~~ ✅ 2026-12-23: PDF copied in from Downloads; 4 posters pulled at full 2000×3000 (Project Hail Mary, Michael, Gladiator, The Truman Show), each with Kel's write-up. Credit: solo (_Copywriter: Kelvin Attabuatsi_), no year shown. Hail Mary: "grave" → **"great" distance** (Kel). Gladiator "trivial hope" kept as written (Kel). Gladiator: Option 1 chosen ("a real decision, one that was never given"). Kel keeps **"never given"** on purpose (2026-12-23). | Incoming from Kel | When ready |
@@ -923,8 +923,16 @@ _Plan details (free-tier limits) get re-checked at build start; plans change._
 - Sketch updated: Let's Talk says "A 20-minute video call"; the footer reads Email · Phone.
 
 ### ❓ Open (round 3)
-- ~~Budget field~~ ✅ 2026-12-23: **one optional free-text question**, "Do you have a budget in mind?" No ranges, nothing required.
+- ~~Budget field~~ ✅ 2026-12-23: first an optional free-text question, then **removed** the same day (Kel: keep budget for the call).
 - Phone: personal number or a free Google Voice number (Kel sets it up; not set up yet).
+
+### ✅ Decided (round 3, Kel's review of the form, 2026-12-23)
+- **Let's Talk has two subsections**, switched in place like Services: **Book a call** (default; the Calendly calendar, 20-min video) and **Send an inquiry** (the form). The header's Book a call opens the first; "Prefer email or a quick call?" sits under both; How I work below.
+- **"Just me" → "Individual."**
+- ~~Budget question~~ **removed**: budget stays a conversation for the call (Kel).
+- **New: "Any references?"** optional upload, PDF or images, up to 10 MB. _Note: file uploads usually need a paid tier of a form service, or files can go to a cloud folder; decide with the host (Section 14). Fallback: a "share a link" field._
+- **Confirmation simplified:** the boxed "Got it, thank you…" is gone; now one line: _"Sent. I reply within one business day."_ (wording open for Section 11).
+- Polish done early: a soft frosted strip behind the sticky ‹ Back / Close so they no longer sit on top of text.
 
 ### 🧪 Inquiry form, built in the sketch (2026-12-23)
 - Fields: **name · email** (required) · **who are you?** (a local business / a brand / an event / just me) · **what do you need?** (the 4 services + "not sure yet", pick any) · **when?** (ASAP / within a month / 1–3 months / just exploring) · **budget in mind?** (optional free text) · **about the project** (required).

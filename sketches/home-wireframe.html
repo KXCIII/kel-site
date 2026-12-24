@@ -769,7 +769,7 @@
       center.style.left=P0.cx+'px'; center.style.top=P0.cy+'px';
       // dock: the four nodes sit in one row at the bottom, spaced by their real widths so they never overlap
       // the four sections appear ONCE, in a row at the top next to the photo (they replace the menu)
-      const ROW=[{el:indiv},...NODES]; // The Individual first, right after the photo
+      const ROW=[...NODES.slice(0,3),{el:indiv},NODES[3]]; // Services · Campaigns · The Fun · The Individual · Let's Talk (Kel: The Individual leads into Let's Talk)
       const ws=ROW.map(n=>n.el.querySelector('button').offsetWidth), sp=phone?5:14;
       const left=phone?54:96, maxX=w-8, y0=phone?34:44, lineH=phone?32:44; let xx=left, line=0;
       ROW.forEach((n,i)=>{ if(xx+ws[i]>maxX && xx>left){ line++; xx=left; } // wraps onto a second line when the screen is too narrow (phones)

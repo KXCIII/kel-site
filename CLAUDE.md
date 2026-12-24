@@ -155,7 +155,7 @@ MCP connectors link Claude to outside services (calendars, hosts, design tools).
   - **The name "Kel" is not in the center**; it stays top-left in the header as "Kel · Multicreative Artist".
   - **Topics open in place:** clicking an option opens its panel on the Home screen; the photo shrinks to the top-left and the four nodes float up into **one row at the top** beside it _(changed 2026-12-19: no bottom dock)_.
   - **Sections appear once:** the nucleus is the menu. No separate menu in the header (only "Kel · Multicreative Artist" and Book a call). **The photo always opens About** (from Home and from inside any topic; Kel, 2026-12-23). Close / the "Kel" wordmark / Esc / browser back return to the nucleus. Every topic keeps its own address (`?p=…`).
-  - **The Individual chip** _(Kel, 2026-12-24)_: inside pages, the top row reads The Individual · Services · Campaigns · The Fun · Let's Talk (The Individual first, right after the photo; wraps to two lines on phones). On Home the photo is the door to it ("Tap to meet me", also on hover of the small photo).
+  - **The Individual chip** _(Kel, 2026-12-24)_: inside pages, the top row reads Services · Campaigns · The Fun · The Individual · Let's Talk (The Individual leads into Let's Talk; wraps to two lines on phones). On Home the photo is the door to it ("Tap to meet me", also on hover of the small photo).
   - **Book a call lands on Let's Talk** with the Book a call tab selected (Kel picked this, 2026-12-24).
   - **‹ Back on every page** _(Kel, 2026-12-23)_: top-left, mirroring Close. Steps back through what you opened; from a shared link it goes up a level (piece → its section → Home).
   - **Each topic shows only itself:** its content, the next item in the same topic, a small Book a call.

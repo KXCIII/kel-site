@@ -50,6 +50,7 @@ _Everything still to review, finish, or revisit, sorted by section. Checked at t
 | | Fix the Universal event copy typos | To complete | Build |
 | | Compress the large files (29 MB PNG, 26 MB GIF → video) | To complete | Build |
 | **4. Site map** | Book-a-call level: revisit A vs. B vs. middle ground | To revisit | End review |
+| **8. Imagery** | A picture on The Individual (About) page, e.g. the new headshot or a candid shot: look into it later (Kel, 2026-12-24) | Revisit | When the new photo arrives |
 | **10. Functionality** | Business email: Gmail as is / forward from the name domain / buy workwithktoday.com; phone: Google Voice or personal | Kel's call | Before build |
 | **10. Functionality** | Kel sets up Calendly (free): one 20-min video intro call; Claude embeds it at build | To complete | Before build |
 | **14. Hosting** | Cloudflare account (Kel creates it; Claude guides): host the site on Pages and switch on Web Analytics. **At go-live, Claude writes a setup brief (PDF) Kel can hand to another agent** (Kel asked 2026-12-23; tabled because nothing exists to set up yet) | Go-live | Go-live |
@@ -1023,7 +1024,7 @@ Legend: 🔒 Kel's approved words · ✅ Kel approved in review · ✍️ Claude
 - **About is named "The Individual"** (option C, from Kel's old site). The page shows "The Individual" as its title, then the statement "Who says you can't do it all?", the tagline and Kel's write-up.
 - **"Tap to meet me" helps people find it:** now shown under the photo on phones too (it was hidden before), and it pops up when you hover the small photo inside any page (desktop). The photo's screen-reader name: "The Individual: about Kel."
 - **Book a call → Let's Talk:** three landing options shown; **Kel picked A** (as it is now: the page names the place, the selected tab matches the button).
-- **"The Individual" is its own chip in the top row**, first, right after the photo (Kel). It shows inside pages only; on Home the photo stays the door ("Tap to meet me"). The page itself no longer shows "The Individual" as a title: the headline is "Who says you can't do it all?" again (Kel: clear the title that popped up). On phones the top row wraps onto two lines so all five chips fit.
+- **"The Individual" is its own chip in the top row**, between The Fun and Let's Talk so it leads into Let's Talk (Kel, 2026-12-24; first placed right after the photo). It shows inside pages only; on Home the photo stays the door ("Tap to meet me"). The page itself no longer shows "The Individual" as a title: the headline is "Who says you can't do it all?" again (Kel: clear the title that popped up). On phones the top row wraps onto two lines so all five chips fit.
 
 ### ✅ Round 3 (2026-12-23)
 - **Hosting / MC** now includes shows (Kel): _"Whether it's an event, a launch, a show or a night out, I know how to bring a group together for a night to remember."_ The add-on line (A/B/C) is still Kel's pick; option B was applied by a mis-click and undone.

@@ -909,6 +909,17 @@ _Plan details (free-tier limits) get re-checked at build start; plans change._
 3. Pricing: "starting at" or "let's talk".
 4. Contact: public email, phone, socials, Fiverr.
 
+### ✅ Decided (round 1, 2026-12-23)
+- **Booking: Calendly**, one **20-minute video intro call**, embedded on Let's Talk. (Kel sets up the Calendly account and event; the site only needs the embed. No connector needed.)
+- **Pricing: "Let's talk" for now.** No numbers on the site; revisit "starting at" after a few small-business projects.
+- **Contact shown:** **email** (tap to email) and **phone** (tap to call). Kel asked what else is worth adding (see below).
+- **Budget field:** Kel asked for pros and cons first (no set budget yet beyond Fiverr work). See below.
+
+### ❓ Open (round 2)
+- Budget field: optional free-text "budget in mind?" vs none.
+- Extra contact options: Instagram, LinkedIn, Fiverr link, reply-time line.
+- Phone: personal number or a free second number (e.g. Google Voice) to keep the personal one private.
+
 ---
 
 ## Draft v1 reference (original notes)

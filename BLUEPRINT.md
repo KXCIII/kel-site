@@ -1021,8 +1021,8 @@ Legend: 🔒 Kel's approved words · ✅ Kel approved in review · ✍️ Claude
 
 ### ✅ Round 3 (2026-12-23)
 - **Hosting / MC** now includes shows (Kel): _"Whether it's an event, a launch, a show or a night out, I know how to bring a group together for a night to remember."_ The add-on line (A/B/C) is still Kel's pick; option B was applied by a mis-click and undone.
-- **Dove credit** (Kel, 2026-12-24): _Copywriter: Kelvin Attabuatsi · Graphics & Creative Direction: Aimee Hernandez_ (Aimee put the text on the wrappers).
-- **On the Mic moves to Services → Hosting / MC** (Kel, 2026-12-24): "quick ideas" doesn't fit hosting. The three Boiler Room LA: heds clips (WondaGurl · DJ Sliink · The Glitch Mob) sit beside the hosting offer as proof, one at a time, tap a name to switch, tap to play. The Fun is now only spec ideas (Dove, Taco Bell, movie posters); its Home hint reads "Spec ideas, just for fun" ✍️.
+- **Dove credit** (Kel, 2026-12-24): _Copywriter: Kelvin Attabuatsi · Graphics: Aimee Hernandez_ (Aimee put the text on the wrappers; Kel).
+- **On the Mic moves to Services → Hosting / MC** (Kel, 2026-12-24): "quick ideas" doesn't fit hosting. The three Boiler Room LA: heds clips (WondaGurl · DJ Sliink · The Glitch Mob) sit beside the hosting offer as proof, one at a time, tap a name to switch, tap to play. The Fun is now only spec ideas (Dove, Taco Bell, movie posters); its Home hint reads "Spec work" (Kel).
 - **About = Kel's original write-up** (from the old site), Kel's words with light punctuation only (comma after "Kelvin", space after "…", comma after "one another"). Last line set in bold. _2026-12-24: "Hey!" removed; now opens "I'm Kelvin (Kel) Attabuatsi, and I believe…" (Kel). Hosting add-on **C** as a placeholder: "…results-driven work, or a voice that can carry a room, I'm your person." (Kel)._ **This replaces the Section 1 "Version B" bio on About, on purpose (Kel, 2026-12-23).** Version B stays on file in Section 1.
 
 ---

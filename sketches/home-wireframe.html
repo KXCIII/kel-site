@@ -167,6 +167,7 @@
   .fun-shelf{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:.4rem .2rem 1.2rem;margin:0 -.2rem}
   .fun-shelf .ftile{flex:0 0 min(230px,66%);scroll-snap-align:start}
   .fun-shelf .ftile .cv{aspect-ratio:4/5}
+  .shelf-nav{margin-top:-.4rem}
   /* C. Spotlight: one piece big, the rest as a strip (like Services) */
   .fun-spot{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;align-items:center}
   .fun-spot .stage{border:0;padding:0;background:none;cursor:zoom-in;display:block;width:100%}
@@ -501,7 +502,7 @@
     {id:'mic',t:'On the Mic',line:'Boiler Room LA: heds',cover:YT,mic:true},
   ];
   const FUNIDS=FUN.map(f=>f.id); let funItem=null;
-  let funView=(new URLSearchParams(location.search).get('fun')||'C').toUpperCase(); if(!'ABCD'.includes(funView)) funView='C';
+  let funView=(new URLSearchParams(location.search).get('fun')||'B').toUpperCase(); if(!'ABCD'.includes(funView)) funView='B'; // Kel picked B Shelf (2026-12-23); ?fun=A|C|D still shows the others
   const esc=t=>t.replace(/"/g,'&quot;');
   const media=(src,alt,cls)=>/\.mp4$/.test(src)?`<video class="${cls}" src="${src}" autoplay muted loop playsinline aria-label="${esc(alt)}"></video>`:`<img class="${cls}" src="${src}" alt="${esc(alt)}" loading="lazy">`;
   const tile=f=>`<button class="ftile" data-fun="${f.id}">${media(f.cover,f.t,'cv')}<span class="ft">${f.t}</span><span class="fl2">${f.line}</span></button>`;
@@ -512,10 +513,11 @@
     const sw=`<div class="fun-switch" aria-label="Sketch only: compare layouts">Sketch only, compare layouts: ${['A Wall','B Shelf','C Spotlight','D Float'].map(x=>`<button data-funview="${x[0]}" aria-pressed="${x[0]===funView}">${x}</button>`).join('')}</div>`;
     let body='';
     if(funView==='A') body=`<div class="fun-wall">${FUN.map(tile).join('')}</div>`;
-    if(funView==='B') body=`<div class="fun-shelf" tabindex="0" aria-label="Swipe sideways">${FUN.map(tile).join('')}</div><p class="cap">Swipe or scroll sideways</p>`;
+    if(funView==='B') body=`<div class="fun-shelf" tabindex="0" aria-label="The Fun: swipe sideways or use the arrows">${FUN.map(tile).join('')}</div>
+      <div class="car-nav shelf-nav"><button data-shelf="-1" aria-label="Previous piece">‹</button><button data-shelf="1" aria-label="Next piece">›</button></div>`;
     if(funView==='D') body=`<div class="fun-float">${FUN.map(tile).join('')}</div>`;
     if(funView==='C') body=`<div class="fun-c"><div class="fun-strip" role="tablist" aria-label="The Fun">${FUN.map((f,i)=>`<button role="tab" data-spot="${i}" aria-selected="${i===(window.__funSpot||0)}">${media(f.cover,'','')}<span>${f.t.split(':')[0]}</span></button>`).join('')}</div><div class="fun-spot-wrap">${spot(window.__funSpot||0)}</div></div>`;
-    return head+`<p class="lede">${PAGES.fun.l}</p>`+sw+body+tail;
+    return head+`<p class="lede">${PAGES.fun.l}</p>`+(new URLSearchParams(location.search).get('fun')?sw:'')+body+tail;
   }
   function spot(i){ const f=FUN[i];
     return `<div class="fun-spot"><button class="stage" data-fun="${f.id}" aria-label="Open ${esc(f.t)}">${media(f.cover,f.t,'cv')}</button>
@@ -537,6 +539,7 @@
   }
   panel.addEventListener('click',e=>{
     const v=e.target.closest('[data-funview]'); if(v){ funView=v.dataset.funview; const u=new URL(location.href); u.searchParams.set('fun',funView); history.replaceState(history.state,'',u); panel.innerHTML=render('fun'); setupMotion(); return; }
+    const sh=e.target.closest('[data-shelf]'); if(sh){ const tr=panel.querySelector('.fun-shelf'), step=tr.children[0].offsetWidth+16; tr.scrollBy({left:step*(+sh.dataset.shelf),behavior:reduce?'auto':'smooth'}); return; }
     const ps=e.target.closest('[data-pstep]'); if(ps){ const w=panel.querySelector('.pstep'); w.innerHTML=posterRow(FUN.find(x=>x.posters),+ps.dataset.pstep); w.querySelector(`[data-pstep]:${ps.getAttribute('aria-label').startsWith('Next')?'last-of-type':'first-of-type'}`).focus(); return; }
     const sp=e.target.closest('[data-spot]'); if(sp){ window.__funSpot=+sp.dataset.spot; panel.querySelectorAll('[data-spot]').forEach(b=>b.setAttribute('aria-selected',b===sp)); panel.querySelector('.fun-spot-wrap').innerHTML=spot(window.__funSpot); return; }
     const f=e.target.closest('[data-fun]'); if(f){ openTopic('fun'+(f.dataset.fun?'#'+f.dataset.fun:'')); }

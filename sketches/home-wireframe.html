@@ -45,6 +45,10 @@
   /* Docked: a topic is open in place. Photo small top-left, nodes in a row at the bottom */
   .web.docked .photo{width:56px;height:56px;font-size:0}
   .web.docked .center small,.web.docked .node .hint{opacity:0}
+  .web.docked .center small{position:absolute;left:0;top:calc(100% + 8px);transform:none;white-space:nowrap;pointer-events:none;
+    background:rgba(255,255,255,.92);border:1px solid rgba(255,255,255,.95);border-radius:999px;padding:.25rem .7rem;box-shadow:0 10px 24px -14px rgba(20,21,26,.45);color:var(--ink)}
+  .web.docked .center:hover small,.web.docked .center:focus-visible small{opacity:1}
+  .panel .statement{font-size:clamp(1.6rem,3.4vw,2.5rem);line-height:1.08;margin:.15rem 0 .6rem;font-weight:600}
   .web.docked .node>button{padding:.4rem .9rem;font-size:.9rem}
   .panel{position:absolute;left:50%;transform:translate(-50%,16px);top:86px;bottom:74px;width:min(820px,calc(100% - 2rem));overflow:auto;z-index:5;
          background:#fff;border:1px solid var(--line);border-radius:26px;padding:2rem 2.2rem 2.5rem;opacity:0;pointer-events:none;transition:opacity .35s,transform .35s}
@@ -285,7 +289,6 @@
     .menu-toggle{display:inline-block}
     nav.open{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--paper);padding:1rem 1.25rem;border-bottom:1px solid var(--line)}
     .photo{width:120px;height:120px}
-    .center small{display:none}
     .node>button{padding:.45rem .85rem;font-size:.95rem}
     .web.docked .node>button{padding:.35rem .6rem;font-size:.8rem}
     .node .hint{display:none}
@@ -384,7 +387,7 @@
 <main>
   <div class="web" id="web">
     <svg id="lines" aria-hidden="true"></svg>
-    <a class="center" id="center" href="?p=about" aria-label="About Kel">
+    <a class="center" id="center" href="?p=about" aria-label="The Individual: about Kel">
       <div class="photo">New photo here</div>
       <small>Tap to meet me</small>
     </a>
@@ -412,7 +415,7 @@
              C:['"General Sans",sans-serif;font-weight:600','"General Sans",sans-serif'],D:['"Clash Display",sans-serif;font-weight:600','"Satoshi",sans-serif'],E:['"General Sans",sans-serif;font-weight:600','"General Sans",sans-serif']}[k];
     const disp = (k==='E'||k==='D') ? '"Clash Display",sans-serif;font-weight:600' : T[0];
     const st=document.createElement('style');
-    st.textContent=`body{font-family:${T[1]}} .node>button{font-family:${T[0]}} .mark,.panel h1{font-family:${disp}} .mark small{font-family:${T[1]};font-weight:400}`;
+    st.textContent=`body{font-family:${T[1]}} .node>button{font-family:${T[0]}} .mark,.panel h1,.panel .statement{font-family:${disp}} .mark small{font-family:${T[1]};font-weight:400}`;
     document.head.appendChild(st);
   })();
 
@@ -461,7 +464,7 @@
       ['dove','Dove: "Yes, there\'s other flavors."','','','previews/lg/dove-animated.mp4',[['previews/lg/dove-1.png','Dove: "Yes, there\'s other flavors."'],['previews/lg/dove-3.png','Dove wrapper'],['previews/lg/dove-4.png','Dove wrapper']]],
 ['tacobell','Taco Bell: The Sauce Packets','A sauce packet is the smallest ad surface there is. A few words, a couple of seconds to make a statement, and it either lands or it doesn’t. So I wrote one voice across all four heat levels, with each packet doing a different job. Mild plays with your head. “It’s only spicy if you believe it.” Hot wants you to think twice. “Let’s keep things mild.” Fire sends you to quench the heat. “This calls for a Baja Blast.” And Diablo doesn’t explain anything. It just dares you. “Yearn for the burn.”<span class="credit">Copywriter: Kelvin Attabuatsi</span>','','previews/lg/tb-packets.jpg',[['previews/lg/tb-mild.jpg','Mild: “It’s only spicy if you believe it.”'],['previews/lg/tb-hot.jpg','Hot: “Let’s keep things mild.”'],['previews/lg/tb-fire.jpg','Fire: “This calls for a Baja Blast.”'],['previews/lg/tb-diablo.jpg','Diablo: “Yearn for the burn.”']]],
       ['ideas','Quick ideas: short spec lines and product copy (more incoming)'],['mic','On the Mic: Boiler Room LA: heds, starting at Kel\'s intro','','',YT]]},
-    about:{t:'Who says you can\'t do it all?',l:'Left brain. Right brain. Both on your side.',b:[],
+    about:{t:'The Individual',st:'Who says you can’t do it all?',l:'Left brain. Right brain. Both on your side.',b:[],
       bio:['I’m Kelvin (Kel) Attabuatsi, and I believe the best ideas are born when both sides of the brain collide… right and left. Creative and analytical. Each enhancing one another, making for stronger, smarter work.','This balance shapes my approach to every project, combining creativity with strategy to deliver results. So if you’re looking for innovative, thoughtful, and results-driven work, or a voice that can carry a room, I’m your person.','But for now, I’ll let my words do the talking.']},
     talk:{t:'Let\'s Talk',l:'Book a call first; send an inquiry if you prefer. I reply within one business day.',b:[['book','Book a call','A 20-minute video call. Pick a time that works (Calendly goes here).'],['inquiry','Send an inquiry','Sketch: nothing is sent yet. The form service gets picked with the host (Section 14).'],['email','Email or call','Email and phone go here (Kel to provide).']]},
   };
@@ -658,7 +661,7 @@
     const story=arr=>(arr||[]).map(([h,p])=>`<section class="story fl"><h2>${h}</h2><p>${p}</p></section>`).join('');
     const facts=P.facts?`<dl class="facts">${P.facts.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`:'';
     return `<button class="close" data-close aria-label="Close and go back to the nucleus">Close</button>
-      <h1>${P.t}</h1>${P.m?`<p class="meta">${P.m}</p>`:''}${facts}${P.l?`<p class="lede">${P.l}</p>`:''}${P.bio?`<div class="bio">${P.bio.map(x=>`<p>${x}</p>`).join('')}</div>`:''}${story(P.before)}
+      <h1>${P.t}</h1>${P.st?`<p class="statement">${P.st}</p>`:''}${P.m?`<p class="meta">${P.m}</p>`:''}${facts}${P.l?`<p class="lede">${P.l}</p>`:''}${P.bio?`<div class="bio">${P.bio.map(x=>`<p>${x}</p>`).join('')}</div>`:''}${story(P.before)}
       ${P.before?'<h2 class="work-title">The work</h2>':''}${blocks}${key==='talk'?howWork():''}${story(P.after)}
       ${P.spec?`<p class="cap" style="margin-top:1.6rem">${P.spec===true?SPEC:P.spec}</p>`:''}
       ${P.next?`<div class="end"><button class="linkish" data-go="${P.next[0]}">${P.next[1]}</button></div>`:''}

@@ -1019,6 +1019,11 @@ Legend: 🔒 Kel's approved words · ✅ Kel approved in review · ✍️ Claude
 - **Dove Promises** (from Kel's new PDF): Kel's write-up added in full ("mid bite" → "mid-bite"); the three new full-foil wrappers (1290 px) replace the old cut-outs; **the animation stays first** (Kel: don't remove it). Captions use each wrapper's line. _Open: credit (solo or with Aimee)._
 - **Brand Voice:** install card shown again; not installed yet (installs happen on Kel's side).
 
+### ✅ Round 4 (2026-12-24)
+- **About is named "The Individual"** (option C, from Kel's old site). The page shows "The Individual" as its title, then the statement "Who says you can't do it all?", the tagline and Kel's write-up.
+- **"Tap to meet me" helps people find it:** now shown under the photo on phones too (it was hidden before), and it pops up when you hover the small photo inside any page (desktop). The photo's screen-reader name: "The Individual: about Kel."
+- **Book a call → Let's Talk:** three landing options shown (A now · B say it back · C title follows the tab). Waiting on Kel's pick.
+
 ### ✅ Round 3 (2026-12-23)
 - **Hosting / MC** now includes shows (Kel): _"Whether it's an event, a launch, a show or a night out, I know how to bring a group together for a night to remember."_ The add-on line (A/B/C) is still Kel's pick; option B was applied by a mis-click and undone.
 - **Dove credit** (Kel, 2026-12-24): _Copywriter: Kelvin Attabuatsi · Graphics: Aimee Hernandez_ (Aimee put the text on the wrappers; Kel).

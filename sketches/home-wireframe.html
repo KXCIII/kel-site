@@ -149,6 +149,69 @@
   .svc-detail .btn{padding:.45rem .95rem;font-size:.9rem;border:0;cursor:pointer;font:inherit;font-weight:600}
   .how-title{margin:2.6rem 0 1rem;font-size:1.35rem}
   .zoom[hidden]{display:none}
+
+  /* ---------- The Fun: layout options (?fun=A|B|C|D) + one shared item view ---------- */
+  .fun-switch{display:flex;gap:.35rem;align-items:center;flex-wrap:wrap;margin:0 0 1.2rem;font-size:.82rem;color:var(--soft)}
+  .fun-switch button{font:inherit;font-weight:600;border:1px solid var(--line);background:rgba(255,255,255,.7);border-radius:999px;padding:.25rem .7rem;cursor:pointer;color:var(--ink)}
+  .fun-switch button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .ftile{font:inherit;text-align:left;cursor:pointer;color:var(--ink);background:rgba(255,255,255,.6);border:1px solid rgba(255,255,255,.9);border-radius:20px;padding:.6rem .6rem .9rem;
+        box-shadow:0 22px 44px -28px rgba(20,21,26,.45);transition:transform .25s,box-shadow .25s;display:block;width:100%}
+  .ftile:hover{transform:translateY(-3px);box-shadow:0 28px 50px -26px rgba(112,82,245,.5)}
+  .ftile .cv{display:block;width:100%;border-radius:14px;object-fit:cover;background:#fff}
+  .ftile .ft{display:block;font-weight:600;font-size:1.02rem;margin:.6rem .2rem 0}
+  .ftile .fl2{display:block;font-size:.85rem;color:var(--mid);margin:.15rem .2rem 0}
+  /* A. Wall: everything on one screen, mixed shapes */
+  .fun-wall{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;align-items:start}
+  .fun-wall .ftile .cv{aspect-ratio:auto;max-height:300px;object-fit:contain}
+  /* B. Shelf: one row, swipe sideways */
+  .fun-shelf{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:.4rem .2rem 1.2rem;margin:0 -.2rem}
+  .fun-shelf .ftile{flex:0 0 min(230px,66%);scroll-snap-align:start}
+  .fun-shelf .ftile .cv{aspect-ratio:4/5}
+  /* C. Spotlight: one piece big, the rest as a strip (like Services) */
+  .fun-spot{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;align-items:center}
+  .fun-spot .stage{border:0;padding:0;background:none;cursor:zoom-in;display:block;width:100%}
+  .fun-spot .stage .cv{width:100%;max-height:min(40vh,380px);object-fit:contain;border-radius:18px;background:rgba(255,255,255,.6);box-shadow:0 30px 60px -34px rgba(20,21,26,.5);display:block}
+  .fun-spot h2{font-size:1.5rem;margin:0 0 .3rem}
+  .fun-spot .sl{color:var(--mid);margin:0 0 1rem}
+  .ghost{font:inherit;font-weight:600;cursor:pointer;color:var(--ink);background:rgba(255,255,255,.75);border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem}
+  .ghost:hover{border-color:var(--ink)}
+  .fun-c{display:grid;grid-template-columns:200px minmax(0,1fr);gap:1.6rem;align-items:start}
+  .fun-strip{display:flex;flex-direction:column;gap:.5rem;padding:.2rem}
+  .fun-strip button{width:100%}
+  .fun-strip button{flex:0 0 auto;font:inherit;font-size:.85rem;cursor:pointer;border:1.5px solid transparent;background:rgba(255,255,255,.65);border-radius:16px;padding:.35rem;display:flex;gap:.5rem;align-items:center;color:var(--ink)}
+  .fun-strip button img,.fun-strip button video{width:44px;height:44px;object-fit:cover;border-radius:10px}
+  .fun-strip button[aria-selected="true"]{border-color:#7052F5}
+  .fun-strip button span{padding-right:.5rem;font-weight:600}
+  /* D. Float: the pieces drift in their own space, like the nucleus */
+  .fun-float{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;padding:1rem .4rem 2rem}
+  .fun-float .ftile{animation:bob 9s ease-in-out infinite alternate}
+  .fun-float .ftile:nth-child(1){rotate:-2.5deg;margin-top:2.2rem;animation-delay:-1s}
+  .fun-float .ftile:nth-child(2){rotate:1.8deg;animation-delay:-4s}
+  .fun-float .ftile:nth-child(3){rotate:-1.2deg;margin-top:3.4rem;animation-delay:-2.5s}
+  .fun-float .ftile:nth-child(4){rotate:2.2deg;margin-top:.8rem;animation-delay:-6s}
+  .fun-float .ftile .cv{aspect-ratio:4/5}
+  @keyframes bob{from{translate:0 0}to{translate:0 -10px}}
+  @media (prefers-reduced-motion:reduce){ .fun-float .ftile{animation:none} }
+  /* The item view (shared by every option) */
+  .fun-back{margin:0 0 .8rem;font-size:.9rem}
+  .poster-row{display:grid;grid-template-columns:auto minmax(0,1fr);gap:1.8rem;align-items:center;padding:.4rem 0;margin:0}
+  .poster-row img{max-height:min(52vh,460px);width:auto;max-width:100%}
+  .poster-row .zoom{border:0;padding:0;background:none;cursor:zoom-in}
+  .poster-row img{border-radius:14px;display:block;box-shadow:0 26px 50px -30px rgba(20,21,26,.55)}
+  .poster-row h2{font-size:1.2rem;margin:0 0 .4rem}
+  .poster-row p{margin:0;color:var(--mid);line-height:1.6;max-width:46ch}
+  @media (max-width:700px){
+    .fun-wall,.fun-float{grid-template-columns:1fr 1fr}
+    .fun-spot{grid-template-columns:1fr;gap:1rem}
+    .fun-c{grid-template-columns:1fr;gap:1rem}
+    .fun-strip{flex-direction:row;overflow-x:auto}
+    .fun-strip button{width:auto}
+    .fun-spot .stage .cv{max-height:46vh}
+    .poster-row{grid-template-columns:1fr;gap:.8rem}
+    .poster-row .zoom{justify-self:center}
+    .fun-float .ftile:nth-child(n){margin-top:0}
+    .fun-float .ftile:nth-child(even){margin-top:1.6rem}
+  }
   .wu{max-width:62ch;margin:.9rem 0 0;line-height:1.6}
   .wu .credit{display:block;margin-top:.7rem;font-size:.85rem;color:var(--mid)}
   .flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;position:relative}
@@ -362,7 +425,7 @@
   const NODES=[
     {id:'services',label:'Services',hint:'What you can hire me for',opts:[['Copywriting & Creative Concepts','services#copy',0,'Taglines, headlines and campaign ideas people remember.'],['Content Creation','services#content',0,'Content for your channels, built around your brand.'],['Hosting / MC','services#hosting',0,'Events, stages and live moments with energy.'],['Writing','services#writing',0,'Website words, bios, anything that needs to read right.']]},
     {id:'campaigns',label:'Campaigns',hint:'Ads, start to finish',opts:[['PlayStation','playstation','previews/playstation.jpg','"No changes. Just improvements."'],['Tayst','tayst','previews/tayst.jpg','"Don\'t give up your seat."']]},
-    {id:'fun',label:'The Fun',hint:'Quick ideas + on the mic',opts:[['Dove wrappers','fun#dove','previews/dove.jpg','"Yes, there\'s other flavors."'],['Taco Bell packets','fun#tacobell','previews/tacobell.jpg','"Yearn for the burn."'],['Quick ideas','fun#ideas',0,'Short spec lines and product copy.'],['On the Mic','fun#mic',YT,'Boiler Room LA: heds']]},
+    {id:'fun',label:'The Fun',hint:'Spec ideas + on the mic',opts:[['Dove wrappers','fun#dove','previews/dove.jpg','"Yes, there\'s other flavors."'],['Taco Bell packets','fun#tacobell','previews/tacobell.jpg','"Yearn for the burn."'],['Movie posters','fun#posters','previews/movies.jpg','"Home is never too far."'],['On the Mic','fun#mic',YT,'Boiler Room LA: heds']]},
     {id:'talk',label:"Let's Talk",hint:'Book a quick intro call',action:true,opts:[['Book a call','talk#book',0,'A quick intro call. No pressure.'],['Send an inquiry','talk#inquiry',0,'Tell me about the project.'],['Email','talk#email',0,'Prefer email? That works too.']]},
   ];
   const ANG=[-62,18,138,212];
@@ -421,11 +484,69 @@
       </div>
       <p class="soft">Not sure which one fits? <button class="linkish" data-go="talk#book">That's what the call is for.</button></p>`;
   }
+
+  // ---------- The Fun: items, four layout options, one item view ----------
+  const FUN=[
+    {id:'dove',t:'Dove',line:'"Yes, there\'s other flavors."',cover:'previews/lg/dove-animated.mp4',
+      pieces:[['previews/lg/dove-animated.mp4','Dove: "Yes, there\'s other flavors." (animation)'],['previews/lg/dove-1.png','Dove: "Yes, there\'s other flavors."'],['previews/lg/dove-3.png','Dove wrapper'],['previews/lg/dove-4.png','Dove wrapper']]},
+    {id:'tacobell',t:'Taco Bell: The Sauce Packets',line:'“Yearn for the burn.”',cover:'previews/lg/tb-packets.jpg',
+      pieces:[['previews/lg/tb-packets.jpg','Taco Bell: all four heat levels'],['previews/lg/tb-mild.jpg','Mild: “It’s only spicy if you believe it.”'],['previews/lg/tb-hot.jpg','Hot: “Let’s keep things mild.”'],['previews/lg/tb-fire.jpg','Fire: “This calls for a Baja Blast.”'],['previews/lg/tb-diablo.jpg','Diablo: “Yearn for the burn.”']],
+      wu:'A sauce packet is the smallest ad surface there is. A few words, a couple of seconds to make a statement, and it either lands or it doesn’t. So I wrote one voice across all four heat levels, with each packet doing a different job. Mild plays with your head. “It’s only spicy if you believe it.” Hot wants you to think twice. “Let’s keep things mild.” Fire sends you to quench the heat. “This calls for a Baja Blast.” And Diablo doesn’t explain anything. It just dares you. “Yearn for the burn.”',
+      credit:'Copywriter: Kelvin Attabuatsi'},
+    {id:'posters',t:'Movie posters',line:'“Home is never too far.”',cover:'previews/lg/mp-project-hail-mary.jpg',posters:true,
+      pieces:[['previews/lg/mp-project-hail-mary.jpg','Project Hail Mary: “Home is never too far.”','Ryland Grace is sent across the universe on a mission with no real way back. I wanted one line to hold the grave distance and the goal at the same time, the one thing he is flying toward. Home.'],
+              ['previews/lg/mp-michael.jpg','Michael: “A stage set for greatness.”','People bought tickets without knowing what they were about to witness. Not many could command an audience like Michael, and the line points at everything that had to be built, rehearsed, and believed before he ever stepped into the light.'],
+              ['previews/lg/mp-gladiator.jpg','Gladiator: “Mercy is optional.”','In the arena, mercy was a real decision, that was never given. The line gives life to trivial hope… No one comes out alive.'],
+              ['previews/lg/mp-truman-show.jpg','The Truman Show: “Reality starts with him.”','Everything in Truman’s world was built for him, and almost none of it was real. The line says he is the one true thing in it, and marks the moment he stops living in their story and starts his own.']]},
+    {id:'mic',t:'On the Mic',line:'Boiler Room LA: heds',cover:YT,mic:true},
+  ];
+  const FUNIDS=FUN.map(f=>f.id); let funItem=null;
+  let funView=(new URLSearchParams(location.search).get('fun')||'C').toUpperCase(); if(!'ABCD'.includes(funView)) funView='C';
+  const esc=t=>t.replace(/"/g,'&quot;');
+  const media=(src,alt,cls)=>/\.mp4$/.test(src)?`<video class="${cls}" src="${src}" autoplay muted loop playsinline aria-label="${esc(alt)}"></video>`:`<img class="${cls}" src="${src}" alt="${esc(alt)}" loading="lazy">`;
+  const tile=f=>`<button class="ftile" data-fun="${f.id}">${media(f.cover,f.t,'cv')}<span class="ft">${f.t}</span><span class="fl2">${f.line}</span></button>`;
+  function renderFun(){
+    const head=`<button class="close" data-close aria-label="Close and go back to the nucleus">Close</button><h1>The Fun</h1>`;
+    const tail=`<p class="cap" style="margin-top:1.6rem">${PAGES.fun.spec}</p><p class="soft">${SOFT.fun[0]} <button class="linkish" data-go="talk#book">${SOFT.fun[1]}</button></p>`;
+    if(funItem) return head+renderFunItem(FUN.find(f=>f.id===funItem))+tail;
+    const sw=`<div class="fun-switch" aria-label="Sketch only: compare layouts">Sketch only, compare layouts: ${['A Wall','B Shelf','C Spotlight','D Float'].map(x=>`<button data-funview="${x[0]}" aria-pressed="${x[0]===funView}">${x}</button>`).join('')}</div>`;
+    let body='';
+    if(funView==='A') body=`<div class="fun-wall">${FUN.map(tile).join('')}</div>`;
+    if(funView==='B') body=`<div class="fun-shelf" tabindex="0" aria-label="Swipe sideways">${FUN.map(tile).join('')}</div><p class="cap">Swipe or scroll sideways</p>`;
+    if(funView==='D') body=`<div class="fun-float">${FUN.map(tile).join('')}</div>`;
+    if(funView==='C') body=`<div class="fun-c"><div class="fun-strip" role="tablist" aria-label="The Fun">${FUN.map((f,i)=>`<button role="tab" data-spot="${i}" aria-selected="${i===(window.__funSpot||0)}">${media(f.cover,'','')}<span>${f.t.split(':')[0]}</span></button>`).join('')}</div><div class="fun-spot-wrap">${spot(window.__funSpot||0)}</div></div>`;
+    return head+`<p class="lede">${PAGES.fun.l}</p>`+sw+body+tail;
+  }
+  function spot(i){ const f=FUN[i];
+    return `<div class="fun-spot"><button class="stage" data-fun="${f.id}" aria-label="Open ${esc(f.t)}">${media(f.cover,f.t,'cv')}</button>
+      <div><h2>${f.t}</h2><p class="sl">${f.line}</p><button class="ghost" data-fun="${f.id}">See ${f.posters?'all four posters':f.mic?'the clip':'the work'}</button></div></div>`; }
+  // Posters: one at a time, write-up beside it, arrows flip in place (no scrolling)
+  function posterRow(f,i){ const n=f.pieces.length, [src,cap,wu]=f.pieces[i];
+    return `<figure class="poster-row"><button class="zoom" data-zoom="${src}" data-cap="${esc(cap)}" aria-label="Expand: ${esc(cap)}"><img src="${src}" alt="${esc(cap)}"></button>
+      <figcaption><h2>${cap}</h2><p>${wu}</p><div class="car-nav" style="justify-content:flex-start;margin-top:1.2rem"><button data-pstep="${(i-1+n)%n}" aria-label="Previous poster">‹</button><span class="car-count">${i+1} / ${n}</span><button data-pstep="${(i+1)%n}" aria-label="Next poster">›</button></div></figcaption></figure>`; }
+  function renderFunItem(f){
+    const i=FUNIDS.indexOf(f.id), nx=FUN[(i+1)%FUN.length];
+    let body='';
+    if(f.posters) body=`<div class="pstep">${posterRow(f,0)}</div>`;
+    else if(f.mic) body=`<figure class="svc-proof"><button class="proof" data-play="t_7AbjAEJAU"><img src="${YT}" alt="Boiler Room LA: heds"></button><figcaption>Boiler Room LA: heds, starting at my intro · tap to play</figcaption></figure>`;
+    else body=`<div class="carousel"><div class="track" tabindex="0" aria-label="The work: swipe or use the arrows">${f.pieces.map(([src,cap])=>`<figure class="slide fl"><button class="img zoom" data-zoom="${src}" data-cap="${esc(cap)}" aria-label="Expand: ${esc(cap)}">${media(src,cap,'')}</button><figcaption>${cap}</figcaption></figure>`).join('')}</div>
+        <div class="car-nav"><button data-car="-1" aria-label="Previous piece">‹</button><span class="car-count">1 / ${f.pieces.length}</span><button data-car="1" aria-label="Next piece">›</button></div></div>`;
+    return `<p class="fun-back"><button class="linkish" data-fun="">‹ All of The Fun</button></p><h2 style="font-size:clamp(1.5rem,3.4vw,2.2rem);margin:.2rem 0 1rem">${f.t}</h2>${body}
+      ${f.wu?`<p class="wu">${f.wu}</p>`:''}${f.credit?`<p class="cap" style="margin-top:.8rem">${f.credit}</p>`:''}
+      <div class="end"><button class="linkish" data-fun="${nx.id}">Next: ${nx.t}</button></div>`;
+  }
+  panel.addEventListener('click',e=>{
+    const v=e.target.closest('[data-funview]'); if(v){ funView=v.dataset.funview; const u=new URL(location.href); u.searchParams.set('fun',funView); history.replaceState(history.state,'',u); panel.innerHTML=render('fun'); setupMotion(); return; }
+    const ps=e.target.closest('[data-pstep]'); if(ps){ const w=panel.querySelector('.pstep'); w.innerHTML=posterRow(FUN.find(x=>x.posters),+ps.dataset.pstep); w.querySelector(`[data-pstep]:${ps.getAttribute('aria-label').startsWith('Next')?'last-of-type':'first-of-type'}`).focus(); return; }
+    const sp=e.target.closest('[data-spot]'); if(sp){ window.__funSpot=+sp.dataset.spot; panel.querySelectorAll('[data-spot]').forEach(b=>b.setAttribute('aria-selected',b===sp)); panel.querySelector('.fun-spot-wrap').innerHTML=spot(window.__funSpot); return; }
+    const f=e.target.closest('[data-fun]'); if(f){ openTopic('fun'+(f.dataset.fun?'#'+f.dataset.fun:'')); }
+  });
   // How I work: lives on Let's Talk (what happens after you reach out)
   const STEPS=[['Talk','A quick intro call. You tell me what you need, I ask the questions that matter.'],['Ideas','I come back with directions, not one guess. We pick together and sharpen it.'],['Make it work','Final copy, content or the night itself, delivered and ready to use. Then I stay in touch.']];
   const howWork=()=>`<h2 class="how-title" id="b-how">How I work</h2><ol class="flow">${STEPS.map(([h,p])=>`<li><b>${h}</b><span>${p}</span></li>`).join('')}</ol>`;
   function render(key){
     const P=PAGES[key]; if(!P) return '';
+    if(key==='fun') return renderFun();
     if(P.custom==='services') return renderServices();
     const zoomBtn=(img,h)=>`<button class="img zoom" data-zoom="${img}" data-cap="${h.replace(/"/g,'&quot;')}" aria-label="Expand: ${h.replace(/"/g,'&quot;')}">${/\.mp4$/.test(img)?`<video src="${img}" autoplay muted loop playsinline aria-label="${h.replace(/"/g,'&quot;')}"></video>`:`<img src="${img}" alt="${h.replace(/"/g,'&quot;')}" loading="lazy">`}</button>`;
     if(P.before){ // case study: the work is a swipeable carousel
@@ -450,10 +571,11 @@
   function openTopic(href,fromHistory){
     const [key,anchor]=href.split('#'); if(!PAGES[key]) return;
     if(openId) toggle(openId);
+    if(key==='fun'){ funItem=FUNIDS.includes(anchor)?anchor:null; }
     current=key; document.body.classList.toggle('on-talk',key==='talk'); web.classList.add('docked'); panel.innerHTML=render(key); panel.classList.add('show'); panel.scrollTop=0;
     NODES.forEach(n=>n.el.classList.toggle('current',n.id===topicNode[key]));
     setupMotion();
-    if(anchor){const t=panel.querySelector('#b-'+anchor); if(t){ if(t.classList.contains('svc-tab')) selectSvc(+t.dataset.svc); else setTimeout(()=>t.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'}),380);}}
+    if(anchor&&!(key==='fun'&&funItem)){const t=panel.querySelector('#b-'+anchor); if(t){ if(t.classList.contains('svc-tab')) selectSvc(+t.dataset.svc); else setTimeout(()=>t.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'}),380);}}
     if(!fromHistory) history.pushState({p:href},'','?p='+key+keepFont()+(anchor?'#'+anchor:''));
     panel.querySelector('[data-close]').focus({preventScroll:true});
   }
@@ -465,7 +587,7 @@
   const fontParam=new URLSearchParams(location.search).get('font');
   const palParam=new URLSearchParams(location.search).get('palette');
   const lifeParam=new URLSearchParams(location.search).get('life');
-  const keepFont=()=>(fontParam?'&font='+fontParam:'')+(palParam?'&palette='+palParam:'')+(lifeParam?'&life='+lifeParam:''); const keepFontQ=()=>{const k=keepFont(); return k?'?'+k.slice(1):'';};
+  const keepFont=()=>(new URLSearchParams(location.search).get('fun')?'&fun='+new URLSearchParams(location.search).get('fun'):'')+(fontParam?'&font='+fontParam:'')+(palParam?'&palette='+palParam:'')+(lifeParam?'&life='+lifeParam:''); const keepFontQ=()=>{const k=keepFont(); return k?'?'+k.slice(1):'';};
   panel.addEventListener('click',e=>{const g=e.target.closest('[data-go]'); if(g) openTopic(g.dataset.go); if(e.target.closest('[data-close]')) closeTopic();});
   center.addEventListener('click',e=>{e.preventDefault(); if(current!=='about') openTopic('about');}); // photo always means About (Kel, 2026-12-23); "Kel" and Close go home
   document.querySelectorAll('nav a,.bar>.btn').forEach(a=>a.addEventListener('click',e=>{e.preventDefault(); const u=new URL(a.href); openTopic(u.searchParams.get('p')+(u.hash||''));

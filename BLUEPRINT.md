@@ -50,7 +50,8 @@ _Everything still to review, finish, or revisit, sorted by section. Checked at t
 | | Fix the Universal event copy typos | To complete | Build |
 | | Compress the large files (29 MB PNG, 26 MB GIF → video) | To complete | Build |
 | **4. Site map** | Book-a-call level: revisit A vs. B vs. middle ground | To revisit | End review |
-| **3. Content** | ~~**Taco Bell packet ad**~~ ✅ 2026-12-23 (in The Fun: one item, 4 packets inside, write-up in full, solo credit) + **movie poster ads** (Kel's copy) → The Fun. _Movie posters: the file that arrived was only a Gmail link; need the actual PDF._ | Incoming from Kel | When ready |
+| **5. Interface** | **The Fun layout:** pick A Wall / B Shelf / C Spotlight / D Float (`home-wireframe.html?p=fun&fun=A`) | Kel's call | Now |
+| **3. Content** | ~~**Taco Bell packet ad**~~ ✅ 2026-12-23 (in The Fun: one item, 4 packets inside, write-up in full, solo credit) + **movie poster ads** (Kel's copy) → The Fun. ~~Movie posters~~ ✅ 2026-12-23: PDF copied in from Downloads; 4 posters pulled at full 2000×3000 (Project Hail Mary, Michael, Gladiator, The Truman Show), each with Kel's write-up. _Open: year + credits; three write-up wording flags for Kel._ | Incoming from Kel | When ready |
 | **7. Color** | ~~Kel's portfolio research~~ ✅ 6 sites reviewed 2026-12-19 (digest in Section 7) | Done | — |
 | **Before 5** | ~~Brief Q2 & Q5 answered~~ ✅ 2026-12-19. Confirm the interpretation | To confirm | Before Section 5 |
 | **5. Interface** | What goes into each Home section (content outline), first task of Section 5 | ✅ Drafted | Section 5 |
@@ -1094,6 +1095,7 @@ _Ideas that belong to a later section. We'll pick them up when we get there._
 - 2026-12-23: Whole-site review: Services drops the per-service Book a call (header + soft line only); How I work moves to Let's Talk; Dove becomes one item in The Fun. Q3: Kel picked the visual cards for Campaigns. Q5: the photo always opens About ("for now"); "Kel" and Close go home. Review round 1 complete.
 - 2026-12-23: Taco Bell: The Sauce Packets added to The Fun (image pulled at full 1416 px from Kel's PDF; Mild/Hot/Fire/Diablo cut out as their own pieces; Kel's write-up in full). The Fun now carries a spec label. Copywriter credits now use the full name Kelvin Attabuatsi.
 - 2026-12-23: GitHub repository made **public** at Kel's request, to share with other devs (https://github.com/KXCIII/kel-site). Scanned first: no secrets or contact details. GitHub Pages stays off; the site is not live.
+- 2026-12-23: The Fun: Kel isn't sold on scrolling through each item. Built four layouts to compare in the sketch (?fun=A Wall · B Shelf · C Spotlight · D Float) plus one shared item view (no long scroll: carousel for pieces; posters flip one at a time beside their write-up). "Quick ideas" replaced by Movie posters. Waiting on Kel's pick.
 - 2026-12-19: Section 9 round 2: the four sections now appear once (the nucleus is the menu; a top row when a topic is open; header menu and bottom dock removed). Scroll float parked to revisit.
 - 2026-12-19: Section 9 → sketch v8: invisible threads (changes Section 5's faint threads, on purpose), wake-up moment, one lit line per case study, gentle float-in, carousel for the work; 3D skipped.
 - 2026-12-19: 🔒 Section 8 locked. Imagery rules added to CLAUDE.md §4. Section 9 opened with five motion proposals.

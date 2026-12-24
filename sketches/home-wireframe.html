@@ -152,6 +152,26 @@
   .svc-detail .btn{padding:.45rem .95rem;font-size:.9rem;border:0;cursor:pointer;font:inherit;font-weight:600}
   .how-title{margin:2.6rem 0 1rem;font-size:1.35rem}
   .zoom[hidden]{display:none}
+  .inq{display:grid;gap:1rem;margin-top:1rem;max-width:640px}
+  .inq[hidden],.inq-done[hidden],.inq-err[hidden]{display:none}
+  .inq .row2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  .inq label{display:grid;gap:.35rem;font-weight:600;font-size:.92rem}
+  .inq small{font-weight:400;color:var(--soft)}
+  .inq input:not([type=radio]):not([type=checkbox]),.inq select,.inq textarea{font:inherit;font-weight:400;padding:.6rem .8rem;border:1.5px solid var(--line);border-radius:12px;background:rgba(255,255,255,.85);color:var(--ink)}
+  .inq input:focus,.inq select:focus,.inq textarea:focus{outline:2px solid #7052F5;outline-offset:1px;border-color:transparent}
+  .inq fieldset{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:.45rem}
+  .inq legend{font-weight:600;font-size:.92rem;margin-bottom:.45rem;padding:0}
+  .inq .chip{display:inline-flex;font-weight:500}
+  .inq .chip input{position:absolute;opacity:0;width:1px;height:1px}
+  .inq .chip span{border:1.5px solid var(--line);border-radius:999px;padding:.35rem .8rem;background:rgba(255,255,255,.8);cursor:pointer}
+  .inq .chip input:checked+span{border-color:var(--ink);background:var(--ink);color:#fff}
+  .inq .chip input:focus-visible+span{outline:2px solid #7052F5;outline-offset:2px}
+  .inq .send{justify-self:start;font:inherit;font-weight:600;border:0;border-radius:999px;padding:.65rem 1.3rem;background:var(--ink);color:#fff;cursor:pointer}
+  .inq-err{margin:0;color:#B3261E;font-size:.9rem}
+  .inq-done{margin-top:1rem;padding:1.1rem 1.2rem;border-radius:16px;background:rgba(255,255,255,.75);border:1px solid rgba(255,255,255,.9)}
+  .inq-done h3{margin:0 0 .3rem}
+  .inq-done p{margin:0}
+  @media (max-width:700px){ .inq .row2{grid-template-columns:1fr} }
   .nav-switch{position:fixed;left:50%;bottom:64px;transform:translateX(-50%);z-index:30;display:flex;gap:.35rem;align-items:center;flex-wrap:wrap;justify-content:center;max-width:calc(100% - 1rem);font-size:.78rem;color:var(--mid);background:rgba(255,255,255,.85);border:1px solid var(--line);border-radius:18px;padding:.35rem .5rem;backdrop-filter:blur(8px)}
   .nav-switch a{color:var(--ink);text-decoration:none;font-weight:600;border:1px solid var(--line);border-radius:999px;padding:.2rem .6rem;background:#fff}
   .nav-switch a[aria-current="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
@@ -427,7 +447,7 @@
 ['tacobell','Taco Bell: The Sauce Packets','A sauce packet is the smallest ad surface there is. A few words, a couple of seconds to make a statement, and it either lands or it doesn’t. So I wrote one voice across all four heat levels, with each packet doing a different job. Mild plays with your head. “It’s only spicy if you believe it.” Hot wants you to think twice. “Let’s keep things mild.” Fire sends you to quench the heat. “This calls for a Baja Blast.” And Diablo doesn’t explain anything. It just dares you. “Yearn for the burn.”<span class="credit">Copywriter: Kelvin Attabuatsi</span>','','previews/lg/tb-packets.jpg',[['previews/lg/tb-mild.jpg','Mild: “It’s only spicy if you believe it.”'],['previews/lg/tb-hot.jpg','Hot: “Let’s keep things mild.”'],['previews/lg/tb-fire.jpg','Fire: “This calls for a Baja Blast.”'],['previews/lg/tb-diablo.jpg','Diablo: “Yearn for the burn.”']]],
       ['ideas','Quick ideas: short spec lines and product copy (more incoming)'],['mic','On the Mic: Boiler Room LA: heds, starting at Kel\'s intro','','',YT]]},
     about:{t:'Who says you can\'t do it all?',l:'The About page: the multicreativity story, the new photo, and the bio.',b:[]},
-    talk:{t:'Let\'s Talk',l:'Book a call first; send an inquiry if you prefer. I reply within one business day.',b:[['book','Book a call','A 20-minute video call. Pick a time that works (Calendly goes here).'],['inquiry','Send an inquiry','The inquiry form goes here (Section 10).'],['email','Email or call','Email and phone go here (Kel to provide).']]},
+    talk:{t:'Let\'s Talk',l:'Book a call first; send an inquiry if you prefer. I reply within one business day.',b:[['book','Book a call','A 20-minute video call. Pick a time that works (Calendly goes here).'],['inquiry','Send an inquiry','Sketch: nothing is sent yet. The form service gets picked with the host (Section 14).'],['email','Email or call','Email and phone go here (Kel to provide).']]},
   };
   // Nodes, their options, and what each option previews on hover
   const NODES=[
@@ -557,6 +577,24 @@
     const sp=e.target.closest('[data-spot]'); if(sp){ window.__funSpot=+sp.dataset.spot; panel.querySelectorAll('[data-spot]').forEach(b=>b.setAttribute('aria-selected',b===sp)); panel.querySelector('.fun-spot-wrap').innerHTML=spot(window.__funSpot); return; }
     const f=e.target.closest('[data-fun]'); if(f){ openTopic('fun'+(f.dataset.fun?'#'+f.dataset.fun:'')); }
   });
+  // Inquiry form (Section 10): short, one optional budget question in free text, thank-you in place. Sketch only: nothing leaves the page.
+  const inquiryForm=()=>`<form class="inq" novalidate>
+    <div class="row2"><label>Your name<input name="name" autocomplete="name" required></label><label>Email<input name="email" type="email" autocomplete="email" required></label></div>
+    <fieldset><legend>Who are you?</legend>${['A local business','A brand','An event','Just me'].map((x,i)=>`<label class="chip"><input type="radio" name="who" value="${x}" ${i?'':'required'}><span>${x}</span></label>`).join('')}</fieldset>
+    <fieldset><legend>What do you need? <small>Pick any</small></legend>${['Copywriting & Creative Concepts','Content Creation','Hosting / MC','Writing','Not sure yet'].map(x=>`<label class="chip"><input type="checkbox" name="need" value="${x}"><span>${x}</span></label>`).join('')}</fieldset>
+    <label>When do you need it?<select name="when"><option value="">Choose one</option><option>As soon as possible</option><option>Within a month</option><option>In 1–3 months</option><option>Just exploring</option></select></label>
+    <label>Do you have a budget in mind? <small>Optional</small><input name="budget" placeholder="A number, a range, or not sure yet"></label>
+    <label>Tell me about the project<textarea name="details" rows="4" required></textarea></label>
+    <p class="inq-err" role="alert" hidden></p>
+    <button class="send" type="submit">Send inquiry</button>
+  </form>
+  <div class="inq-done" hidden tabindex="-1"><h3>Got it, thank you.</h3><p>I reply within one business day. Want to skip the wait? <button class="linkish" data-go="talk#book">Book a call.</button></p></div>`;
+  panel.addEventListener('submit',e=>{ const f=e.target.closest('.inq'); if(!f) return; e.preventDefault();
+    const err=f.querySelector('.inq-err'), bad=[];
+    const E=f.elements; if(!E['name'].value.trim()) bad.push('your name'); if(!/^\S+@\S+\.\S+$/.test(E['email'].value.trim())) bad.push('a valid email'); if(!E['details'].value.trim()) bad.push('a few lines about the project');
+    if(bad.length){ err.textContent='Add '+(bad.length>1?bad.slice(0,-1).join(', ')+' and '+bad.at(-1):bad[0])+' to send.'; err.hidden=false; return; }
+    err.hidden=true; f.hidden=true; const d=f.nextElementSibling; d.hidden=false; d.focus(); });
+  panel.addEventListener('input',e=>{ const f=e.target.closest('.inq'); if(f) f.querySelector('.inq-err').hidden=true; });
   // How I work: lives on Let's Talk (what happens after you reach out)
   const STEPS=[['Talk','A quick intro call. You tell me what you need, I ask the questions that matter.'],['Ideas','I come back with directions, not one guess. We pick together and sharpen it.'],['Make it work','Final copy, content or the night itself, delivered and ready to use. Then I stay in touch.']];
   const howWork=()=>`<h2 class="how-title" id="b-how">How I work</h2><ol class="flow">${STEPS.map(([h,p])=>`<li><b>${h}</b><span>${p}</span></li>`).join('')}</ol>`;
@@ -574,7 +612,7 @@
     const more=x=>x?x.map(([im,c])=>`<button class="zoom" hidden data-zoom="${im}" data-cap="${c.replace(/"/g,'&quot;')}" aria-label="Expand: ${c.replace(/"/g,'&quot;')}"></button>`).join(''):'';
     const blocks=P.cards?cardsHtml:P.before?carousel:P.b.map(([id,h,p,go,img,x])=> P.img
       ? `<div class="block" ${id?`id="b-${id}"`:''}>${img?`<button class="img zoom" data-zoom="${img}" data-cap="${h.replace(/"/g,'&quot;')}" aria-label="Expand: ${h.replace(/"/g,'&quot;')}">${/\.mp4$/.test(img)?`<video src="${img}" autoplay muted loop playsinline aria-label="${h.replace(/"/g,'&quot;')}"></video>`:`<img src="${img}" alt="${h.replace(/"/g,'&quot;')}" loading="lazy">`}</button>`:`<div class="img">${h}</div>`}${more(x)}<div class="cap">${img?h:(p||'')}${x?` · ${x.length+1} pieces, tap to see them all`:''}</div>${img&&p?`<p class="wu">${p}</p>`:''}</div>`
-      : `<div class="block" ${id?`id="b-${id}"`:''}><h2>${go?`<button class="linkish" data-go="${go}">${h}</button>`:h}</h2><p>${p}</p></div>`).join('');
+      : `<div class="block" ${id?`id="b-${id}"`:''}><h2>${go?`<button class="linkish" data-go="${go}">${h}</button>`:h}</h2><p>${p}</p>${id==='inquiry'?inquiryForm():''}</div>`).join('');
     const story=arr=>(arr||[]).map(([h,p])=>`<section class="story fl"><h2>${h}</h2><p>${p}</p></section>`).join('');
     const facts=P.facts?`<dl class="facts">${P.facts.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`:'';
     return `<button class="close" data-close aria-label="Close and go back to the nucleus">Close</button>

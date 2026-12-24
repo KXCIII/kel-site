@@ -50,6 +50,7 @@ _Everything still to review, finish, or revisit, sorted by section. Checked at t
 | | Fix the Universal event copy typos | To complete | Build |
 | | Compress the large files (29 MB PNG, 26 MB GIF → video) | To complete | Build |
 | **4. Site map** | Book-a-call level: revisit A vs. B vs. middle ground | To revisit | End review |
+| **12. Mobile & Accessibility** | Sticky ‹ Back / Close float over the text when you scroll a page; give them a frosted strip | Polish | Section 12 |
 | **5. Interface** | ~~**Node click on Home**~~ ✅ 2026-12-23: **A, straight to the page** (Kel: "perfect"), plus a **‹ Back** button on every page | Kel's call | Done |
 | **5. Interface** | ~~**The Fun layout:** pick A Wall / B Shelf / C Spotlight / D Float~~ ✅ 2026-12-23: **B Shelf** (Kel: "great! Love that one") | Kel's call | Done |
 | **3. Content** | ~~**Taco Bell packet ad**~~ ✅ 2026-12-23 (in The Fun: one item, 4 packets inside, write-up in full, solo credit) + **movie poster ads** (Kel's copy) → The Fun. ~~Movie posters~~ ✅ 2026-12-23: PDF copied in from Downloads; 4 posters pulled at full 2000×3000 (Project Hail Mary, Michael, Gladiator, The Truman Show), each with Kel's write-up. Credit: solo (_Copywriter: Kelvin Attabuatsi_), no year shown. Hail Mary: "grave" → **"great" distance** (Kel). Gladiator "trivial hope" kept as written (Kel). Gladiator: Option 1 chosen ("a real decision, one that was never given"). Kel keeps **"never given"** on purpose (2026-12-23). | Incoming from Kel | When ready |
@@ -922,8 +923,15 @@ _Plan details (free-tier limits) get re-checked at build start; plans change._
 - Sketch updated: Let's Talk says "A 20-minute video call"; the footer reads Email · Phone.
 
 ### ❓ Open (round 3)
-- Budget field: optional free-text "budget in mind?" vs none.
+- ~~Budget field~~ ✅ 2026-12-23: **one optional free-text question**, "Do you have a budget in mind?" No ranges, nothing required.
 - Phone: personal number or a free Google Voice number (Kel sets it up; not set up yet).
+
+### 🧪 Inquiry form, built in the sketch (2026-12-23)
+- Fields: **name · email** (required) · **who are you?** (a local business / a brand / an event / just me) · **what do you need?** (the 4 services + "not sure yet", pick any) · **when?** (ASAP / within a month / 1–3 months / just exploring) · **budget in mind?** (optional free text) · **about the project** (required).
+- Missing fields get one plain message ("Add your name and a valid email to send."); a successful send swaps the form for a thank-you in place: _"Got it, thank you. I reply within one business day. Want to skip the wait? Book a call."_ _(Claude's wording, flagged for Section 11.)_
+- **Sketch only: nothing is sent.** The real form service is picked with the host (Section 14).
+- The Send button is ink, not violet: violet stays reserved for Book a call (§4 Color).
+- Tested with real typing and taps on desktop and phone.
 
 ### 🔎 Fiverr profile check (2026-12-23, fiverr.com/kelvin_atta, read in the browser)
 - **Title:** Copywriter, Content Strategist. 3 gigs; 2 shown: captions, headlines and ad copy, and taglines and headlines, each **from $15 / project**. Average response time shown: 5 hours. No reviews shown.

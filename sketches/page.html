@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kel · Page wireframe</title>
+<style>
+  /* Stand-in page for the wireframe: shows where each nucleus option leads. Layout only. */
+  :root{--ink:#222;--mid:#6b6b6b;--soft:#9a9a9a;--line:#c9c9c9;--fill:#ececec;--paper:#fafafa}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--paper);line-height:1.5}
+  a{color:inherit}
+  :focus-visible{outline:2px dashed var(--ink);outline-offset:4px}
+  .note{background:#fff3c4;color:#5a4a00;font-size:.85rem;text-align:center;padding:.4rem 1rem}
+  header{position:sticky;top:0;background:rgba(250,250,250,.94);border-bottom:1px solid var(--line);z-index:5}
+  .bar{max-width:1080px;margin:auto;display:flex;align-items:center;gap:1.25rem;padding:.8rem 1.25rem;flex-wrap:wrap}
+  .mark{font-weight:700;text-decoration:none}
+  .mark small{font-weight:400;color:var(--mid);margin-left:.4rem}
+  .backtop{margin-left:auto;color:var(--mid);text-decoration:none}
+  .btn{display:inline-block;border:1.5px solid var(--ink);border-radius:999px;padding:.55rem 1.1rem;text-decoration:none;font-weight:600;background:var(--ink);color:#fff}
+  main{max-width:1080px;margin:auto;padding:3rem 1.25rem 6rem}
+  .back{display:inline-block;margin-bottom:2rem;color:var(--mid);text-decoration:none}
+  h1{font-size:clamp(2rem,5vw,3.2rem);margin:0 0 .4rem;line-height:1.1}
+  .lede{color:var(--mid);max-width:60ch;margin:0 0 2.5rem}
+  .meta{color:var(--soft);font-size:.9rem;margin:-.2rem 0 1.5rem}
+  .block{scroll-margin-top:90px;padding:1.6rem 0;border-top:1px solid var(--line)}
+  .block h2{margin:0 0 .3rem;font-size:1.35rem}
+  .block p{margin:0;color:var(--mid);max-width:60ch}
+  .img{background:var(--fill);border-radius:22px;aspect-ratio:16/9;display:grid;place-items:center;color:var(--mid);font-size:.85rem;margin:.8rem 0 .4rem}
+  .cap{font-size:.85rem;color:var(--soft)}
+  .btn.small{padding:.4rem .9rem;font-size:.9rem}
+  .end{margin-top:3rem;padding-top:2rem;border-top:1px solid var(--line);display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+  .bottombar{position:fixed;left:0;right:0;bottom:0;padding:.7rem 1rem;background:rgba(250,250,250,.96);border-top:1px solid var(--line);display:none;justify-content:center;transform:translateY(110%);transition:transform .3s}
+  .bottombar.show{transform:none}
+  @media (max-width:700px){ .bar>.btn{display:none} .bottombar{display:flex} }
+</style>
+</head>
+<body>
+<div class="note">Stand-in page (wireframe). Each page shows only its own topic.</div>
+<header><div class="bar">
+  <a class="mark" href="home-wireframe.html">Kel <small>Multicreative Artist</small></a>
+  <a class="backtop" href="home-wireframe.html">Back to the nucleus</a>
+  <a class="btn" href="page.html?p=talk#book">Book a call</a>
+</div></header>
+<main id="main"></main>
+<div class="bottombar" id="bb"><a class="btn" href="page.html?p=talk#book">Book a call</a></div>
+<script>
+  const SPEC='Spec campaign. Not affiliated with or produced for the brand. Copywriter: Kel · Creative Director: Aimee Hernandez';
+  const PAGES={
+    services:{t:'Services',l:'What you can hire me for. Written for small businesses first.',b:[
+      ['copy','Copywriting & Creative Concepts','Taglines, headlines and campaign ideas people remember.'],
+      ['content','Content Creation','Content for your social channels, built around your brand.'],
+      ['hosting','Hosting / MC','Events, stages and live moments with energy.'],
+      ['writing','Writing','Website words, bios and anything that needs to read right.']]},
+    playstation:{t:'PlayStation',m:'PlayStation · OOH + Social + Print + Rebrand · 2023',l:'The idea and the thinking (from the old site, copy-edited) go here.',img:true,b:[
+      ['','Manifesto','Caption: the brand story, "Innovation Beyond Boundaries".'],['','Print: "An Extension of Mankind"','Caption: magazine spread.'],
+      ['','Billboard: "No Changes. Just Improvements."','Caption: highway billboard.'],['','Universal VR event','Caption: activation at The Walking Dead maze.']],spec:true},
+    tayst:{t:'Tayst Coffee Roaster',m:'Tayst Coffee · OOH + Social + Partnership + Rebrand · 2024',l:'The idea and the thinking go here: respectfully calling people out, "Fuel your fight".',img:true,b:[
+      ['','Bus shelter: "Don\'t give up your seat."','Caption: OOH, bus shelter.'],['','Subway poster','Caption: OOH, subway car.'],
+      ['','Men\'s Health banner','Caption: digital banner.'],['','Patagonia × Tayst','Caption: partnership, banner + Instagram.'],['','Ben & Jerry\'s × Tayst: "Compost Cocoa"','Caption: partnership, pint + site.']],spec:true},
+    campaigns:{t:'Campaigns',l:'Ads, start to finish.',b:[['','PlayStation','Open the case study.','page.html?p=playstation'],['','Tayst Coffee Roaster','Open the case study.','page.html?p=tayst']]},
+    fun:{t:'The Fun',l:'Quick ideas that keep the creative juices flowing.',img:true,b:[
+      ['dove','Dove: "Yes, there\'s other flavors."','Caption: candy wrapper concept.'],['ideas','Quick ideas','Short spec lines and product copy (more incoming).'],['mic','On the Mic','Boiler Room LA: heds, starting at Kel\'s intro.']]},
+    about:{t:'Who says you can\'t do it all?',l:'The About page: the multicreativity story, the new photo, and links to everything else.',b:[]},
+    talk:{t:'Let\'s Talk',l:'Book a call first; send an inquiry if you prefer.',b:[
+      ['book','Book a call','The booking calendar goes here (Section 10).'],['inquiry','Send an inquiry','The inquiry form goes here (Section 10).'],['email','Email','Email + socials.']]},
+  };
+  const key=new URLSearchParams(location.search).get('p')||'services', P=PAGES[key]||PAGES.services;
+  document.title='Kel · '+P.t+' (wireframe)';
+  // Each page shows only its own topic. The only extras: a way back to the nucleus, the next item in the same topic, and a small Book a call.
+  const NEXT={playstation:['tayst','Next campaign: Tayst'],tayst:['playstation','Next campaign: PlayStation']};
+  const blocks=P.b.map(([id,h,p,href])=>`<div class="block" ${id?`id="${id}"`:''}>${P.img?`<div class="img">${h}</div><div class="cap">${p}</div>`:`<h2>${href?`<a href="${href}">${h}</a>`:h}</h2><p>${p}</p>`}</div>`).join('');
+  document.getElementById('main').innerHTML=`<h1>${P.t}</h1>${P.m?`<p class="meta">${P.m}</p>`:''}<p class="lede">${P.l}</p>${blocks}
+    ${P.spec?`<p class="cap" style="margin-top:2rem">${SPEC}</p>`:''}
+    <div class="end">${NEXT[key]?`<a href="page.html?p=${NEXT[key][0]}">${NEXT[key][1]}</a>`:''}${key!=='talk'?`<a class="btn small" href="page.html?p=talk#book" style="margin-left:auto">Book a call</a>`:''}</div>`;
+  if(location.hash){const el=document.querySelector(location.hash); if(el) el.scrollIntoView();}
+  const bb=document.getElementById('bb'); if(key!=='talk') addEventListener('scroll',()=>bb.classList.toggle('show',scrollY>200),{passive:true});
+</script>
+</body>
+</html>

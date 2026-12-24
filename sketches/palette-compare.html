@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kel · Palette comparison (Section 7)</title>
+<link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&f[]=clash-display@600&display=swap" rel="stylesheet">
+<style>
+  /* Three light, clear palettes, each shown on the real nucleus (Blend E fonts). Every frame is fully clickable. */
+  *{box-sizing:border-box}
+  body{margin:0;background:#f6f6f4;color:#1a1a1a;font-family:"General Sans",system-ui,sans-serif;line-height:1.5}
+  .intro{max-width:1400px;margin:auto;padding:2rem 1.25rem 1rem}
+  h1{font-family:"Clash Display",sans-serif;font-weight:600;font-size:2rem;margin:0 0 .3rem}
+  .intro p{margin:0;color:#666;max-width:72ch}
+  .tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1rem}
+  .tabs button{font:inherit;border:1.5px solid #d6d6d2;background:#fff;border-radius:999px;padding:.4rem .9rem;cursor:pointer}
+  .tabs button[aria-pressed="true"]{background:#1a1a1a;border-color:#1a1a1a;color:#fff}
+  .grid{max-width:1400px;margin:auto;padding:1rem 1.25rem 4rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem}
+  .grid.one{grid-template-columns:1fr}
+  .card{background:#fff;border:1px solid #e2e2de;border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+  .card[hidden]{display:none}
+  .head{padding:1rem 1.2rem .8rem}
+  .head b{font-family:"Clash Display",sans-serif;font-weight:600;font-size:1.2rem}
+  .swatches{display:flex;gap:.4rem;margin:.6rem 0 .2rem;flex-wrap:wrap}
+  .sw{display:flex;align-items:center;gap:.35rem;font-size:.78rem;color:#555}
+  .sw i{width:22px;height:22px;border-radius:50%;border:1px solid rgba(0,0,0,.1);display:inline-block}
+  .from{font-size:.82rem;color:#888}
+  .frame{position:relative;aspect-ratio:16/11;border-top:1px solid #eee;overflow:hidden}
+  .grid.one .frame{aspect-ratio:16/9}
+  .frame iframe{position:absolute;top:0;left:0;width:1280px;height:880px;border:0;transform-origin:0 0}
+  .grid.one .frame iframe{height:720px}
+  .open{display:block;padding:.7rem 1.2rem;font-size:.88rem;color:#1a1a1a;border-top:1px solid #eee}
+  @media (max-width:900px){ .grid{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+<div class="intro">
+  <h1>Three light, clear palettes</h1>
+  <p>Each one is your real nucleus with Blend E fonts: a soft gradient that drifts slowly, frosted-glass nodes, solid ink text, and one accent for the action (Let's Talk, Book a call). Click around inside any frame; it all works. "Open full size" shows it on its own.</p>
+  <div class="tabs" role="group" aria-label="Show">
+    <button data-show="all" aria-pressed="true">All three</button>
+    <button data-show="1" aria-pressed="false">1 · Glass violet</button>
+    <button data-show="2" aria-pressed="false">2 · Pastel prism</button>
+    <button data-show="3" aria-pressed="false">3 · Stone &amp; glass</button>
+  </div>
+</div>
+<div class="grid" id="grid"></div>
+<script>
+  const P=[
+    {k:1,name:'Glass violet',from:'From Angelo: glass bubbles with a soft violet glow',sw:[['White','#FFFFFF'],['Lilac','#ECE7FF'],['Sky','#E3F0FF'],['Ink','#14151A'],['Violet accent','#7052F5']]},
+    {k:2,name:'Pastel prism',from:'From Abdullah: soft pastel light, a crisp ink-blue action',sw:[['White','#FFFFFF'],['Peach','#FFEADD'],['Lavender','#EEE8FF'],['Sky','#E6F2FF'],['Ink','#0D0F17'],['Ink-blue accent','#1F3BFF']]},
+    {k:3,name:'Stone & glass',from:'From Manna: warm stone, calm and grounded',sw:[['Warm white','#FBFBF7'],['Stone','#ECEADF'],['Sage mist','#E6EDE6'],['Ink','#161815'],['Grey-green accent','#4F6B5A']]},
+  ];
+  const grid=document.getElementById('grid');
+  P.forEach(p=>{
+    const url=`home-wireframe.html?font=E&palette=${p.k}`;
+    grid.insertAdjacentHTML('beforeend',`<article class="card" data-k="${p.k}">
+      <div class="head"><b>${p.k} · ${p.name}</b><div class="swatches">${p.sw.map(([n,c])=>`<span class="sw"><i style="background:${c}"></i>${n} ${c}</span>`).join('')}</div><div class="from">${p.from}</div></div>
+      <div class="frame"><iframe src="${url}" title="Palette ${p.k}: ${p.name}" loading="lazy"></iframe></div>
+      <a class="open" href="${url}" target="_blank" rel="noopener">Open full size</a></article>`);
+  });
+  function fit(){ document.querySelectorAll('.frame').forEach(f=>{ const i=f.querySelector('iframe'); i.style.transform=`scale(${f.clientWidth/1280})`; }); }
+  addEventListener('resize',fit); fit();
+  document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{
+    document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+    const k=b.dataset.show; grid.classList.toggle('one',k!=='all');
+    grid.querySelectorAll('.card').forEach(c=>c.hidden=(k!=='all'&&c.dataset.k!==k)); requestAnimationFrame(fit);
+  }));
+</script>
+</body>
+</html>

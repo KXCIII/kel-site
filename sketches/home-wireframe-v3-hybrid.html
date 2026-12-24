@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kel · Home wireframe v2 (layout only)</title>
+<style>
+  /* WIREFRAME v2: greys and a system font on purpose. Colors, type and imagery come in Sections 6–8. */
+  :root{--ink:#222;--mid:#6b6b6b;--soft:#9a9a9a;--line:#c9c9c9;--fill:#ececec;--paper:#fafafa;--action:#222;--max:1180px}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--paper);line-height:1.5}
+  a{color:inherit}
+  :focus-visible{outline:2px dashed var(--ink);outline-offset:4px}
+  .note{background:#fff3c4;color:#5a4a00;font-size:.85rem;text-align:center;padding:.4rem 1rem}
+
+  header{position:sticky;top:0;z-index:20;background:rgba(250,250,250,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+  .bar{max-width:var(--max);margin:auto;display:flex;align-items:center;gap:1.5rem;padding:.8rem 1.25rem}
+  .mark{font-weight:700;text-decoration:none;font-size:1.1rem}
+  .mark small{font-weight:400;color:var(--mid);margin-left:.4rem}
+  nav{margin-left:auto;display:flex;gap:1.25rem}
+  nav a{text-decoration:none;color:var(--mid)}
+  nav a:hover{color:var(--ink)}
+  .btn{display:inline-block;border:1.5px solid var(--action);border-radius:999px;padding:.55rem 1.1rem;text-decoration:none;font-weight:600;background:var(--action);color:#fff;white-space:nowrap}
+  .menu-toggle{display:none;margin-left:auto;background:none;border:1.5px solid var(--line);border-radius:999px;padding:.45rem .9rem;font:inherit}
+
+  /* Nucleus */
+  .hero{max-width:var(--max);margin:auto;padding:2rem 1.25rem 3rem;text-align:center}
+  .web{position:relative;height:min(82vh,680px);min-height:560px}
+  .web svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+  .web path{fill:none;stroke:var(--line);stroke-width:1.5}
+  .web path.hot{stroke:var(--ink);stroke-width:2}
+  .web path.optline{stroke:var(--soft);stroke-dasharray:3 4}
+  .center{position:absolute;transform:translate(-50%,-50%);text-align:center;text-decoration:none;z-index:2;left:50%;top:50%}
+  .photo{width:160px;height:160px;margin:auto;border-radius:50%;background:var(--fill);border:1.5px dashed var(--soft);display:grid;place-items:center;color:var(--mid);font-size:.8rem}
+  .name{display:inline-block;background:var(--paper);padding:0 .6rem;margin-top:.5rem;font-size:1.9rem;font-weight:800;letter-spacing:-.01em}
+  .center small{display:table;margin:auto;background:var(--paper);padding:0 .4rem;color:var(--mid);font-size:.8rem}
+  .node{position:absolute;transform:translate(-50%,-50%);z-index:3}
+  .node>button{font:inherit;font-weight:600;cursor:pointer;background:var(--paper);color:var(--ink);border:1.5px solid var(--ink);border-radius:999px;padding:.55rem 1.1rem}
+  .node.action>button{background:var(--action);color:#fff}
+  .node.open>button{box-shadow:0 0 0 6px rgba(0,0,0,.06)}
+  .node .hint{display:table;margin-inline:auto;background:var(--paper);padding:0 .3rem;font-size:.8rem;color:var(--mid);margin-top:.3rem;white-space:nowrap}
+  .opt{position:absolute;transform:translate(-50%,-50%) scale(.85);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:4;
+       font-size:.85rem;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem;white-space:nowrap}
+  .opt.show{opacity:1;transform:translate(-50%,-50%) scale(1);pointer-events:auto}
+  .opt:hover{border-color:var(--ink)}
+  .hero-line{max-width:34ch;margin:1rem auto 1.25rem;font-size:1.25rem;color:var(--mid)}
+  .ph{color:var(--soft);font-size:.8rem}
+  .phone-opts{display:none}
+
+  section{max-width:var(--max);margin:auto;padding:4.5rem 1.25rem}
+  h2{font-size:clamp(1.6rem,3vw,2.3rem);margin:0 0 .5rem;font-weight:700}
+  .lede{color:var(--mid);max-width:55ch;margin:0 0 2rem}
+  .service{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1rem;align-items:baseline;padding:1.3rem 0;border-top:1px solid var(--line)}
+  .service:nth-child(even){padding-left:12%}
+  .service h3{margin:0;font-size:1.35rem}
+  .service p{margin:.25rem 0 0;color:var(--mid);max-width:50ch}
+  .service a{color:var(--mid);font-size:.9rem}
+  .campaigns{display:grid;grid-template-columns:1.35fr 1fr;gap:2rem;align-items:start}
+  .camp,.funbits a{text-decoration:none}
+  .camp .img{background:var(--fill);border-radius:22px;display:grid;place-items:center;color:var(--mid);font-size:.85rem}
+  .camp.big .img{aspect-ratio:4/3}
+  .camp.small{margin-top:5rem}
+  .camp.small .img{aspect-ratio:1/1}
+  .camp h3{margin:.8rem 0 .1rem}
+  .camp p{margin:0;color:var(--mid)}
+  .camp .meta{font-size:.85rem;color:var(--soft);margin-bottom:.2rem}
+  .spec{font-size:.8rem;color:var(--soft)}
+  .fun{margin-top:3rem;padding-top:2rem;border-top:1px dashed var(--line)}
+  .funbits{display:grid;grid-template-columns:1fr 1.4fr;gap:2rem;align-items:center}
+  .funbits .dove{display:flex;gap:1rem;align-items:center}
+  .funbits .dove .img{width:90px;height:90px;border-radius:50%;background:var(--fill);flex:none}
+  .funbits .video{aspect-ratio:16/9;background:var(--fill);border-radius:22px;display:grid;place-items:center;color:var(--mid);font-size:.85rem}
+  .about{display:grid;grid-template-columns:auto 1fr;gap:2rem;align-items:center}
+  .about .photo{width:120px;height:120px}
+  .about p{max-width:52ch;margin:.3rem 0}
+  .sig{font-family:"Snell Roundhand","Brush Script MT",cursive;font-size:1.8rem}
+  .close{text-align:center;padding-bottom:6rem}
+  footer{border-top:1px solid var(--line);color:var(--mid);font-size:.9rem}
+  footer .bar{flex-wrap:wrap}
+  .bottombar{position:fixed;left:0;right:0;bottom:0;padding:.7rem 1rem calc(.7rem + env(safe-area-inset-bottom));background:rgba(250,250,250,.96);border-top:1px solid var(--line);display:none;justify-content:center;transform:translateY(110%);transition:transform .3s;z-index:30}
+  .bottombar.show{transform:none}
+
+  @media (max-width:1024px){ .web{height:620px} .node .hint{font-size:.75rem} }
+
+  /* Phone: floating nodes too; they drift down the screen, options open below the tapped node */
+  @media (max-width:700px){
+    nav,.bar>.btn{display:none}
+    .menu-toggle{display:inline-block}
+    nav.open{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--paper);padding:1rem 1.25rem;border-bottom:1px solid var(--line)}
+    .web{min-height:0}
+    .photo{width:140px;height:140px}
+    .opt{font-size:.9rem;padding:.45rem .9rem}
+    .service:nth-child(even){padding-left:0}
+    .service{grid-template-columns:1fr}
+    .campaigns,.funbits{grid-template-columns:1fr}
+    .camp.small{margin-top:0}
+    .about{grid-template-columns:1fr;text-align:center}
+    .about p{margin-inline:auto}
+    .bottombar{display:flex}
+    footer{padding-bottom:4rem}
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="note">Wireframe v2: layout only. Click a node to open it. Greys and placeholders on purpose.</div>
+
+<header>
+  <div class="bar">
+    <a class="mark" href="#top">Kel <small>Multicreative Artist</small></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu"><a href="#services">Services</a><a href="#campaigns">Campaigns</a><a href="#fun">The Fun</a><a href="#about">About</a><a href="#talk">Let's Talk</a></nav>
+    <a class="btn" href="#talk">Book a call</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="web" id="web">
+      <svg id="lines" aria-hidden="true"></svg>
+      <a class="center" id="center" href="#about" aria-label="About Kel">
+        <div class="photo">New photo here</div>
+        <div class="name">Kel</div>
+        <small>Tap to meet me</small>
+      </a>
+      <div class="stem" id="stem"></div>
+    </div>
+    <p class="hero-line">One line in your voice goes here. <span class="ph">(Placeholder until Section 11)</span></p>
+    <a class="btn" href="#talk">Book a call</a>
+  </div>
+
+  <section id="services">
+    <h2>What I can do for you</h2>
+    <p class="lede">Written for small businesses first: plain words, clear offers. <span class="ph">(Placeholder copy)</span></p>
+    <div>
+      <div class="service" id="s-copy"><div><h3>Copywriting &amp; Creative Concepts</h3><p>Taglines, headlines and campaign ideas that people remember.</p></div><a href="#talk">Book a call about this</a></div>
+      <div class="service" id="s-content"><div><h3>Content Creation</h3><p>Content for your social channels, built around your brand.</p></div><a href="#talk">Book a call about this</a></div>
+      <div class="service" id="s-host"><div><h3>Hosting / MC</h3><p>Events, stages and live moments with energy.</p></div><a href="#talk">Book a call about this</a></div>
+      <div class="service" id="s-writing"><div><h3>Writing</h3><p>Website words, bios and anything that needs to read right.</p></div><a href="#talk">Book a call about this</a></div>
+    </div>
+  </section>
+
+  <section id="campaigns">
+    <h2>The proof</h2>
+    <p class="lede">Campaigns, start to finish. <span class="ph">(Placeholder heading)</span></p>
+    <div class="campaigns">
+      <a class="camp big" id="c-ps" href="#campaigns"><div class="img">PlayStation key visual<br><small>caption: what it is + where it runs</small></div><h3>PlayStation</h3><p class="meta">OOH + Social + Print + Rebrand · 2023</p><p>"No changes. Just improvements."</p><span class="spec">Spec campaign · Creative Director: Aimee Hernandez</span></a>
+      <a class="camp small" id="c-tayst" href="#campaigns"><div class="img">Tayst key visual</div><h3>Tayst Coffee Roaster</h3><p class="meta">OOH + Social + Partnership + Rebrand · 2024</p><p>"Don't give up your seat."</p><span class="spec">Spec campaign · Creative Director: Aimee Hernandez</span></a>
+    </div>
+    <div class="fun" id="fun">
+      <h2>The Fun</h2>
+      <p class="lede">Quick ideas that keep the creative juices flowing. <span class="ph">(Placeholder copy)</span></p>
+      <div class="funbits">
+        <a class="dove" id="f-dove" href="#fun"><div class="img"></div><div><strong>Dove</strong><br>"Yes, there's other flavors."</div></a>
+        <div class="video" id="f-mic">On the Mic: Boiler Room clip, starting at Kel's intro</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="photo">Photo</div>
+    <div>
+      <h2>Who says you can't do it all?</h2>
+      <p>Two lines from the bio go here. <span class="ph">(Placeholder until Section 11)</span></p>
+      <a href="#about">Meet Kel</a>
+    </div>
+  </section>
+
+  <section id="talk" class="close">
+    <h2>Got an idea? Let's talk.</h2>
+    <p class="lede" style="margin-inline:auto">Booking calendar and inquiry form live on the Let's Talk page.</p>
+    <a class="btn" href="#talk">Book a call</a>
+  </section>
+</main>
+
+<footer><div class="bar"><span>Based in Orange County, CA · Working everywhere</span><span style="margin-left:auto">Email · Instagram · LinkedIn</span></div></footer>
+<div class="bottombar" id="bottombar"><a class="btn" href="#talk">Book a call</a></div>
+
+<script>
+  // Nodes and what opens when you click them
+  const NODES=[
+    {id:'services',label:'Services',hint:'What you can hire me for',angle:-62,off:[[-215,-62],[-15,-80],[175,-58],[215,8]],opts:[['Copywriting & Creative Concepts','#s-copy'],['Content Creation','#s-content'],['Hosting / MC','#s-host'],['Writing','#s-writing']]},
+    {id:'campaigns',label:'Campaigns',hint:'Ads, start to finish',angle:18,off:[[165,-38],[165,38]],opts:[['PlayStation','#c-ps'],['Tayst','#c-tayst']]},
+    {id:'fun',label:'The Fun',hint:'Quick ideas + on the mic',angle:138,off:[[-185,-30],[-165,32],[-40,72]],opts:[['Dove wrappers','#f-dove'],['Quick ideas','#fun'],['On the Mic','#f-mic']]},
+    {id:'talk',label:"Let's Talk",hint:'Book a quick intro call',angle:212,action:true,off:[[-150,-58],[-175,0],[-150,58]],opts:[['Book a call','#talk'],['Send an inquiry','#talk'],['Email','#talk']]},
+  ];
+  const web=document.getElementById('web'), svg=document.getElementById('lines'), stem=document.getElementById('stem');
+  const isPhone=()=>innerWidth<=700, reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let openId=null;
+
+  NODES.forEach((n,i)=>{
+    const el=document.createElement('div'); el.className='node'+(n.action?' action':''); el.id='n-'+n.id; n.el=el; n.phase=i*1.7;
+    el.innerHTML=`<button aria-expanded="false" >${n.label}</button><span class="hint">${n.hint}</span>
+      `;
+    stem.appendChild(el);
+    n.optEls=n.opts.map(o=>{const a=document.createElement('a');a.className='opt';a.href=o[1];a.textContent=o[0];web.appendChild(a);return a;});
+    el.querySelector('button').addEventListener('click',()=>toggle(n.id));
+  });
+  function toggle(id){
+    openId = openId===id ? null : id;
+    NODES.forEach(n=>{const on=n.id===openId; n.el.classList.toggle('open',on); n.el.querySelector('button').setAttribute('aria-expanded',on); n.optEls.forEach(o=>o.classList.toggle('show',on));});
+    if(reduce) requestAnimationFrame(frame);
+  }
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&openId)toggle(openId)});
+  web.addEventListener('click',e=>{if(e.target===web||e.target===svg)openId&&toggle(openId)});
+
+  function frame(t){
+    svg.innerHTML='';
+    const s0=reduce?0:t/1000;
+    if(isPhone()){
+      const w=web.clientWidth, c=document.getElementById('center');
+      c.style.left=w/2+'px'; c.style.top='125px';
+      const wr=web.getBoundingClientRect(), pr=c.querySelector('.photo').getBoundingClientRect();
+      let px=pr.left+pr.width/2-wr.left, py=pr.top+pr.height/2-wr.top, y=330;
+      NODES.forEach((n,i)=>{
+        const tx=w*(i%2?0.68:0.32);
+        n.ty=y; n.cy=(n.cy??y)+(y-(n.cy??y))*0.15; // ease when space opens or closes
+        const x=tx+Math.sin(s0*0.5+n.phase)*8, yy=n.cy+Math.cos(s0*0.4+n.phase)*6;
+        n.el.style.left=x+'px'; n.el.style.top=yy+'px';
+        const mx=(px+x)/2+(i%2?18:-18), my=(py+yy)/2;
+        line(`M${px},${py} Q${mx},${my} ${x},${yy}`, n.id===openId?'hot':'');
+        px=x; py=yy+22; // the chain continues from this node, like a neuron
+        let extra=0;
+        n.optEls.forEach((o,j)=>{const half=o.offsetWidth/2+8; const ox=Math.max(half,Math.min(w-half,x)), oy=yy+68+j*44;
+          o.style.left=ox+'px'; o.style.top=oy+'px'; if(n.id===openId){line(`M${x},${yy+22} L${ox},${oy}`,'optline'); extra=68+n.optEls.length*44; px=ox; py=oy+18;}});
+        y+=110+extra;
+      });
+      web.style.height=(y-30)+'px';
+    }
+    else{ web.style.height='';
+      const wr=web.getBoundingClientRect(), w=wr.width, h=wr.height;
+      const c=document.getElementById('center'); c.style.left=w/2+'px'; c.style.top=h/2+'px';
+      const pr=c.querySelector('.photo').getBoundingClientRect(), cx=pr.left+pr.width/2-wr.left, cy=pr.top+pr.height/2-wr.top;
+      const rx=Math.min(w*0.34,400), ry=Math.min(h*0.33,215), s=s0;
+      NODES.forEach(n=>{
+        const a=n.angle*Math.PI/180;
+        const x=cx+rx*Math.cos(a)+Math.sin(s*0.5+n.phase)*10, y=cy+ry*Math.sin(a)+Math.cos(s*0.4+n.phase)*8; // gentle float
+        n.el.style.left=x+'px'; n.el.style.top=y+'px';
+        const mx=(cx+x)/2+(y-cy)*0.12, my=(cy+y)/2-(x-cx)*0.12;
+        line(`M${cx},${cy} Q${mx},${my} ${x},${y}`, n.id===openId?'hot':'');
+        // options fan outward from the node, away from the center
+        const f=Math.min(1,w/1100);
+        n.optEls.forEach((o,j)=>{
+          const half=o.offsetWidth/2+8;
+          let ox,oy;
+          if(w<=1024){ const dir=y<cy?-1:1; ox=x; oy=y+dir*(62+j*36); } // tablet: stack options above/below the node
+          else { ox=x+n.off[j][0]*f; oy=y+n.off[j][1]*(0.75+0.25*f); }
+          ox=Math.max(half,Math.min(w-half,ox)); oy=Math.max(18,oy);
+          o.style.left=ox+'px'; o.style.top=oy+'px';
+          if(n.id===openId) line(`M${x},${y} L${ox},${oy}`,'optline');
+        });
+      });
+    }
+    if(!reduce||!frame.done||isPhone()&&NODES.some(n=>Math.abs(n.cy-n.ty)>0.5)){frame.done=true;requestAnimationFrame(frame);}
+  }
+  function line(d,cls){const p=document.createElementNS('http://www.w3.org/2000/svg','path');p.setAttribute('d',d);if(cls)p.setAttribute('class',cls);svg.appendChild(p);}
+  requestAnimationFrame(frame);
+  addEventListener("resize",()=>{if(reduce)frame(0);});
+
+  const bar=document.getElementById('bottombar'), hero=document.querySelector('.hero'), talk=document.getElementById('talk');
+  let pastHero=false, atTalk=false; const upd=()=>bar.classList.toggle('show',pastHero&&!atTalk);
+  new IntersectionObserver(([e])=>{pastHero=!e.isIntersecting;upd();}).observe(hero);
+  new IntersectionObserver(([e])=>{atTalk=e.isIntersecting;upd();}).observe(talk);
+  const t=document.querySelector('.menu-toggle'), m=document.getElementById('menu');
+  t.addEventListener('click',()=>{const o=m.classList.toggle('open');t.setAttribute('aria-expanded',o);});
+</script>
+</body>
+</html>

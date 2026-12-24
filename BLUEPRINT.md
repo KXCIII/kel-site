@@ -1,0 +1,1117 @@
+# Personal Creative Website — Blueprint (Draft v1)
+
+_Status: draft for review · Last updated: 2026-12-12_
+
+---
+
+## Section Tracker
+
+Rule: we advance only when both of us are at least 90% confident (see CLAUDE.md §1).
+Status: ⬜ Not started · 🟡 In progress · 🔒 Locked
+
+| # | Section | Status | Confidence | Waiting on |
+|---|---|---|---|---|
+| 1 | **Brand & Positioning**: name, tagline, voice | 🔒 Locked | 92% | — (tagline → Section 11) |
+| 2 | **Audience & Goals** | 🔒 Locked | 92% | — |
+| 3 | **Content Inventory**: what work exists | 🔒 Locked | 92% | — (timestamps parked) |
+| 4 | **Site Map & Page Structure** | 🔒 Locked | 93% | — |
+| 5 | **Interface**: layout, navigation, wireframes | 🔒 Locked | 92% | — |
+| 6 | **Typeface** | 🔒 Locked | 92% | — |
+| 7 | **Color** | 🔒 Locked | 92% | — |
+| 8 | **Imagery & Media Style**: photos, video, icons | 🔒 Locked | 92% | — (photo incoming) |
+| 9 | **Motion & Interaction** | 🟡 Ready to lock | ~90% | Your confidence check (scroll float parked) |
+| 10 | **Functionality**: booking, inquiry form, filters, embeds, analytics | 🟡 | ~50% | Booking tool, form fields |
+| 11 | **Copy**: the words on every page | ⬜ | — | Sections 1 & 4 |
+| 12 | **Mobile & Accessibility** | ⬜ | — | Section 5 |
+| 13 | **SEO & Social Sharing** | ⬜ | — | Section 1 |
+| 14 | **Tech, Hosting & Domain** | 🟡 | ~70% | Confirm host |
+| 15 | **Updates & Maintenance** | 🟡 | ~75% | Confirm workflow |
+| 16 | **Launch Plan & Success Measures** | ⬜ | — | Everything above |
+
+---
+
+## Review & Completion Register
+
+_Everything still to review, finish, or revisit, sorted by section. Checked at the end of every working session; items are ticked off here, never deleted._
+
+| Section | Item | Type | When |
+|---|---|---|---|
+| **1. Brand** | Final tagline pick (front-runners: _"Jack of all trades. 'Master' of some."_ / _"Left brain. Right brain. Both on your side."_) | To complete | Section 11 |
+| **3. Content** | Boiler Room timestamps (mostly Kel's intros). Kel checks, Claude confirms up close | To complete | End of session |
+| | ~~Old-site pass~~ ✅ done 2026-12-19. The Fun tiles were empty; more quick spec ideas still incoming from Kel → **The Fun** | Incoming from Kel | When ready |
+| | ✅ Old case-study writings found (PlayStation 2023, Tayst 2024) → go inside the case studies. Copy-edit them | To complete | Section 11 |
+| | "Leaving An Impression" (comments piece): out for now, may return later | Parked | Later |
+| | **New photo** of Kel (to be taken; shot list in Section 8) → `assets/brand/` _(signature dropped 2026-12-19)_ | Incoming from Kel | Before build |
+| | "Creativity is intelligence having fun" quote: use (credited) or not, depending on the design | To decide | Section 11 |
+| | About page writing: the multicreativity angle, _"Who says you can't do it all?"_ | To complete | Section 11 |
+| | Local spec pieces (Kel's outreach agent) | Incoming | When ready |
+| | Voiceover demos | Incoming | When ready |
+| | Content creation deep-dive (option C) | To review | Later |
+| | Fix the Universal event copy typos | To complete | Build |
+| | Compress the large files (29 MB PNG, 26 MB GIF → video) | To complete | Build |
+| **4. Site map** | Book-a-call level: revisit A vs. B vs. middle ground | To revisit | End review |
+| **3. Content** | **Taco Bell packet ad** + **movie poster ads** (Kel's copy) → The Fun | Incoming from Kel | When ready |
+| **7. Color** | ~~Kel's portfolio research~~ ✅ 6 sites reviewed 2026-12-19 (digest in Section 7) | Done | — |
+| **Before 5** | ~~Brief Q2 & Q5 answered~~ ✅ 2026-12-19. Confirm the interpretation | To confirm | Before Section 5 |
+| **5. Interface** | What goes into each Home section (content outline), first task of Section 5 | ✅ Drafted | Section 5 |
+| | Captions for every campaign visual (what it is + where it runs), like the old site | To complete | Section 11 |
+| | Real-device test of the floating nucleus (smoothness, touch, screen reader) | To complete | Build |
+| | Look of the phone booking bar | To complete | Section 5 |
+| **9. Motion** | How the Home hub sections "reveal" the work · 3D piece (Meshy) yes/no | To decide | Section 9 |
+| **11. Copy** | ~~Review the case-study write-ups~~ ✅ approved 2026-12-19 (edits, added lines, "VR"). Final voice pass only | To complete | Section 11 |
+| | Services wording: each service's what / who / what you get, and the three How-I-work steps (drafts in the sketch) | To complete | Section 11 |
+| | Prices on Services: "starting at" or "let's talk" (still open from Section 4) | To decide | Section 10/11 |
+| **10. Functionality** | Calendly connector? · Fiverr link? · tap-to-call? · inquiry form fields | To decide | Section 10 |
+| **11. Copy** | Page names & button words (currently placeholders) · install Brand Voice | To complete | Section 11 |
+| **13. SEO** | Install SearchFit SEO · local SEO for Orange County | To complete | Section 13 |
+| **Build start** | Install Superpowers, context7, Security Guidance · start the weekly plugin check · start git save points | To complete | Build start |
+| **14. Hosting** | Go-live decision (Cloudflare Pages / Netlify). ON HOLD | To review | Completion review |
+| **16. Launch** | Analytics / Search Console connector | To decide | Section 16 |
+| **7. Color** | Revisit the final color and overall look once the real photo and imagery are in (Kel is still a little unsure) | To revisit | End review |
+| **9. Motion** | Revisit the case-study scroll feel (gentle float-in): keep, tone down or switch off | To revisit | Before build / end review |
+| **End review** | Thumb test (Kel) · fresh-reviewer second opinion · full checklist · go-live flagged | To complete | Completion |
+
+---
+
+## The Brief: 5 plain answers (from Kel's Merged Chart v2)
+
+_Every design plan gets checked against these before any code is written._
+
+| # | Question | Answer | Status |
+|---|---|---|---|
+| 1 | Who is it for? | Local & small businesses in Orange County first, then brands, then event planners & individuals | ✅ Section 2 |
+| 2 | What should they feel in the first five seconds? | **"Kel does a lot, and none of it is watered down."** Range without a drop in quality, delivered from every angle. Ideas that flow naturally: _"my brain talks and I just put down what I receive."_ **Feeling words: undeniable · effortless · curious.** _(Kel's words, 2026-12-19; interpretation to confirm)_ | 🟡 Draft |
+| 3 | What is the ONE thing they must do? | **Book a call.** The button's exact words are TBD in your voice (Section 11) | ✅ Section 2 (wording open) |
+| 4 | What makes you different? | **Both sides of the brain:** creativity with strategy behind it, from one person across ideas, copy, content and the mic | ✅ Section 1 |
+| 5 | What do you NOT want it to look like? | **Not blocky, not loud, not try-hard, not fake.** It should feel **fluid and inviting**. _(Kel, 2026-12-19)_ | 🟡 Draft |
+
+
+**How the Brief answers translate (guidance for Sections 5–9, not design decisions yet):**
+
+_Q2: undeniable · effortless · curious_
+- **Undeniable:** the first screen shows range _and_ polish at once: one confident line plus real work, not a list of claims.
+- **Effortless:** calm, unhurried layouts with lots of breathing room. Nothing strains for attention.
+- **Curious:** a small "how does one brain do all that?" pull that makes people scroll.
+- **Signature thread: "brain → page."** Words that appear as if being thought and written down, ending in your handwritten signature. It ties to your idea of receiving ideas and putting them down, and to the both-sides-of-the-brain core.
+
+_Q5: avoid → aim for instead_
+| Avoid (blocky / loud / try-hard / fake) | Aim for (fluid / inviting) |
+|---|---|
+| Rigid grids of identical boxes; hard black slabs (like the old site's black header bars) | Sections that flow into each other: soft transitions, overlaps, varied sizes |
+| Neon, glows, many colors and fonts | One accent color, restrained type, lots of breathing room |
+| Animation everywhere, pop-ups, auto-playing sound | Smooth, gentle motion that follows the scroll; the work moves, the page stays calm |
+| Stock photos, buzzwords, invented numbers or reviews | Real photos of you, your real voice, real work, honest spec labels |
+| Shouty all-caps labels on every section (AI default) | Conversational headings, like you're talking |
+
+---
+
+## 🔍 Whole-site review (2026-12-20, before Section 10)
+
+_Kel asked for a full pass over every page and function, because some things may not need to be on every page, especially Services. Nothing below is changed yet; each item waits for Kel's call._
+
+### What currently appears on every open topic
+| Element | Where | Verdict |
+|---|---|---|
+| **Book a call** | Header button (always) **+** a button at the end of every topic **+** the Let's Talk node in the top row. On **Services it shows 4 times** (header, per service, closing line, Let's Talk) | ✂️ **Too many.** Keep the header button as the one constant. Each page ends with **one soft line** in Kel's voice that leads to Let's Talk (e.g. after Tayst: "Want this for your brand? Let's talk."), not another big button. Hide the header button on Let's Talk itself |
+| **Top row** (the four sections) | Every open topic | ✅ Keep. It's the menu now |
+| **Close** | Every topic | ✅ Keep. The clearest way back |
+| **Footer** (Orange County · socials) | Always | ✅ Keep; it's small |
+
+### Page by page
+| Page | Now | Recommendation |
+|---|---|---|
+| **Services** | Intro · split view (each with "Book a call about this") · **How I work** · closing "Not sure… Book a call" | ✂️ Keep the split view + **one** "Book a call about this". **Move "How I work" to Let's Talk** (it explains what happens after you reach out, which is exactly where people need it). Drop the closing duplicate. Shorter and cleaner |
+| **Campaigns** | A near-empty list (two text links, ~130 characters) | 🔄 Make it **two big visual cards** (key visual + title + Client · Year), so it earns its place and grows with the local spec work. _Or_ cut it, and "Campaigns" opens PlayStation with a PlayStation / Tayst switcher |
+| **PlayStation / Tayst** | Facts row (with credits) · story · carousel · rest of story · spec line (**repeats the credits**) · Next campaign · Book a call | ✂️ The spec line keeps only "Spec campaign. Not affiliated with or produced for [brand]." (credits already in the facts row). End with the soft line instead of a button |
+| **The Fun** | Dove animation **+ 3 Dove stills** · an **empty** "Quick ideas" box · On the Mic | 🔄 Dove becomes **one item** (the animation leads; the stills sit inside it as a small carousel). **Hide "Quick ideas" until there's work for it**: no empty boxes at launch |
+| **About** | Placeholder only. And from inside any topic there's **no way to reach it**: the small photo at the top takes you home, not to About | 🔄 Make the photo mean **About everywhere** (big or small). "Kel" in the top-left and Close take you home |
+| **Let's Talk** | Book a call · Send an inquiry · Email | ➕ Gains **How I work** (Talk → Ideas → Make it work) under the booking. Header Book a call hidden here |
+| **Hosting** | In Services (proof links over to The Fun) and in The Fun (On the Mic) | 🔄 Keep both, but Services **plays the clip right there** instead of jumping to The Fun (pages show only their own topic) |
+
+### Functions
+| Function | Verdict |
+|---|---|
+| Wake-up on load + the first-visit hint 1.4 s later | ⚠️ Two automatic moments back to back. **Fold the hint into the wake-up**: as the nodes settle, Services opens briefly once. One moment, not two |
+| Hover previews, expand, carousel, lit line | ✅ Keep |
+| Gentle scroll float | ⏸️ Parked (Kel unsure); see Register |
+| The phone bottom booking bar (Section 4) | 🗑️ **Obsolete**: the header Book a call now shows on phones too. Retire the rule |
+
+### ✅ Applied (2026-12-20, in the sketch)
+- **Book a call (Q1, Kel: yes):** the header button is the one visible Book a call. Each page ends with **one soft line** leading to Let's Talk (placeholder wording until Section 11: "Want this for your brand? Let's talk." · "Got a wild idea? Let's talk." · "Sounds like a fit? Let's talk." · "Not sure which one fits? That's what the call is for."). The header button hides on Let's Talk.
+- **Small fixes (no objection):** credits no longer repeat in the spec line · the hint is folded into the wake-up as its last beat · the Hosting clip **plays inside Services** (privacy-friendly YouTube embed) · the phone bottom booking bar is retired.
+- **Campaigns (shown so Kel can judge):** two big visual cards (key visual, title, year · style, the headline line); click opens the case study.
+- **Incoming for The Fun:** a **Taco Bell packet ad** and **movie poster ads** with Kel's copy (to upload later). So "Quick ideas" will have real work; it stays hidden until then.
+
+### ❓ Kel's calls (remaining)
+1. ~~Book a call~~ ✅
+2. **Services:** split view + one Book a call; How I work moves to Let's Talk?
+3. **Campaigns:** visual cards (my pick) or cut?
+4. **The Fun:** Dove as one item; hide Quick ideas until there's content?
+5. **About:** the photo means About everywhere; "Kel" and Close go home?
+
+_Also, small and obvious unless Kel objects: no repeated credits in the spec line · fold the hint into the wake-up · Hosting clip plays inside Services · retire the phone bottom bar._
+
+---
+
+## Section 1: Brand & Positioning 🔒 _(re-locked 2026-12-18 after the disciplines change, both ≥90%)_
+
+### ✅ Decided
+| Item | Decision |
+|---|---|
+| **Name on site** | **Kel** (full name Kelvin, used in the bio and for search). Style: bold and bubbly; we'll design it in Section 6 |
+| **Title** | **Multicreative Artist** |
+| **Core traits** ✅ | **Smart** (incl. innovative) · **Creative** · **Witty** (incl. funny) · **Easygoing & reliable** |
+| **Voice** | A mix of **B (warm & personal)** and **C (bold & effortless)**, with a good dose of **wit** |
+| **Core idea** | **Both sides of the brain.** Creative and analytical, each making the other stronger: ideas with strategy behind them |
+| **Tagline** | Revisit in Section 11 (Copy). Front-runners: **"Jack of all trades. 'Master' of some."** and **"Left brain. Right brain. Both on your side."** |
+| **Search wording** ✅ | Primary: **Content Creator**. Secondary: **Copywriter**. Visible title stays "Multicreative Artist" |
+| Disciplines ✏️ | **Lead: Copywriting & Creative Concepts · Content Creation.** Supporting: Hosting/MC, Voiceover, Writing. **Design dropped as a service** (Kel's visuals are made with an art director) |
+
+### 🔎 How the search wording gets listed
+Visitors never see this. It's what shows in the browser tab and in Google results:
+- **Page title:** `Kel | Multicreative Artist · Content Creator & Copywriter`
+- **Google description:** _"Kel (Kelvin) is a content creator, copywriter and designer who mixes creativity with strategy. Brands, events, people: let's make something worth sharing."_
+- Service pages use the plain terms too ("Content Creation", "Copywriting"), so each one can show up in searches by itself.
+
+### ✅ Final bio (Version B + your original ending)
+_✏️ Line 2 updated 2026-12-18: "designer" → "idea person" (Kel approved)._
+> Hey, I'm Kel.
+> Content creator, copywriter, idea person, and the guy with the mic when the night needs one.
+> I'm a big believer that the best ideas come from both sides of the brain: creative enough to stand out, smart enough to work.
+> Easygoing to work with. Serious about the result.
+> But for now, I'll let my words do the talking.
+
+### ✍️ Positioning statement
+_"I'm Kel, a multicreative artist who mixes creativity with strategy to help brands, events and people get noticed, through ideas, copy, content and the mic."_
+
+### 📏 Proposed voice rules (go into CLAUDE.md when this section locks)
+- Write like you talk: first person, relaxed, like you're telling a friend. Not like a résumé.
+- Confident, never stiff. Bold statements and few words (C), with warmth up close (B).
+- One witty touch per section at most, so the wit lands instead of crowding.
+- Every clever line still has to be clear. Smart first, funny second.
+- Keep the "both sides of the brain" idea in mind: pair creativity with results.
+
+### ❓ Still open
+- None. Locked. The voice rules are now in CLAUDE.md §3.
+
+---
+
+## Section 2: Audience & Goals 🔒 _(locked 2026-12-13, both ≥90%)_
+
+### ✅ Decided
+- **Visitor journey:** get to know Kel, then book a call, then send an inquiry.
+- **Location:** based in **Orange County, CA**. A mix of **local** (in person) and **remote** (anywhere).
+- **Client size:** a mix, from small businesses up to bigger brands.
+
+**Audience ranking**
+| Rank | Audience | Why |
+|---|---|---|
+| **1** | **Local & small businesses** (OC) | Where you can introduce yourself in person and make the work happen |
+| **2** | **Brands** | Bigger campaigns, recognition |
+| **3** (close behind 2) | **Event planners & individuals** | Hosting gigs, personal creative projects |
+
+**Who hires you for what** ✅ _(confirmed: "pretty spot on")_
+| Audience | Most likely hires you for | What they need to see fast |
+|---|---|---|
+| **Local & small businesses** | Social content, copy, design, a fresh look | You're local, approachable, clear about what you offer, easy to start with |
+| **Brands** | Content creation, copywriting, design, campaigns | Proof it works: campaigns, results, brand names |
+| **Event planners** | Hosting / MC | Clips of you on the mic (Boiler Room), energy, reliability |
+| **Individuals** | Content, design, writing, voiceover | Approachable, clear services, easy to start |
+
+### 🎯 Goals: what success means
+**The main measure:** how many visitors become clients. People who look around, then book a call or send an inquiry, then actually hire you.
+
+**6-month targets** ✅
+1. **2–3 small-business clients** booked through the site (or through people who checked the site first).
+2. **About 4 booked calls or inquiries a month** once the site is live and shared.
+3. **A testimonial from every finished project**, to build recognition and credibility.
+4. **Portfolio grows:** new work added at least once a month.
+
+### 💡 What this means for later sections (also added to the Parking Lot)
+- **Home & SEO:** show "Based in Orange County, CA · Working everywhere." Target local searches like "Orange County content creator".
+- **Services:** small businesses like clear starting points, so simple packages or "starting at" prices could help.
+- **Functionality:** add simple visitor tracking so we can actually measure visitors to calls to clients.
+- **Social proof:** plan a way to collect testimonials from your first clients.
+
+### ❓ Still open
+- None. Locked. Audience rules are in CLAUDE.md.
+
+---
+
+## Section 3: Content Inventory 🔒 _(locked 2026-12-19, both ≥90%)_
+
+_Goal: know exactly what work you have, where it lives, and which pieces lead. That decides how the Work page is built and what still needs creating._
+
+### ✅ Decided
+- **Spec work is labeled as spec**, e.g. _"Spec campaign. Not affiliated with or produced for [brand]."_
+- **Art director credit:** _Copy: Kel · Art Direction: Aimee Hernandez_ on **Tayst, Dove and PlayStation**.
+- **Content creation:** option **C**. Lead with copywriting now, build content alongside it, look deeper later.
+- **"From the comments" section:** out for now. **Design pieces:** none (Section 1 updated).
+- **Archived folders:** skipped.
+- **PlayStation pieces are shown standalone**: each piece is its own item, not one long board.
+
+### ✅ Inventory: files in `assets/work/`
+| Campaign | Pieces | Files |
+|---|---|---|
+| **⭐ Tayst Coffee Roaster:** integrated campaign, "Fuel Your Fight" | **OOH (4):** bus shelter _"Don't give up your seat."_ · subway _"Assholes eat on the subway. Good people drink Tayst."_ · sidewalk · shopping cart | `tayst/ooh/` |
+| | **Digital banners (3):** Men's Health _"How to have a healthy morning routine and not f\*\*\* up the earth."_ · Better Homes & Gardens · Who What Wear (video) | `tayst/digital/` |
+| | **Partnership: Patagonia × Tayst:** banner, website, 3 Instagram posts | `tayst/partnership-patagonia/` |
+| | **Partnership: Ben & Jerry's × Tayst, "Compost Cocoa":** banner, website, 2 pints + product copy | `tayst/partnership-ben-and-jerrys/` |
+| **⭐ Dove Chocolate:** candy wrappers, _"Yes, there's other flavors."_ | 3 wrappers + 1 animation | `dove/` |
+| **⭐ PlayStation (Sony):** "Innovation Beyond Boundaries" | **Manifesto** (brand story) · **Print (3):** magazine _"An Extension of Mankind"_, posters _"Sound You Can Feel"_ and _"Outpace Evolution"_ · **Billboard:** _"No Changes. Just Improvements."_ · **Banners (2):** _"No Changes. Just Eye Tracking."_, _"No Changes. Just Haptic Feedback."_ · **Event:** Universal Studios × Walking Dead VR activation, _"Run For Your Life With VR"_ (brief + sign) | `playstation/01–09`, plus the full board as `00` |
+| **Hosting / MC:** Boiler Room LA: heds (Kel hosting, in the Arsenal jersey) | WondaGurl set · DJ Sliink set · The Glitch Mob set | YouTube: t_7AbjAEJAU · HaLqe-Jraz4 · qC7yjEyom3w |
+| Voiceover | Demos in progress | Later |
+
+### ⚠️ Found while splitting PlayStation (fix before it goes on the site)
+The Universal event text has a few slips. On a copywriter's site, these matter:
+- "Walking **dead** Saints **vs.** Sinners": the game is _The Walking Dead: Saints & Sinners_
+- "universal studios" → "Universal Studios"
+- "prior to entering **the the** maze" (doubled word)
+- The headline says "VR2" but the sign says "VR". Pick one.
+
+The site will show this as cleaned-up text, so the board image itself doesn't need fixing.
+
+### 🎤 Hosting videos: how they'll show
+They're full DJ sets on Boiler Room's channel, so the site will **embed them starting at your best moments** rather than re-cutting their footage (safer for rights, still shows you in action).
+
+### 💡 Spec pieces, explained
+**"Spec" = speculative.** Work you make on your own initiative for a real brand that **didn't hire you and didn't pay you**, to show what you'd do for them. Tayst, Dove and PlayStation are all spec. That's normal: most copywriters' first portfolios are built this way.
+
+**Local spec pieces** apply the same idea to small Orange County businesses instead of big brands:
+- **Pick 1–2 real local businesses** you like (a café, taco spot, barbershop, gym).
+- **Make a mini campaign** for each: 3–5 taglines, a poster or window-sign headline with body copy, 2–3 social captions, and a sharper headline for their website.
+- **Label it** _"Spec work. Not commissioned by [business]."_
+- **Show the owner first** if you can. If they like it, it can turn into a paid job or a testimonial.
+
+**Why:** small businesses are your #1 audience, but every piece today is for a big brand. Local spec shows owners you get businesses like theirs, and it's a ready-made opener for your outreach emails. It takes a few hours each and doesn't block launch.
+
+### ❓ Still open
+- Locked. Content rules are in CLAUDE.md §3c. Parked: Boiler Room timestamps (end of session).
+1. ~~Boiler Room timestamps~~ → **Parked** (Kel's call, 2026-12-18): Kel checks them at the end of the session; most of Kel's moments are the intros. _Original note:_ the moments where you're on the mic in each video (e.g. "2:14"). _Claude tried on 2026-12-18: the videos have no captions or chapters, and YouTube's preview frames are too small and dark (heavy red and purple lighting) to reliably spot the Arsenal jersey. Rather than guess (Build Rule 8), Kel gives rough times and Claude checks those spots up close._
+2. ~~Local spec pieces~~ ✅ **Yes.** Another agent is handling the outreach and spec work. Finished pieces get added to the Work page when they're ready; they don't block launch.
+
+---
+
+## Section 4: Site Map & Page Structure 🔒 _(locked 2026-12-19, both ≥90%)_
+
+_Updated from draft v1 to match Sections 1–3: Design is gone, the work is 3 campaigns + hosting, and the main action is booking a call._
+
+### 🗺️ Draft site map v2
+```
+Home
+├── About
+├── Work
+│   ├── Tayst Coffee Roaster  (case study: OOH · digital · Patagonia & Ben & Jerry's partnerships)
+│   ├── PlayStation           (case study: manifesto · print · billboard · banners · Universal VR event)
+│   ├── Dove Chocolate        (case study: wrappers + animation)
+│   └── On the Mic            (Boiler Room hosting clips)
+├── Services
+└── Let's Talk  (book a call first, inquiry form second)
+```
+**On every page:** top navigation · a **"Book a call"** button that's always visible (pinned to the bottom of the screen on phones if it fits the design) · footer with email, socials and "Based in Orange County, CA · Working everywhere."
+
+### 📄 What each page does
+| Page | Job | Main sections | Ends with |
+|---|---|---|---|
+| **Home** | Hook them in 5 seconds, then show proof | Hero (Kel · Multicreative Artist · tagline) → featured work (Tayst, PlayStation, Dove) → "On the mic" clip → short intro → what I do | Book a call |
+| **About** | Get to know Kel | Final bio · photos · the "both sides of the brain" idea · personal bits | Book a call |
+| **Work** | Show the range | The 3 campaigns + On the Mic, each opening its own page | Book a call |
+| **Case study** (×3) | One campaign, start to finish | The idea → each piece shown **standalone** (big, one at a time) → credits (_Copy: Kel · Art Direction: Aimee Hernandez_) → spec label | Next campaign + Book a call |
+| **Services** | Clear offers, written for small businesses first | Copywriting & Creative Concepts · Content Creation · Hosting / MC · Writing · (Voiceover?) | Book a call about this |
+| **Let's Talk** | Convert | 1. Booking calendar · 2. Inquiry form · 3. Email + socials | — |
+
+### ✅ Decided (2026-12-19)
+- **Separate pages**, with **Home as the hub**: the home page is made of big **clickable sections**. Each one opens its own page and reveals the work. (How the reveal looks and moves is Section 9; parked.)
+- **Services at launch:** Copywriting & Creative Concepts · Content Creation · Hosting / MC · Writing. **Voiceover and demos hidden** until ready.
+- **Page names and button words are placeholders** until Section 11.
+
+### 📞 Why "Book a call" shows up everywhere (explained)
+- It's **one button with one destination**: the Let's Talk page with your booking calendar. Not different pages.
+- **People don't always enter through Home.** A shared link or a Google result can drop someone straight onto the Tayst case study. If the button only lived on Home, they'd hit a dead end right when they're most impressed.
+- **It's the goal.** Section 2 measures success as visitors → calls → clients. A clear next step on every page is the simplest way to get there.
+- **It doesn't have to be loud.** The plan is a small button in the top navigation, plus one line at the end of each page that fits that page, e.g. after Tayst: _"Want this for your brand? Let's talk."_
+
+**Two levels to choose from:**
+| Level | Where the button appears |
+|---|---|
+| **A. Standard** (recommended) | Top navigation + one line at the end of each page |
+| **B. Extra push** | A + a bar pinned to the bottom of the phone screen |
+
+### 🗂️ Work, case studies and the hub, combined
+Q2 (the Work page) and Q4 (what's featured on Home) are the same question, so here's one structure:
+
+```
+HOME (the hub: clickable sections)
+├── [Work]       → shows the campaign cards ─┐
+├── [About]      → About page                │
+├── [Services]   → Services page             │
+└── [Let's Talk] → booking + form            │
+                                             ▼
+                    WORK: one card per project, click to open
+                    ├── Tayst        → case study page (all its pieces inside)
+                    ├── PlayStation  → case study page
+                    ├── Dove         → case study page
+                    └── On the Mic   → the Boiler Room clips
+```
+
+**What "no filters" meant:** some portfolios have buttons like _All · Copy · Content · Hosting_ that sort the work. With 4 projects that's clutter, so **no sorting buttons for now**, just the cards. We add sorting later when there's more work.
+
+**My recommendation:** on Home, the Work section **shows the campaign cards directly** (one click to a case study), and "Work" in the navigation goes to the same set. Fewer clicks between a visitor and your best proof.
+
+### ✅ Decided (round 2, 2026-12-19)
+- **It's a services site first, with ad work as the proof**, not a classic portfolio. (Kel's framing; shapes the Home order below.)
+- **Menu label: "Campaigns"** (placeholder until Section 11). Every case study still carries its spec label (CLAUDE.md §3c).
+- **Book a call:** confirmed on every page. Level A or B still to pick (B explained below).
+
+### 📱 Level B, explained
+On phones only, a slim bar stays **fixed to the bottom of the screen** while you scroll, with one button: _Book a call_. It sits where the thumb already rests, so booking is always one tap away.
+- **Pros:** the highest-converting pattern on phones, and it fits a services-first site.
+- **Cons:** it takes a strip of screen space, and on a small screen it can crowd the work.
+- **Middle ground:** the bar only appears **after** someone has scrolled past the top of the page, and never on the Let's Talk page itself.
+- How it looks gets settled in Section 5 (Interface).
+
+### 🧭 Structure now vs. look later
+**Plan now (Section 4):** _what_ is on Home, in what order, and where each part links.
+**Decide later (Sections 5–9):** _how_ it looks: card style, sizes, the "reveal" motion.
+
+**Home order, services-first (draft):**
+1. **Hero:** Kel · Multicreative Artist · tagline · _Book a call_
+2. **Services:** what you can hire Kel for (each opens the Services page at that spot)
+3. **Campaigns:** the proof. Cards for Tayst, PlayStation, Dove, each opening its case study
+4. **On the Mic:** a Boiler Room clip (hosting proof)
+5. **About teaser:** short intro → About page
+6. **Closing line → Let's Talk**
+
+_Menu: Services · Campaigns · About · Let's Talk (+ the Book a call button)._
+
+**On the Mic** isn't a campaign, so it moves out of the Campaigns cards into its own Home section and the Hosting part of Services.
+
+### ✅ Decided (round 3, 2026-12-19)
+- **Book a call:** **desktop = Level A** (menu button + one end-of-page line). **Phones = Level A + the middle-ground bar**: a slim bottom bar that appears only after scrolling past the top, and never on Let's Talk. Revisit at the end review (Register).
+- **Home order (services-first)** confirmed. **Content for each Home section gets planned together with the design**, as the first task of Section 5.
+- **Campaign card order:** **PlayStation first**, then Tayst, then Dove _(confirm)_.
+
+### 🆕 New content types coming (from Kel)
+1. **Quick spec ideas & product copy:** short lines for products and brands, not full campaigns.
+2. **Previous writings** from another site.
+
+**Proposed placement:**
+| Content | Where | Why |
+|---|---|---|
+| Campaigns (PlayStation, Tayst, Dove) | **Campaigns** → full case study pages | The deep proof |
+| Quick spec & product copy | A **"Quick Copy"** section (placeholder name) on the Campaigns page, below the case studies: a grid of short, punchy pieces | Shows wit and volume without needing a full case study each. Keeps the menu short |
+| Previous writings, if they're **about a campaign** (the thinking behind it) | **Inside that case study**, as "the thinking" | Makes the case studies richer |
+| Previous writings, if they're **standalone** (articles, essays, stories) | A separate **"Writing"** page | Backs up the Writing service and gives Google more to find |
+| Local spec pieces (outreach agent) | Small case studies under Campaigns, or Quick Copy if they're short | Decided when they arrive |
+
+**Menu stays at 4:** Services · Campaigns · About · Let's Talk (+ Writing only if the writings turn out to be standalone).
+
+### ✅ Decided (round 4, 2026-12-19)
+- **Campaign card order: PlayStation → Tayst → Dove** ✅
+- **"The Fun"** (working name) is **its own specialized page**, not a grid under Campaigns: quick spec ideas, product copy, and work Kel does to get the creative juices flowing. It was set up the same way on Kel's past site.
+
+**Menu (placeholder names):** Services · Campaigns · **The Fun** · About · Let's Talk (+ Book a call). Writing gets added only if the previous writings stand alone.
+
+```
+Home (hub)
+├── Services
+├── Campaigns → PlayStation · Tayst · Dove (case studies)
+├── The Fun   → quick spec ideas & product copy
+├── About
+└── Let's Talk
+   (+ Writing, if needed)
+```
+
+### 🔗 The old site: a focused pass, not a detour
+Kel's past site holds the old "The Fun" content and the previous writings. **Scope of the pass:**
+1. **Inventory only:** list what's there (Fun pieces, writings) and add it to Section 3's inventory.
+2. **Placement:** say where each piece goes (The Fun, inside a case study, or a Writing page). This closes Section 4.
+3. **Anything about look or feel** (what to keep or avoid) goes to the Parking Lot for Sections 5–9 and Brief Q5. No design talk now.
+
+### 🔎 Old site review (2026-12-19): readymag.website/u450883132/4787957/
+**Structure:** The Copy (home) · The Individual (about) · The Fun. Name shown as "Kelvin Attabuatsi".
+
+**What's there:**
+| Page | Content | Where it goes on the new site |
+|---|---|---|
+| **The Copy** | _"Welcome to my mind, on copy."_ · PlayStation + Tayst tiles · a "TBA" slot | Becomes **Campaigns** |
+| **PlayStation** case study | Header: Client · Project style (_OOH + Social + Print + Rebrand_) · Year **2023** · Credits (_CW: Kelvin Attabuatsi · ACD: Aimee Hernandez_). Title _"PlayStation: Timelessly ahead."_ Context + the story (a class presentation that became a friendship and this project) | **Inside the PlayStation case study** as "the thinking" (copy-edited) |
+| **Tayst** case study | Year **2024** · _OOH + Social + Partnership + Rebrand_ · title _"Tayst: Genuine flavor, genuine product."_ · the thinking (from shaming consumers → "respectfully calling them out"; partnerships; "fuel their fight") | **Inside the Tayst case study** (copy-edited) |
+| **The Individual** | _"Welcome to the mind behind the ads"_ · the old bio · photo of Kel · handwritten signature ("Kbatsi") · _"Much love,"_ sign-off | About page. The line is a candidate headline (Section 11); the photo and signature are brand assets |
+| **The Fun** | _"Creativity is intelligence having fun."_ · two tiles, **"Dove Promises Chocolate"** and **"Leaving An Impression"**, which are empty (no work behind them) | Becomes **The Fun** page |
+
+**Result for Section 4:** the previous writings are **about the campaigns**, so they go **inside the case studies**. **No separate Writing page needed.** The menu stays at 5.
+
+**Adopt from the old site:** the case-study header format (Client · Project style · Year · Credits).
+
+**Copy fixes needed in the old writings** (on the Register; all text gets reworked in your voice in Section 11): "Taysts" → "Tayst's" · "rich, and ethically sourced" → "rich, ethically sourced" · "Playstation" → "PlayStation" · "These ads were used but let consumers know…" is unclear · a missing period after "(…Aimee Hernandez)" · double spaces · "entertained the livelihood of many" is awkward.
+
+**Heads-up:** _"Creativity is intelligence having fun"_ is a well-known quote (often credited to Einstein, though that's disputed). It's not yours, so on your own site either credit it or replace it with a line of your own (Section 11).
+
+### ✅ Decided (round 5, 2026-12-19)
+- **Dove moves to The Fun** (as on the old site). **Campaigns = PlayStation → Tayst.** Dove keeps its spec label and credit.
+- **Yes, every campaign still gets its own case study page.** The old writing becomes the "thinking" part inside it: header (Client · Style · Year · Credits) → the idea and the thinking → each piece standalone → spec label → next campaign + Book a call.
+- **"Leaving An Impression"** (the social-comments piece, a double meaning on "impressions"): **out for now**, same as the earlier "From the comments" call. It can come back later.
+- **Aimee's credit:** **Creative Director**. Format: _Copywriter: Kel · Creative Director: Aimee Hernandez_.
+- **New photo** of Kel to be taken; the old one won't be used. **The quote** gets decided later, depending on how it works in the design.
+- **About page angle:** multicreativity. _"Who says you can't do it all?"_ The About writing goes deeper than the short bio (Section 11).
+
+**Final site map**
+```
+Home (hub, services-first)
+├── Services     Copywriting & Creative Concepts · Content Creation · Hosting / MC · Writing (Voiceover hidden)
+├── Campaigns    PlayStation → Tayst (case study pages)
+├── The Fun      Dove wrappers · quick spec ideas & product copy (more incoming)
+├── About        multicreativity angle · new photo · signature
+└── Let's Talk   booking calendar → inquiry form → email + socials
+```
+_Book a call: desktop Level A · phones Level A + middle-ground bar. All names are placeholders until Section 11._
+
+### ❓ Still open
+- None. Locked. Structure rules are in CLAUDE.md §3d.
+
+---
+
+## Section 5: Interface 🔒 _(re-locked 2026-12-19 after adding open-in-place, hover previews, expand, Services split view and case-study write-ups; both ≥90%)_
+
+### ✅ Decided (2026-12-19)
+- ~~**Direction: Hybrid (C).**~~ **Replaced 2026-12-19: the Home page is the nucleus only** (see round 5).
+- **It's an approach, not a fixed look.** The nucleus/neuron/web idea guides the design; the final visual can differ.
+- **Must work well on phone, tablet and desktop**, as a requirement, not a nice-to-have.
+
+### 📱 How the nucleus adapts per device (draft)
+| Device | Nucleus hero | Interaction |
+|---|---|---|
+| **Desktop** (wide screens) | The full web: Kel centered, nodes spread around | Hover lights up a node and shows a one-line preview; click opens it |
+| **Tablet** | A compact web: nodes closer in, labels always visible | Tap. Nothing relies on hover |
+| **Phone** | **Vertical:** Kel at the top, branches flowing down like a stem, each branch a big tappable label | Tap; thumb-friendly sizes; the Book a call bar appears after the hero |
+
+Same content and order on every device; only the arrangement changes. Checked at all three sizes before anything is called done (Build Rule 5).
+
+### 🧩 Home content outline (draft, first task of Section 5)
+1. **Nucleus hero:** **center = Kel** (opens About). **Nodes:** Copywriting & Creative Concepts · Content Creation · Hosting / MC · Campaigns · The Fun · Let's Talk. Each has a plain label and a one-line preview. One short line under it (placeholder until Section 11) + Book a call.
+2. **Services:** the 4 services, each with one plain line for small businesses + "Book a call about this".
+3. **Campaigns (proof):** PlayStation, then Tayst: a key visual, the headline line, the spec label.
+4. **On the Mic:** one Boiler Room clip, starting at your intro.
+5. **The Fun (teaser, new):** Dove's _"Yes, there's other flavors."_ → The Fun page.
+6. **About teaser:** two lines of the bio + your signature → About.
+7. **Closing line → Let's Talk.**
+
+### ✅ Decided (round 2, 2026-12-19)
+- **Center = Kel's photo + handwritten signature.** It sells you and feels official. (The new photo is still to be taken; the sketch uses a placeholder.)
+- **The Fun stays with the ad work:** on Home it sits inside the Campaigns section (PlayStation, Tayst + a The Fun teaser with Dove), not as its own section. _Home order is otherwise unchanged._
+- **Next step: a rough clickable sketch** (layout only).
+
+### 🕸️ Nodes: feedback and recommendation
+The first draft mixed two kinds of nodes: **services** (Copywriting, Content, Hosting) and **pages** (Campaigns, The Fun, Let's Talk). That reads slightly muddled, and 6+ nodes get cramped, especially on phones.
+
+**Recommendation: 5 nodes that match the menu**, so the web and the menu teach the same map:
+- **Services** · **Campaigns** · **The Fun** · **On the Mic** · **Let's Talk**
+- **Center = About** (your photo + signature)
+- **Let's Talk** is styled as the action node (the one accent), so it reads as "do this", not just another topic.
+- **Desktop extra (optional):** hovering **Services** sprouts four small branches (Copywriting & Creative Concepts · Content Creation · Hosting / MC · Writing), the neuron idea in action without cluttering the first view.
+
+**Can it look clean? Yes, if:** there are 5–6 nodes at most, labels are plain words, lines are thin and quiet, there's lots of space around it, and motion is a slow, gentle pulse. That's the check the sketch tests.
+
+### ✅ Decided (round 3, from Kel's sketch review, 2026-12-19)
+- **Center = photo + name "Kel".** _(Signature later removed from the site entirely.)_
+- **4 nodes:** **Services · Campaigns · The Fun · Let's Talk.** "On the Mic" is no longer a node.
+- **Hosting lives in two places:** under **Services** (as a service) and under **The Fun** (the Boiler Room clips).
+- **Nodes float on their own**: a slow, gentle drift, not fixed spokes.
+- **Click a node → its options pop out** around it (and on phones, open below it):
+  - **Services:** Copywriting & Creative Concepts · Content Creation · Hosting / MC · Writing
+  - **Campaigns:** PlayStation · Tayst
+  - **The Fun:** Dove wrappers · Quick ideas · On the Mic (Boiler Room)
+  - **Let's Talk:** Book a call · Send an inquiry · Email
+- **Change to the locked Home order (Section 4, on purpose):** the separate "On the Mic" section folds into **The Fun** area, next to Dove. Logged in the Change Log.
+
+### ✅ Decided (round 4, 2026-12-19)
+- **No signature anywhere on the site.**
+- **Floating nodes on every screen size.** Kel loves that they drift in their own space. Phone gets a floating version too (no rigid stem).
+- **Campaign labels like the old site:** every visual gets a short description.
+  - **On campaign cards:** Client · Project style · Year (e.g. _PlayStation · OOH + Social + Print + Rebrand · 2023_).
+  - **Inside case studies:** a caption under each piece: what it is and where it runs (e.g. _"Bus shelter OOH: 'Don't give up your seat.'"_).
+
+### 🧪 How the sketch tests went (honest read)
+| Size | Result | Fixed along the way |
+|---|---|---|
+| **Desktop** | Smooth. The drift reads calm, and click-to-open is clear | The Services options first overlapped each other and crowded the top edge; the dotted option lines were invisible (a style clash); a line crossed the old signature |
+| **Tablet** | Works after one fix | The options overlapped their own node, so they now stack above or below it |
+| **Phone** | Rebuilt to float: nodes drift down the screen in a zig-zag, linked like a neuron chain; tapping one opens its options below and the rest ease down to make room | Lines first ran through labels and the open options; now they route around them |
+
+**Limits of these tests:** they ran in the app's built-in browser with simulated screen sizes, not on a real phone or tablet, and with mouse clicks, not real touch. Smoothness on an older phone and screen-reader behavior weren't measured. These get checked in the build (Build Rule 5) and in your thumb test (Rule 7).
+
+**For the real build:** the drift should use the lightest possible animation, pause when the hero is scrolled off screen, and stop entirely for people who turn on "reduce motion" in their phone settings.
+
+### ✅ Decided (round 5, 2026-12-19): Home is the nucleus, nothing else
+- **The Home page is only the nucleus.** No sections scroll below it. Clicking an option takes visitors **to its own page** (Services, a campaign, The Fun, Let's Talk); clicking the center goes to About.
+- **This replaces the Hybrid (C) choice**, made on purpose. The nucleus is now the whole Home, not a hook above a scroll.
+- **"Invisibly connected":** no visible lines by default. The nodes drift **together**, as if held by invisible threads. A thread only fades into view when you hover over or open a node, showing the connection.
+- **Changes the locked Section 4 Home order (on purpose):** the services / proof / The Fun / About teaser / closing sections move off Home onto their own pages. Logged in the Change Log.
+
+**What still makes it work (my checks):**
+1. **Services-first still holds:** Services is the first node people see, and the center's short line says what you do (wording in Section 11).
+2. **No dead end:** the menu and "Book a call" stay in the header; Let's Talk is a node.
+3. **A cue to click:** "Tap to meet me" on the center, plus a gentle first-visit hint (e.g. one node opens briefly by itself).
+4. **Search engines:** Home is now light on text, which is fine. The real text lives on the pages, which are what people search for anyway. Home gets a clear page title and description (Section 13).
+5. **Phone booking bar:** Home has no scroll, so the bar isn't needed there. It stays on the other pages.
+
+### ✅ Decided (round 6, 2026-12-19): keep it circular
+Kel's read of v4: it looked **disjointed**. Fixes in **sketch v5**:
+- **A true circle on every screen size:** Kel's photo in the middle, the 4 nodes evenly spaced on a ring (Let's Talk top-left, Services top-right, The Fun bottom-left, Campaigns bottom-right), with a faint dotted **orbit ring** tying them together.
+- **The whole nucleus moves as one:** the ring turns and breathes slightly; each node adds only a tiny drift. No more separate wandering.
+- **Threads:** very faint by default (so it reads as connected), and they darken on hover or open.
+- **Options:** desktop shows a tidy column beside the node, outside the ring. On tablet and phone the list opens **under the circle** ("Inside The Fun"), so nothing crowds the ring.
+- **Phone:** the name sits as a pill on the photo's lower edge, so the bottom nodes never collide with it.
+- **Stand-in pages** (`sketches/page.html`) show where every option leads: Services, each campaign case study (header + captioned visuals + spec label), The Fun, About, Let's Talk.
+
+### ✅ Decided (round 7, 2026-12-19)
+- **v5's circle works.** Continue from it.
+- **Each topic stays on its own side.** Clicking a node shows only that topic's options, right beside that node, on every screen size. Nothing else appears, and nothing crosses to another node's side.
+  - Desktop: a column beside the node, outside the ring.
+  - Tablet and phone: a column right above (top nodes) or below (bottom nodes) the node. When a top node opens, the whole ring eases down to make room.
+- **Why it adds to the fluidity:** the circle becomes a map. Visitors learn "Let's Talk is top-left, The Fun is bottom-left", and every action happens in its own place.
+
+### ✅ Decided (round 8, 2026-12-19)
+- **Shape: the earlier wide one** (the one Kel liked from the v2/v3 sketches): the 4 nodes spread on a wide oval at uneven angles (Services top-right, Campaigns right, The Fun bottom-left, Let's Talk left), with gently **curved** threads. No orbit ring. **Sketch v6** = this shape + the nucleus-only Home + click-to-open on its own side. _(v5 with the ring kept as `home-wireframe-v5-ring.html`.)_
+- **Pages show only their own topic.** No menu of other topics and no cross-links (e.g. Services no longer points to The Fun). Each page has only:
+  - **Back to the nucleus** (top) and a small **Book a call** (locked rule)
+  - **The next item in the same topic** where it makes sense (PlayStation ↔ Tayst)
+
+**Final change before lock (2026-12-19): the name "Kel" is removed from the center** (the photo stands alone). **"Kel · Multicreative Artist" stays in the top-left of the header** (Kel confirmed).
+
+_Kel approved v6's look. Threads to the top nodes now stop under the label text (design rule: lines never cross text)._
+
+### ❓ Open: needs your answers
+1. ~~Sketch v6: is this the shape you meant?~~ ✅ Yes.
+2. ~~First-visit hint~~ ✅ **Yes** (2026-12-19): on a visitor's first visit, Services opens by itself after ~1.5 s and closes ~2.5 s later. Skipped if they touch anything first; shown only once per browser.
+
+### 🔓 Reopened (2026-12-19), from the research: two additions
+1. **Open topics in place** (Gaspard + Angelo). Clicking an option no longer jumps to a separate page. The topic opens **right on the Home screen**: the photo shrinks to the top-left, the four nodes tuck into a **small dock at the bottom**, and the topic's panel opens in the middle. Close it (or tap the photo) and the full nucleus comes back.
+   - Each topic still shows **only itself** (the Section 5 rule stands).
+   - Each topic still gets **its own web address**, so it can be shared, bookmarked, found on Google, and the browser's back button works.
+2. **Hover previews** (Josh + Manna). On desktop, hovering an option floats up a preview: the actual work for campaigns and The Fun, a one-line description for services and contact. Phones skip hover; tapping opens the topic.
+
+**Sketch v7** shows both (`sketches/home-wireframe.html`; v6 with separate pages kept as `home-wireframe-v6-pages.html`). Tested on desktop, tablet and phone:
+- Hover previews appear **in the middle of the nucleus**, over the photo: the center shows what you're pointing at and never covers a node. Campaigns and The Fun show the real work (PlayStation billboard, Tayst bus shelter, Dove wrapper, the Boiler Room set); services and contact show one line.
+- Clicking an option opens the topic in place; the photo shrinks to the top-left and the nodes form a dock at the bottom (sized to fit even on a phone). **Close**, the photo, the "Kel" wordmark, Esc or the browser's back button all return to the full nucleus.
+- Shared links open straight to the topic (e.g. `?p=tayst`).
+
+**v7.1 (2026-12-19, from Kel's review):**
+- **Sharp images.** The blur came from my earlier crops of the PlayStation board. The PDF holds much sharper originals (billboard 3000 px, banners 4096 px, magazine 1832 px), now saved in `assets/work/playstation/hires/`. Every image is shown at its real size or smaller, never stretched.
+- **Click any picture to expand it**, full screen, with the caption and "2 of 7". Arrows, swipe or the arrow keys move through that topic's pieces; Close, Esc or tapping outside goes back to exactly where you were.
+- **Services is now a real offer page** (it was a bland list). See Services below.
+
+### 📖 Case studies with the write-ups (v7.3, 2026-12-19)
+Each campaign now tells its story, using **Kel's own text from the old site**, lightly copy-edited:
+- **Title line:** _PlayStation: Timelessly ahead._ · _Tayst: Genuine flavor, genuine product._
+- **Facts row:** Client · Project style · Year · Credits
+- **The story** in short sections around the work. PlayStation: The context → The idea → The manifesto → _The work_ → The event (Universal VR) → Behind it (the class project that became a friendship). Tayst: The context → The thinking → The idea ("respectfully calling them out") → _The work_ → The partnerships → Compost Cocoa.
+
+**What I changed in Kel's text** ✅ _Kel approved all edits and both added lines (2026-12-19):_
+- Typos fixed: "Taysts" → "Tayst's" · "Playstation" → "PlayStation" · "rich, and ethically sourced" → "rich, ethically sourced" · "the the maze" · "Walking dead Saints vs. Sinners" → _The Walking Dead: Saints & Sinners_ · "universal studios" → Universal Studios.
+- Smoothed: "entertained the livelihood of many" → "entertained millions of people worldwide" · "These ads were used but let consumers know…" → "tell people that if they have to make a choice, it should be Tayst" · "ethically consuming coffee whilst encouraging…" → "drinking coffee ethically, while encouraging…".
+- **Two connecting lines I added** (not from the old site; keep, change or cut): PlayStation's "with one line that stretches across every product: _No changes. Just improvements._" and Tayst's "Every piece signs off the same way: _Fuel your fight._"
+- ✅ **"VR"** it is (Kel, 2026-12-19), not "VR2".
+
+Final voice pass in Section 11.
+
+### 🛎️ Services: what it leads to (v7.1 draft, wording is placeholder until Section 11)
+The Services topic is where visitors decide to hire you, so it needs to sell rather than just list. Structure, from the research (Manna, Abdullah, Gaspard):
+1. **One line** on what you do, small businesses first.
+2. **A split view** _(v7.2: replaced the drawers, which Kel found messy because details popped open in the middle of the list)_: the four services listed on the left; the selected one's details on the right: what it is · **proof** (a real piece, e.g. Copywriting → the PlayStation billboard, Hosting → the Boiler Room set; Content Creation shows "examples coming soon" for now) · who it's for · what you get · **Book a call about this**. Switching is click-only and swaps in place, so nothing jumps. **Phones:** the services become a row of chips at the top, with the details underneath.
+3. **How I work:** three real steps on a flowing line (Talk → Ideas → Make it work). Numbers aren't needed; the line shows the order.
+4. **Close:** "Not sure which one you need? That's what the call is for." + Book a call.
+
+Clicking a service option on the nucleus opens Services **with that service already selected**.
+
+### 🧠 Kel's idea: the "nucleus" Home (2026-12-19)
+**The idea:** a nucleus / neuron / web / expansion look. **Kel at the center**, and everything Kel does around it. Clicking the center opens **About**, which introduces everything and lets visitors pick where to go next.
+
+**Why it fits:** it's the Brief made visible. One mind, many outputs (_undeniable_). Neurons tie to "both sides of the brain" and "my brain talks, I put it down". A living web feels _fluid_, not _blocky_. And it's naturally the clickable hub you asked for in Section 4.
+
+**Watch-outs:**
+1. **Services-first (Section 4):** the nodes around the center should be the services and work, so services are still the first thing people see, just arranged as a web.
+2. **Clarity:** every node needs a plain label. No mystery icons to decode. A normal menu stays available as a backup.
+3. **Phones:** a wide web doesn't fit a narrow screen. On phones it needs a vertical version (e.g. the center at the top, with branches flowing down).
+4. **Not try-hard:** keep it gentle: soft organic lines, a slow pulse, nodes that light up on hover. No heavy 3D or spinning. Light and fast to load.
+5. **Accessible and findable:** works with a keyboard and screen readers; real text, so Google can read it.
+6. **Book a call** stays visible the whole time.
+
+**Three ways to build it (to explore in Section 5):**
+| Option | How it works | Trade-off |
+|---|---|---|
+| **A. Neuron map hero** | The first screen is the web: Kel in the center, nodes for Services, Campaigns, The Fun, On the Mic, Let's Talk | Striking. Visitors who only scroll still need a path |
+| **B. Expansion on scroll** | It starts as one point (Kel) and grows into the web as you scroll: "one brain → many outputs" | Strong story, more motion to get right |
+| **C. Hybrid** _(my lean)_ | The web is the first screen (A, with a light touch of B); below it, the services-first sections flow on for people who scroll | Best of both: the hook up top, the safety net below |
+
+**About as a second hub:** About intros everything and ends with a small version of the same web, so visitors can jump anywhere from there.
+
+---
+
+## Section 6: Typeface 🔒 _(locked 2026-12-19, both ≥90%)_
+
+_Typography carries the personality now that the name is out of the center (it stays small, top-left). It has to feel **undeniable · effortless · curious**, and **fluid, not loud or try-hard** (the Brief)._
+
+### 🎨 Three directions to compare (all free, web-ready fonts)
+| | Direction | Fonts | Feels like |
+|---|---|---|---|
+| **A** | **Soft & fluid** | **Fraunces** (a soft, slightly "wonky" serif with rounded shapes) for headings + **Instrument Sans** for text | Warm, a little bubbly, personal. Echoes the "bold & bubbly" energy from Section 1 |
+| **B** | **Confident character** | **Bricolage Grotesque** alone (one family that can go wide, tight, bold or light) | Bold and smart, with quirks up close. Strong for "undeniable" |
+| **C** | **Clean & effortless** | **General Sans** alone | Calm, modern, lets the work and the nucleus do the talking |
+
+**Why one family or a clear pair:** the Brief says calm, not loud. Two fonts at most, used with a clear scale.
+
+### ❓ Open: needs your answers
+1. **First instinct:** A, B or C, or fonts you saw in your portfolio research?
+2. **"Bold & bubbly":** still want that energy in the headings, now that the name is out of the center?
+3. ~~Next step: a comparison page~~ ✅ Built: `sketches/type-compare.html`. It sets four directions in Kel's real words (wordmark, mini nucleus, a campaign headline, the bio), and each card links to the full nucleus in that font (`home-wireframe.html?font=A`…`D`).
+
+**Option D added** (for "visual examples to choose from"): **Clash Display** headings + **Satoshi** text. Punchy, ad-campaign headlines with calm, readable text.
+
+**Still the skeleton:** greys only. The fonts are real; colors (Section 7) and imagery (Section 8) come next.
+
+4. ~~Pick one~~ Kel is **between C and D** (2026-12-19).
+
+### ⚖️ C vs D, and a blend (E)
+| | C · General Sans | D · Clash Display + Satoshi | **E · Blend** _(my recommendation)_ |
+|---|---|---|---|
+| Feel | Calm, effortless | Punchy, ad-campaign | Calm everywhere, punchy where it counts |
+| Risk | Can feel neutral | Can compete with the campaigns' own type and tip into try-hard | Two fonts to manage (they're from the same foundry and pair naturally) |
+| Where the bold face shows | Nowhere | Everywhere big | Only big statements: case-study titles and the About headline |
+
+**Why E:** your PlayStation and Tayst work already has loud, characterful type. A calm site font lets that work pop, and saving Clash Display for a few statements keeps the "undeniable" moments without making the site loud. Compare with the **"C vs D vs blend"** button on the page, or the nucleus at `home-wireframe.html?font=E`.
+
+5. ~~C, D or the blend E?~~ ✅ **Blend E** (Kel, 2026-12-19).
+
+### ✅ Decided: Blend E
+- **General Sans** (by Indian Type Foundry, via Fontshare) for everything day-to-day: nodes, menu, buttons, body text, captions, labels.
+- **Clash Display** (same foundry) only for **big statements**: case-study titles and the About headline.
+- **Free for commercial use** (Fontshare's free license). In the build, the font files are hosted with the site itself, for speed and so no third party sees visitors.
+
+### 📏 Type scale ✅
+| Role | Font | Weight | Size (phone → desktop) | Notes |
+|---|---|---|---|---|
+| Statement headline | Clash Display | 600 | 2.4rem → 4.5rem | Case-study titles, About headline. Short lines only |
+| Page title | **Clash Display** ✅ | 600 | 2rem → 3.2rem | Services, The Fun, Let's Talk: every page opens with a statement |
+| Section heading | General Sans | 600 | 1.3rem → 1.6rem | |
+| Body text | General Sans | 400 | 1rem → 1.125rem | Line height 1.5; lines under ~70 characters |
+| Nodes, buttons, menu | General Sans | 600 | 0.95rem → 1rem | |
+| Labels, captions | General Sans | 500 | 0.82rem → 0.88rem | Sentence case, never all caps |
+| Wordmark "Kel" (top-left) | **Clash Display** ✅ | 600 | 1.2rem → 1.4rem | "Multicreative Artist" beside it in General Sans |
+
+### ❓ Still open
+- None. Locked. Typeface rules are in CLAUDE.md §4.
+
+_Resolved (2026-12-19):_
+1. **Wordmark "Kel":** ✅ Clash Display. _Was:_ Clash Display (a small dose of punch that matches the statements, my pick) or General Sans (quieter)?
+2. **Page titles:** ✅ Clash Display. _Was:_ Clash Display too (every page opens with a statement, my pick) or General Sans (keep Clash rarer)?
+
+---
+
+## Section 7: Color 🔒 _(locked 2026-12-19, both ≥90%)_
+
+_From the Brief: fluid and inviting, **not loud**; one accent color; undeniable · effortless · curious. Your campaigns bring their own colors (PlayStation blues, Tayst coffee browns), so the site's palette should frame them, not fight them._
+
+### 🎨 Three starting directions
+| | Direction | Palette | Feels like | Watch |
+|---|---|---|---|---|
+| **A** | **Sky, evolved** | paper `#F5F7FA` · ink `#15171C` · **sky accent `#3E8EF7`** · mist `#DCE7F5` · grey `#6B7280` | Fresh, open, trustworthy. Carries the old site's blue forward, cleaned up | Blue is common; the nucleus and type must carry the personality |
+| **B** | **Stage light** | paper `#F7F6F2` · ink `#1A1A1A` · **marigold accent `#F2B33D`** · sand `#ECE6D8` · grey `#6E6A63` | Warm, energetic, a spotlight on a stage. Nods to hosting and the mic | Yellow needs care for readable text (accent for shapes, not small text) |
+| **C** | **Night set** (dark) | night `#0F1724` · paper text `#F1F3F6` · **soft sky accent `#7FB4FF`** · slate `#1E2A3B` · grey `#8C97A8` | After-dark, Boiler Room energy. The nucleus glows softly | Dark sites can feel heavy or "tech". Long reading is harder; the campaigns' dark visuals may blend in |
+
+**Rules any palette will follow:** one accent only; readable contrast everywhere (WCAG AA); the accent marks the action (Let's Talk, Book a call) and the active node, nothing else.
+
+### ✅ Direction from Kel (2026-12-19)
+- **Light base with a clear, almost transparent look.** Not a flat white page and not dark.
+- **A smooth gradient, transparent vibe** that runs through the whole site.
+- **Kel's portfolio research** (with colors) is coming, to shape the palette.
+- A–C above were starting points; **C (dark) is out**.
+
+### 🫧 What "clear and transparent" means in practice (my read)
+- **Background:** a soft, light gradient, like daylight through glass, moving very slowly behind the nucleus. Barely there, never a bright color wash.
+- **Nodes, buttons, option pills:** **frosted glass**: slightly see-through, so the gradient shows through them softly, with a fine light edge.
+- **Text:** stays solid ink for readability. Glass is for surfaces, never for words.
+- **One accent** still marks the action (Let's Talk, Book a call, the open node).
+- **Pages:** the same light gradient continues behind every page, so moving from the nucleus to a page feels like one space.
+
+**Watch-outs:** gradients are easy to overdo (that's a common "generic AI" look), so they stay subtle and atmospheric, never splashed across boxes. Frosted glass can slow older phones if overused, so it's used on a few elements only. Contrast stays readable on every surface (WCAG AA).
+
+### 🔎 Portfolio research digest (Kel's 6 sites, reviewed 2026-12-19)
+| Site | What it is | What Kel liked | Colors / type | What it means for us |
+|---|---|---|---|---|
+| **helloabdullah.com** | Friendly one-pager: soft pastel chips, "Book a Free Meeting", How I Work in 3 steps, Ways to Work Together | Mockup-style portfolio, like Kel's | White `#FFFFFF`, ink `#0D0F17`, pastel chips (peach, lavender, sky), Instrument Sans | Pastel accents can be soft, not loud. A "how I work" process fits Services |
+| **joshpuckett.me** | Minimal list of projects | **Hover a project → a preview image floats up** | Dark `#0A0A0A`, serif | **Hover previews on the nucleus options** (e.g. hover PlayStation → see the billboard) |
+| **gaspardcourrier.com** ⭐ favorite | **One screen of 6 big tiles** (Who I am, My work, What I do, My journey, What's next, Contact). **Click a tile → it expands in place; the others shrink but stay visible** | Everything on one page and straightforward; section titles like Kel's old site; the **journey timeline** (as a sequence). _Too loud for Kel_ | Black + loud magenta, blue, green, orange blocks; big numerals | **Open topics in place** instead of jumping to a new page. Use a **timeline flow** for "how I work" or a case study's story. Skip the loud color blocks and big 01–06 numbers |
+| **petesena.com** | Floating photos around one central statement; text lights up as you scroll | **Scrolling moves to the next slide / category** | Dark `#0A0A0A` | Another "nucleus" hero. **Slide-to-slide scrolling** inside case studies. Words that light up as you read |
+| **angelo.so** | **Glass bubbles** with project images, orbiting a glowing violet glass orb. **Click → the orb shrinks to the top-left, the bubbles dock at the bottom**, the project opens | The closest to the nucleus: simple, visual, direct | **White base, glossy see-through glass, soft violet glow** | **This is the "clear, transparent, gradient" look.** Nodes as glass orbs; the nucleus stays visible as a small dock after you click |
+| **mannadesign.net** | Calm agency site | **"How we approach our work"** (3 clear steps); **"What we offer"** list; **hover a service → preview of the work** | Warm stone `#E7E7DB`, ink `#161815`, grey-green | A **"How I work"** sequence and **"What I offer"** list with previews on the Services page. "Book an Intro Call", the same idea as ours |
+
+**Common thread:** a central idea that everything orbits (Angelo, Pete), everything reachable from one screen (Gaspard), and **previews that appear right where you are** (Josh, Manna, Angelo).
+
+### 🎨 Three palettes, now led by the research (all light, clear, gradient)
+| | Palette | Base gradient | Glass + ink | Accent (one) | From |
+|---|---|---|---|---|---|
+| **1** | **Glass violet** | white `#FFFFFF` → faint lilac `#ECE7FF` → faint sky `#E3F0FF` | frosted white, ink `#14151A` | violet `#7052F5` | Angelo |
+| **2** | **Pastel prism** | white → peach `#FFF1E8` → lavender `#F1EDFF` → sky `#EAF5FF` | frosted white, ink `#0D0F17` | deep ink-blue `#1F3BFF` | Abdullah |
+| **3** | **Stone & glass** | warm stone `#EEEDE6` → white `#FBFBF7` | frosted white, ink `#161815` | grey-green `#4F6B5A` | Manna |
+
+### ❓ Open: needs your answers
+1. **"Style of website:"** your note ended there. What did you want to add?
+2. ✅ **Reopened (Kel, 2026-12-19).** _Was:_ Reopen Section 5 for two research ideas? (1) **Open topics in place**: click an option and its content opens right there, while the nucleus shrinks to a small dock (Gaspard + Angelo). Each topic still shows only itself, and each still gets its own web address. (2) **Hover previews** on the options (Josh + Manna).
+3. ~~Next: a palette page~~ ✅ Built (2026-12-19): `sketches/palette-compare.html` shows all three palettes on the real, clickable nucleus (Blend E fonts); each can also be opened full size (`home-wireframe.html?font=E&palette=1|2|3`).
+   - **How it looks:** a soft daylight gradient that drifts slowly behind everything · the photo as a glass orb with a soft glow in the accent · nodes, options, panels and previews in **frosted glass** · solid ink text · the accent only on the action (Let's Talk, Book a call) and the open node.
+   - **Contrast checked (WCAG AA):** violet nudged from `#7B5CFF` to **`#7052F5`** (white text 4.36 → 4.98; 4.5 is the minimum). Ink-blue 6.71, grey-green 5.86, ink on stone 14.8.
+
+4. ~~Pick one~~ ✅ **Glass violet** (Kel, 2026-12-19). **But: "too plain, it needs life."**
+
+### ✨ Glass violet, with more life (sketch: `home-wireframe.html?font=E&palette=1&life=1`)
+Why it felt dry: it's still a skeleton (no real photo, no imagery, barely any motion), so the color had to carry everything at a whisper. Color alone can add life without getting loud:
+- **Richer drifting color:** stronger violet, sky and a touch of pink light, moving a little faster (24 s instead of 38 s). Still soft, never a hard color block.
+- **A breathing glass orb:** the photo gets an iridescent rim (violet → sky → pink) that slowly turns, and a violet glow behind it that gently breathes.
+- **Tinted glass nodes** that lift slightly when you point at them; the action button gets a violet-to-blue gradient (contrast checked: the blue end deepened to `#3F62E8` so white text stays readable).
+- **A peek of the work inside the nodes:** a small round thumbnail (Campaigns → the PlayStation billboard, The Fun → Dove, Services → the Boiler Room set). This one borrows from Section 8 (imagery) as a preview.
+
+**Still to come, and it will add the most life:** your real photo, the imagery (Section 8), motion (Section 9) and your words (Section 11).
+
+5. ✅ **More life (Kel, 2026-12-19):** keep **richer color · breathing iridescent orb · tinted glass + lift**. **No thumbnails in the nodes.**
+
+### ✅ Final palette: Glass violet, with life
+| Role | Color |
+|---|---|
+| Base | white `#FFFFFF` |
+| Drifting light | violet `rgba(140,108,255,.42)` · sky `rgba(110,195,255,.40)` · pink `rgba(255,160,214,.30)` · pale sky `rgba(160,230,255,.30)` |
+| Ink (all text) | `#14151A` |
+| Accent (action, open node) | violet `#7052F5`; buttons as a gradient `#7052F5 → #3F62E8` |
+| Glass surfaces | frosted white (55–75% opacity, blur), fine white edge |
+| Photo orb | iridescent rim (violet → sky → pink) that slowly turns, with a breathing violet glow |
+
+The sketch now opens in this look by default: **http://127.0.0.1:8765/home-wireframe.html** (`?palette=0` shows the grey skeleton).
+
+---
+
+## Section 8: Imagery & Media 🔒 _(locked 2026-12-19, both ≥90%)_
+
+_Much of this is already settled by earlier sections; this pulls it together and fills the gaps (mainly your new photo)._
+
+### ✅ Already decided (from Sections 3–7)
+- **Your work leads.** The mockups and campaign pieces are the imagery; no stock photos, ever.
+- **Sharpest source, never stretched** (PlayStation originals in `assets/work/playstation/hires/`). Every visual has a caption; any picture expands full screen.
+- **Dove animation** as a 1 MB looping video. **Hover previews** of the work in the middle of the nucleus.
+- **On the Mic:** the Boiler Room videos are embedded starting at your intros, never re-cut (timestamps parked for the end of the session).
+- **No thumbnails inside the nodes** (Section 7).
+- **Glass treatment:** work sits on frosted panels with softly rounded corners; the photo is a glass orb.
+
+### 📸 Your new photo: proposed direction and shot list
+The photo is the center of the whole site (the orb) and the face of the About page, so it's worth one planned shoot.
+| Shot | Use | Notes |
+|---|---|---|
+| **1. The orb headshot** | Center of the nucleus, small in the dock | Shoulders up, centered, looking at the camera, an easy smile. **Plain, light background** so it can be cut out cleanly and float in the glass orb |
+| **2. Half body, relaxed** | Top of the About page | A little personality: how you'd show up to meet a client |
+| **3. In action: writing** | About ("both sides of the brain") | Notebook, laptop, whiteboard: the thinking side |
+| **4. In action: on the mic** | About + Hosting | From an event if you have one; otherwise a still from the Boiler Room set (with permission) |
+
+**Practical tips:** natural daylight, no heavy filters · solid colors that sit well with violet and sky (white, black, cream, denim) and no busy patterns · high resolution (at least 2000 px on the long side) · a few takes of each.
+
+### ✅ Decided (2026-12-19)
+- **Shot list fits.** Kel is still a little unsure about the final color and look overall. Noted: we revisit it once the real photo and imagery are in (Register, end review). Section 7 stays locked until then.
+- **Photo:** someone will take it. Kel wants **a clean, polished headshot with a "stock photo" feel**: plain background, studio-clean light. That's shot 1, the orb, and it suits a cut-out floating in glass. Shots 2–4 become optional.
+- **Everything should feel like it's floating, like you're coming into Kel's space.** For imagery that means: no hard frames or borders; work sits on frosted glass with soft, deep shadows; pieces lift gently on hover; a hint of depth as you scroll (Section 9 decides the motion).
+
+### 🎨 Decorative icons: options (Kel asked what could be interesting)
+| | Option | What it looks like | Fits the floating glass look? |
+|---|---|---|---|
+| **A** | **None** (current) | Only close, arrows and play | ✅ Cleanest. The nucleus and the work carry it |
+| **B** | **Thin "neuron" line icons** | One custom icon per node, drawn in the same thin line as the threads (pen nib, play, mic, speech bubble), shown only on hover | ✅ Ties to the threads; subtle |
+| **C** | **Small glossy 3D objects** | A floating glass mic, pen or coffee cup near a node, like Angelo's bubbles (could be made with the Meshy 3D tool) | ⚠️ Playful and "alive", but trendy and easy to overdo |
+| **D** | **Hand-drawn doodles** | Sketchy marks from the creative side of the brain | ❌ Clashes with sleek glass |
+
+**My recommendation: A for launch.** B is the best "extra" if you want one. Note: a row of icons over every service is a classic generic-AI-site look, so we avoid that.
+
+### ❓ Still open
+- ✅ **Icons: A, none** (Kel, 2026-12-19). Only functional icons: close, arrows, play. Locked; imagery rules in CLAUDE.md §4.
+
+## Section 9: Motion & Interaction 🟡 _(in progress, ~88%)_
+
+_The rule from the design guidance: **one signature moment**, and everything else is motion that answers what the visitor does. Scattered fade-ins on every section read as generic. Your Brief: fluid and inviting, never try-hard._
+
+### ✅ Already decided (Sections 5–8)
+- The nucleus **drifts as one**; the photo orb's rim slowly turns and its glow breathes; the light behind everything drifts.
+- Nodes **lift** on hover; clicking opens options **on their own side**; the **first-visit hint** opens Services once.
+- Opening a topic: the nucleus **eases into the dock**, and the panel rises in. Hover previews **appear in the middle**. Pictures **expand** full screen.
+- **Reduce motion** (a phone/computer setting) turns all decorative motion off.
+
+### 🎬 Proposals
+| # | Moment | What happens | My take |
+|---|---|---|---|
+| **1** | **The signature moment: the nucleus wakes up** | On load (~1.2 s): the orb fades in and glows, the threads draw out from it, and the four nodes float into place | ✅ Recommend. It's the "brain switching on" for your neuron idea, and it plays once, then gets out of the way |
+| **2** | **Words that light up** (Pete Sena) | As you scroll a case study, the title line or a key quote brightens word by word | ✅ Only for one line per case study (e.g. the manifesto quote), never for whole paragraphs, which would hurt readability |
+| **3** | **Case-study scrolling** | **A.** Gentle: free scroll; each piece floats up slightly as it arrives. **B.** Slide-to-slide: each section snaps into place (Pete) | **A.** Snapping often feels like the site is fighting your scroll, especially on phones. A's float matches "coming into my space" |
+| **4** | **The work as a carousel** (your note) | "The work" becomes a swipeable row of pieces (drag/swipe, arrows on desktop) instead of a long stack | ✅ Fits a campaign with many pieces (PlayStation 7, Tayst 8). Tap still expands any piece |
+| **5** | **A 3D piece** (Meshy) | A floating 3D object somewhere | ❌ Skip for launch; icons are already "none", and the glass orb is the hero |
+
+**Performance rules:** motion pauses when it's off screen or the tab is hidden; lightweight animation only; tested on phones.
+
+### ✅ Decided (2026-12-19), built in sketch v8 (`sketches/home-wireframe.html`)
+- **Invisible threads.** No lines connect the nodes or the options anymore; everything floats in the same wide shape and moves as one. _(Changes Section 5's "faint threads"; made on purpose. `?threads=1` shows them again for comparison.)_
+- **1. The signature moment, yes:** on load, the orb fades in and swells into place, then the four nodes **float out of it** one after another into their spots (~1.5 s). Plays once; skipped for reduce-motion and when someone arrives on a shared topic link.
+- **2. One lit line per case study, yes:** PlayStation's **manifesto** and Tayst's **"So how else would we do it than by respectfully calling them out?"** go from soft to ink, word by word, as you scroll to them.
+- **3. Gentle float (A), yes:** story sections and pieces rise slightly into place as they arrive. No snapping.
+- **4. The work as a carousel, yes:** a swipeable row with arrows and a counter ("3 / 7"); tap any piece to expand it. Desktop: arrows or arrow keys. Phone: swipe.
+- **5. 3D piece:** skipped for launch.
+
+**Tested with real clicks:** desktop (wake-up, open PlayStation, lit line, carousel arrows to 3 / 7) and phone (Tayst carousel, swipeable, 1 / 8). No errors.
+
+### ✅ Round 2 (Kel's review of v8, 2026-12-19)
+- **Sections shown once, at the top.** Before, Services / Campaigns / The Fun / Let's Talk appeared twice when a topic was open (the header menu + the dock at the bottom). Now **the nucleus is the menu**: the header shows only "Kel · Multicreative Artist" and **Book a call**; when a topic opens, the four sections float up into **one row at the top** beside the small photo, and the panel opens below. No bottom dock. On phones the row fits with room at both edges. _(Updates Section 5's dock, on purpose.)_
+- **The scroll float: Kel isn't sure about it yet.** It stays in the sketch for now and goes on the Register to revisit; easy to tone down or switch off.
+
+### ❓ Still open
+- Whether you're at 90% on Section 9 with the scroll float parked for later.
+
+---
+
+## Draft v1 reference (original notes)
+
+**One creative, every angle.** A personal site under your own name that positions you as the go-to creative — the person brands, event planners and individuals call when they need ideas brought to life, whether that's words, content, design, or a mic in hand.
+
+**Disciplines (in priority order)**
+
+| Priority | Discipline | Notes |
+|---|---|---|
+| ★ Lead | Copywriting | Taglines, headlines, campaigns |
+| ★ Lead | Content Creation | Your largest body of work |
+| ★ Lead | Design | |
+| Supporting | Hosting / MCing | Event hosting — Boiler Room clips on YouTube |
+| Supporting | Voiceover | |
+| Supporting | Writing | |
+
+**Who it's for:** brands, event planners, and individuals who need creative help.
+
+**The visitor journey we're designing for:**
+1. **Get to know me** → 2. **Book a call** → 3. **Send an inquiry**
+
+Every page should nudge people down that path.
+
+---
+
+## 2. Look & Feel
+
+**"Sleek and clean, yet fun and interactive."**
+
+- **Sleek & clean base:** lots of whitespace, strong confident typography, a restrained palette (neutral base + one bold accent color), clear grid.
+- **Fun & interactive layer:** small moments of delight rather than clutter, for example:
+  - Hero headline that cycles through your roles ("I write. / I create. / I design. / I host.")
+  - Custom cursor or hover effects that reveal work previews
+  - Smooth scroll-in animations for sections
+  - Work cards that play a short video/preview on hover
+- **Your voice everywhere:** since copywriting is a lead skill, the site's own words (headlines, buttons, even the 404 page) should show off your writing.
+
+---
+
+## 3. Site Map
+
+```
+Home
+├── About
+├── Work
+│   ├── Copywriting & Campaigns  → individual campaign pages (x3)
+│   ├── Content Creation
+│   ├── Design
+│   └── Hosting & Voice
+├── Services
+└── Let's Talk (Book a call + Inquiry form)
+```
+
+Persistent on every page: top navigation, a **"Book a call"** button, and a footer with socials + email.
+
+---
+
+## 4. Page-by-Page
+
+### Home
+1. **Hero** — your name, a killer one-line tagline, the cycling roles animation, "Book a call" button.
+2. **Showreel strip** — short highlight video (could open with Boiler Room hosting footage).
+3. **What I do** — 3 lead disciplines as big interactive tiles, plus a smaller row for Hosting / Voiceover / Writing.
+4. **Featured work** — your 3 campaigns + a few standout content pieces.
+5. **Quick intro** — a short, personal "who I am" teaser linking to About.
+6. **Social proof** — brands/events you've worked with (logos), testimonials when available.
+7. **Closing call to action** — "Got an idea? Let's talk." → Book a call.
+
+### About
+- Your story: where you came from, how all your interests connect.
+- Photos of you (portrait + in action — on stage, on set).
+- "Things I'm into" / fun facts — the personal, get-to-know-me part.
+- Call to action: Book a call.
+
+### Work
+- One page with **filter tabs** by discipline (All · Copywriting · Content · Design · Hosting & Voice).
+- **Campaigns** get their own case study pages: the brief → the idea → the work → the result.
+- **Content creation** shown as a visual grid (images/video, links out to the platform).
+- **Hosting** shows embedded YouTube clips (Boiler Room).
+- **Voiceover** gets audio players.
+
+### Services
+Each service: what it is, what you get, who it's ideal for, and a "Book a call about this" button.
+- Copywriting (taglines, headlines, campaign concepts)
+- Content Creation
+- Design
+- Event Hosting / MC
+- Voiceover
+- Writing
+
+_Open question: show starting prices / packages, or keep it "let's talk"?_
+
+### Let's Talk (Contact)
+1. **Book a call first** — an embedded scheduler (e.g. Calendly or Cal.com) for a short intro call.
+2. **Or send an inquiry** — a form: name, email, who you are (brand / event / individual), service(s), budget range, timeline, project details.
+3. Email + socials for anyone who prefers that.
+
+---
+
+## 5. How It Gets Built & Updated
+
+- **Custom-coded site** (not a template builder), so we get the exact sleek + interactive feel.
+- **Updates:** you send me the new work/info, I add it in the code.
+- **Hosting:** ON HOLD until the site is complete (see CLAUDE.md §2c). Candidates: Cloudflare Pages, Netlify.
+- **Domain:** keep your Squarespace domain. Pointing it at the new site waits for the go-live review.
+- **Basics included:** mobile-friendly, fast, good SEO (so people searching your name find you), share previews for social links.
+
+---
+
+## 6. Content Checklist (what I'll need from you)
+
+- [ ] Your name as you want it shown, and a draft tagline (or we write one together)
+- [ ] Bio / your story (rough notes are fine)
+- [ ] Photos of you
+- [ ] The 3 campaigns: brief, your idea, visuals, any results
+- [ ] Content creation pieces (files or links)
+- [ ] Design work
+- [ ] YouTube links to the Boiler Room hosting clips
+- [ ] Voiceover samples (audio files)
+- [ ] Any brand/event logos you can show + testimonials
+- [ ] Social media links
+- [ ] Your scheduling link (or we set one up)
+- [ ] Link to the current ReadyMag site (to see what to keep / improve)
+
+---
+
+## 7. Open Questions
+
+1. What's your name / how should it appear (full name, first name, a handle)?
+2. Any websites you love the look or feel of?
+3. Any colors or style you already use (on socials, the current site)?
+4. Prices on the Services page, or "let's talk"?
+5. Do you already use a booking tool (Calendly, Cal.com, etc.)?
+6. What do you like and dislike about your current ReadyMag site?
+
+---
+
+## 8. Next Steps
+
+1. Review and refine this blueprint together.
+2. Create the **project rules file**: the standing reference for how this site is built, styled, written and reviewed, used for every future update.
+3. Clickable wireframe (layout skeleton, no styling yet).
+4. Visual design direction (fonts, colors, interactions).
+5. Build → add your content → test on phone/desktop → launch on your domain.
+
+---
+
+## Parking Lot
+
+_Ideas that belong to a later section. We'll pick them up when we get there._
+
+- **Section 6 (Typeface):** the name "Kel" in a bold, bubbly form, possibly as a logo or wordmark. _(The name is out of the center but stays top-left in the header, 2026-12-19. A wordmark for that spot can be part of Section 6.)_
+- **Section 11 (Copy):** final tagline, if it's still on hold.
+- **Section 4 (Services page):** consider simple packages or "starting at" prices for small businesses.
+- **Sections 4 & 13 (Home, SEO):** "Based in Orange County, CA · Working everywhere"; target local searches.
+- **Section 10 (Functionality):** visitor tracking to measure visitors → calls → clients.
+- **Section 8 / Home:** a testimonials section, plus a simple way to collect them from first clients.
+- **Before Section 5:** answer Brief questions 2 and 5 (first-five-seconds feeling; what it must NOT look like).
+- **Section 9 (Motion):** a signature interactive hero element? Build it one step at a time if we do one (Chart Rule M8). The Meshy 3D plugin is on if we want a 3D piece.
+- **End of session:** Boiler Room timestamps. Kel checks the videos (mostly the intros), then Claude confirms each spot up close.
+- **Later (content creation):** take a deeper look at the content creation plan (option C), as you asked.
+- **Section 10 (Functionality):** link to your Fiverr profile, or keep it separate?
+- **Section 10 (Functionality):** tap-to-call, if you want a phone number public. Main button pinned to the bottom of the phone screen if it fits the design.
+- **Build start:** set up the weekly, report-only plugin check (Kel's decision, 2026-12-18), install Superpowers, context7 and Security Guidance, and start the git save points.
+- **Section 9 (Motion):** how the Home hub sections "reveal" the work when clicked or hovered.
+- **Section 5 (Kel's idea, 2026-12-19): the "nucleus" Home.** Kel at the center; everything Kel does surrounds it like neurons or a web. Clicking the center opens About, which introduces everything and links out to the rest. Assessment and options are in the Section 5 notes below.
+- **Sections 5–9 (from the Brief):** the "brain → page" signature thread · fluid sections · one accent color · calm, scroll-led motion (see the Brief guidance).
+- **Sections 5–7 (from the old site):** sky blue + black, a big bold sans-serif name, the cut-out photo of Kel, the handwritten signature sign-off. Decide what to keep or leave behind (also feeds Brief Q5).
+- **Section 13 (SEO):** use the full name "Kelvin Attabuatsi" in the search info? People who know the old site may search for it.
+- ~~**Section 5 (reopen?):**~~ ✅ taken up 2026-12-19. Open topics in place with the nucleus as a small dock (Gaspard, Angelo); hover previews on options (Josh, Manna).
+- **Services page (Sections 4/11):** a "How I work" sequence (Manna, Abdullah), shown as a flowing timeline (Gaspard), plus a "What I offer" list with work previews (Manna).
+- **Section 8 (Imagery):** mockups lead, like Abdullah's; nodes and options as glass orbs with work inside (Angelo).
+- **Section 9 (Motion):** slide-to-slide scrolling inside case studies, gentle snap and never hijacking the scroll (Pete); words that light up as you read (Pete); a swipeable carousel of each campaign's pieces (Kel's note).
+- **Section 11 (Copy):** node and section names in plain, personal words like Gaspard's "Who I am / What I do / What's next" or the old site's "The Individual / The Fun"; "Book a free intro call" wording (Abdullah, Manna).
+- **Avoid (from research):** loud color blocks and big 01–06 numerals (Gaspard, "too loud"); dark backgrounds (Josh, Gaspard, Pete).
+- **Section 9 (Motion):** the floating feel: pieces lift gently on hover; a hint of depth/parallax as you scroll; nothing hard-edged.
+- **Section 10:** Calendly connector? Optional. The embed alone is enough.
+- **Section 16:** choose a Search Console / analytics connector to measure the funnel.
+- **Section 14 (Hosting):** ON HOLD until the site is complete. Then review Cloudflare Pages (1st) or Netlify (2nd). Vercel's free plan is out, since it's non-commercial only.
+
+---
+
+## Change Log
+
+- 2026-12-04: Draft v1 written.
+- 2026-12-12: Added the section tracker (16 sections), the 90% gate rule, the Parking Lot and this Change Log. Created CLAUDE.md (project rules).
+- 2026-12-13: Section 1: recorded name (Kel), title, tone, voice, core idea; drafted taglines, bio, voice rules.
+- 2026-12-13: Section 1: core traits and search wording confirmed; tagline moved to Section 11; bio rewritten to sound more personal (v2, A and B).
+- 2026-12-13: Section 1: final bio chosen (Version B + your original closing line).
+- 2026-12-13: 🔒 Section 1 locked. Voice rules added to CLAUDE.md. Section 2 opened.
+- 2026-12-13: Section 2: ranking (local/small business first), OC + remote, mix of client sizes, goals recorded; 6-month targets drafted.
+- 2026-12-13: 🔒 Section 2 locked. Audience rules added to CLAUDE.md. Section 3 opened.
+- 2026-12-15: Section 3: inventory recorded (spec campaigns incl. Dove + PlayStation, OOH/taglines, Boiler Room clips; voiceover demos in progress; content creation gap). Gaps and options drafted.
+- 2026-12-18: Reviewed Kel's Merged Chart v2. Adopted: go-live hold, build rules, the Brief (5 plain answers), assets/ + reference/ folders, staged plugin plan. Vercel dropped (free plan is non-commercial). Hosting moved to a completion review.
+- 2026-12-18: Weekly plugin check deferred until the build starts (report-only).
+- 2026-12-18: Section 3: spec labels + Aimee Hernandez credit decided; content option C; comments section out; no design pieces. Tayst + Dove files copied into assets/work/.
+- 2026-12-18: 🔓 Section 1 reopened on purpose: Design dropped as a lead discipline (Kel makes no design pieces). Leads are now Copywriting & Creative Concepts + Content Creation. Bio line 2 fix proposed.
+- 2026-12-18: Section 3: PlayStation board split into 9 standalone pieces (Aimee credited); typos found in the Universal event copy; Boiler Room videos identified (3 sets); archived folders skipped.
+- 2026-12-18: Local spec pieces: yes, handled by Kel's outreach agent. Timestamp search inconclusive; waiting on Kel's rough times.
+- 2026-12-18: 🔒 Section 1 re-locked ("idea person" approved). Timestamps parked until the end of the session.
+- 2026-12-19: MCP check done. No connector needed now; context7 at build start; Calendly, Meshy and analytics decided in their sections; Cloudflare/Netlify stay disconnected until the go-live review. MCP rules added to CLAUDE.md §2d.
+- 2026-12-19: 🔒 Section 3 locked. Content rules added to CLAUDE.md §3c. Section 4 opened with site map v2.
+- 2026-12-19: Section 4: separate pages with Home as a clickable hub; Voiceover hidden; placeholders confirmed; Book-a-call reasoning and Work flow explained.
+- 2026-12-19: Section 4: services-first framing; label "Campaigns"; On the Mic moved out of the campaign cards; Home order drafted; Level B explained.
+- 2026-12-19: Section 4: desktop A / phones A + middle-ground bar; PlayStation leads; new content types (Quick Copy, previous writings) placed in draft. Review & Completion Register created.
+- 2026-12-19: Section 4: PlayStation → Tayst → Dove confirmed; "The Fun" becomes its own page; focused old-site pass scoped.
+- 2026-12-19: Old-site pass done: case-study writings go inside the case studies (no Writing page); header format adopted; photo + signature flagged as brand assets; copy fixes listed; The Fun tiles were empty; design notes parked.
+- 2026-12-19: Section 4: Dove moved to The Fun (a Section 3 content change, made on purpose); Campaigns = PlayStation → Tayst; Aimee credited as Creative Director; "Leaving An Impression" out for now; new photo planned; About angle = multicreativity.
+- 2026-12-19: Brief Q2 and Q5 answered by Kel, with an interpretation drafted (undeniable · effortless · curious; fluid and inviting, not blocky, loud, try-hard or fake).
+- 2026-12-19: 🔒 Section 4 locked. Structure rules added to CLAUDE.md §3d. Kel's "nucleus" Home idea recorded as Section 5's starting point.
+- 2026-12-19: Section 5 started: Hybrid chosen (approach, not a fixed look); phone/tablet/desktop required; device plan + Home content outline drafted.
+- 2026-12-19: Section 5: center = photo + signature; The Fun teaser sits with Campaigns on Home; 5 menu-matching nodes recommended; first rough sketch built.
+- 2026-12-19: Section 5 (sketch review): center = photo + name (signature out of the center); 4 floating nodes (Services, Campaigns, The Fun, Let's Talk); click opens each node's options; hosting under Services + The Fun. On the Mic folded into The Fun on Home (a change to Section 4's locked Home order, made on purpose).
+- 2026-12-19: Section 5: signature removed from the site; floating nodes on every screen size; campaign labels (card meta + per-visual captions); test results recorded.
+- 2026-12-19: 🔓 Changed on purpose: Home = nucleus only (replaces Hybrid C and Section 4's scrolling Home order). Options open their own pages; nodes connected by invisible threads that appear on hover or open.
+- 2026-12-19: Sketch v5: kept circular at every size (orbit ring, nucleus moves as one, faint threads); options as a column on desktop and a list under the circle on tablet/phone; stand-in pages added. v3 hybrid kept for comparison.
+- 2026-12-20: Review round 1 applied: header-only Book a call + soft lines; spec credits de-duplicated; hint folded into wake-up; Hosting clip plays in Services; phone bottom bar retired; Campaigns shown as visual cards. New work incoming: Taco Bell packet + movie posters.
+- 2026-12-20: Whole-site review written (repeats, near-empty pages, About access, Services trim, functions). Waiting on Kel's calls before Section 10.
+- 2026-12-19: Section 9 round 2: the four sections now appear once (the nucleus is the menu; a top row when a topic is open; header menu and bottom dock removed). Scroll float parked to revisit.
+- 2026-12-19: Section 9 → sketch v8: invisible threads (changes Section 5's faint threads, on purpose), wake-up moment, one lit line per case study, gentle float-in, carousel for the work; 3D skipped.
+- 2026-12-19: 🔒 Section 8 locked. Imagery rules added to CLAUDE.md §4. Section 9 opened with five motion proposals.
+- 2026-12-19: Section 8: icons = A (none, functional only). Ready to lock.
+- 2026-12-19: Section 8: shot list approved; headshot with a clean "stock photo" feel (shot 1; others optional); everything should feel like it's floating; icon options drafted (A none / B thin line icons).
+- 2026-12-19: 🔒 Section 7 locked. Color rules added to CLAUDE.md §4. Section 8 opened (photo direction + shot list).
+- 2026-12-19: Section 7: thumbnails removed from the nodes; Glass violet with life is final and now the sketch's default look. Ready to lock.
+- 2026-12-19: Section 7: Glass violet chosen. Kel: "too plain, needs life" → a livelier version (richer color, breathing iridescent orb, tinted glass, work thumbnails in nodes).
+- 2026-12-19: Section 7: palette comparison page built (Glass violet, Pastel prism, Stone & glass) on the real nucleus with frosted glass; violet adjusted for contrast.
+- 2026-12-19: 🔒 Section 5 re-locked. Kel approved the case-study copy edits and the two added lines; "VR" (not VR2).
+- 2026-12-19: Sketch v7.3: PlayStation and Tayst case studies now carry Kel's old-site write-ups (lightly copy-edited), with a facts row and story sections around the work.
+- 2026-12-19: Sketch v7.2: Services rebuilt as a split view (list left, details right; chips on phones). Dove's animation added to The Fun: the 26 MB GIF converted to a 1 MB looping video (assets/work/dove/dove-wrapper-animated.mp4); it also expands full screen.
+- 2026-12-19: Sketch v7.1 bug fixed: clicks were blocked by the closed picture viewer sitting invisibly over the page (my earlier tests clicked through code and missed it). Now hidden for real; re-tested with real mouse clicks and phone taps. The preview server now turns off browser caching so a refresh always shows the latest sketch.
+- 2026-12-19: Sketch v7.1: sharp PlayStation originals extracted from the PDF (assets/work/playstation/hires); click-to-expand pictures; Services rebuilt as an offer page (drawers with proof, How I work). The "Style of website:" note was a typo; dropped.
+- 2026-12-19: 🔓 Section 5 reopened on purpose (Kel): topics open in place with the nucleus as a dock; hover previews on options. Sketch v7.
+- 2026-12-19: Section 7: Kel's portfolio research digested (6 sites). Three research-led palettes drafted (Glass violet, Pastel prism, Stone & glass). Ideas parked for Sections 5, 8, 9, 11 and Services.
+- 2026-12-19: Section 7: direction = light, clear, almost transparent; a smooth gradient through the whole site; frosted-glass surfaces; dark option out. Waiting on Kel's portfolio research.
+- 2026-12-19: 🔒 Section 6 locked. Typeface rules added to CLAUDE.md §4. Section 7 opened with three palette directions.
+- 2026-12-19: Section 6: wordmark "Kel" and page titles set in Clash Display; type scale final. Ready to lock.
+- 2026-12-19: Section 6: Blend E chosen (General Sans + Clash Display for big statements); draft type scale written.
+- 2026-12-19: Section 6: Kel narrowed to C or D; blend E added (General Sans + Clash Display for big statements only) with a head-to-head view.
+- 2026-12-19: Section 6: type comparison page built (A Fraunces + Instrument Sans · B Bricolage Grotesque · C General Sans · D Clash Display + Satoshi); nucleus font preview via ?font=.
+- 2026-12-19: 🔒 Section 5 locked (name "Kel" removed from the center; kept top-left in the header). Interface rules added to CLAUDE.md §4. Section 6 opened.
+- 2026-12-19: Section 5: first-visit hint added (Services opens once on its own). Section 5 ready to lock.
+- 2026-12-19: Section 5: v6 approved by Kel ("love the look"). Fix: threads to the top nodes (Services, Let's Talk) now stop just under their labels instead of running through the text.
+- 2026-12-19: Section 5: v6 = the earlier wide shape (curved threads, no ring) + nucleus-only Home; pages show only their own topic (Back to the nucleus, next item in the same topic, small Book a call).
+- 2026-12-19: Section 5: v5 approved; each node's options stay on its own side on every screen size (the ring eases down for top nodes on tablet/phone).

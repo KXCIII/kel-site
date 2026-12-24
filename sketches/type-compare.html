@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kel · Typeface comparison (Section 6)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..800,100,1&family=Instrument+Sans:wght@400..700&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&f[]=clash-display@500,600,700&f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+<style>
+  /* Still the skeleton: greys only. The fonts are real; colors and imagery come in Sections 7–8. */
+  :root{--ink:#222;--mid:#6b6b6b;--soft:#9a9a9a;--line:#d4d4d4;--fill:#ececec;--paper:#fafafa}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.5}
+  .note{background:#fff3c4;color:#5a4a00;font-size:.85rem;text-align:center;padding:.45rem 1rem}
+  .intro{max-width:1180px;margin:auto;padding:2.2rem 1.25rem 1rem}
+  .intro h1{font-size:1.6rem;margin:0 0 .4rem}
+  .intro p{margin:0;color:var(--mid);max-width:70ch}
+  .tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.2rem}
+  .tabs button{font:inherit;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .9rem;cursor:pointer}
+  .tabs button[aria-pressed="true"]{border-color:var(--ink);background:var(--ink);color:#fff}
+  .grid{max-width:1180px;margin:auto;padding:1rem 1.25rem 4rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}
+  .grid.one{grid-template-columns:1fr}
+  .opt{background:#fff;border:1px solid var(--line);border-radius:26px;overflow:hidden;display:flex;flex-direction:column}
+  .opt[hidden]{display:none}
+  .head{display:flex;flex-wrap:wrap;align-items:baseline;gap:.4rem .8rem;padding:1.1rem 1.4rem;border-bottom:1px solid var(--line);font-family:system-ui,sans-serif}
+  .head b{font-size:1.05rem}
+  .head span{color:var(--mid);font-size:.88rem}
+  .head a{margin-left:auto;font-size:.88rem;color:var(--ink)}
+  .sample{padding:1.4rem;display:grid;gap:1.6rem}
+  /* mini header */
+  .mhead{display:flex;align-items:center;gap:1rem;padding-bottom:.9rem;border-bottom:1px solid var(--line)}
+  .wordmark{font-size:1.35rem}
+  .wordmark small{font-size:.8rem;color:var(--mid);margin-left:.4rem;font-weight:400}
+  .mhead .btn{margin-left:auto}
+  .btn{display:inline-block;border-radius:999px;padding:.45rem .95rem;background:var(--ink);color:#fff;font-size:.9rem}
+  /* mini nucleus */
+  .nuc{position:relative;height:230px}
+  .nuc .photo{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:96px;height:96px;border-radius:50%;background:var(--fill);border:1.5px dashed var(--soft)}
+  .nuc .tap{position:absolute;left:50%;top:calc(50% + 62px);transform:translateX(-50%);font-size:.75rem;color:var(--mid);white-space:nowrap}
+  .nuc svg{position:absolute;inset:0;width:100%;height:100%}
+  .nuc path{fill:none;stroke:var(--line);stroke-width:1.3}
+  .pill{position:absolute;transform:translate(-50%,-50%);text-align:center}
+  .pill i{font-style:normal;display:inline-block;border:1.5px solid var(--ink);border-radius:999px;padding:.35rem .8rem;background:#fff;font-size:.95rem}
+  .pill.act i{background:var(--ink);color:#fff}
+  .pill em{display:block;font-style:normal;font-size:.7rem;color:var(--mid);margin-top:.15rem;white-space:nowrap}
+  /* type scale samples */
+  .camp .meta{font-size:.82rem;color:var(--soft);margin:0 0 .2rem}
+  .camp h3{margin:0;line-height:1.05}
+  .bio p{margin:.25rem 0;max-width:46ch}
+  .bio h4{margin:0 0 .3rem;line-height:1.1}
+  .verdict{font-family:system-ui,sans-serif;font-size:.85rem;color:var(--mid);border-top:1px solid var(--line);padding:1rem 1.4rem;margin-top:auto}
+  .verdict strong{color:var(--ink)}
+
+  /* Option A: Soft & fluid */
+  .A .display{font-family:"Fraunces",serif;font-variation-settings:"SOFT" 100,"WONK" 1;font-weight:650;letter-spacing:-.01em}
+  .A .text{font-family:"Instrument Sans",sans-serif}
+  /* Option B: Confident character */
+  .B .display{font-family:"Bricolage Grotesque",sans-serif;font-weight:750;font-stretch:80%;letter-spacing:-.02em}
+  .B .text{font-family:"Bricolage Grotesque",sans-serif;font-variation-settings:"opsz" 14;font-stretch:100%}
+  /* Option C: Clean & effortless */
+  .C .display{font-family:"General Sans",sans-serif;font-weight:600;letter-spacing:-.02em}
+  .C .text{font-family:"General Sans",sans-serif}
+  /* Option D: Bold display + calm text */
+  .D .display{font-family:"Clash Display",sans-serif;font-weight:600;letter-spacing:-.01em}
+  .D .text{font-family:"Satoshi",sans-serif}
+  /* Option E: the C + D blend. Calm General Sans everywhere; Clash Display only for the big statements */
+  .E .display{font-family:"General Sans",sans-serif;font-weight:600;letter-spacing:-.02em}
+  .E .text{font-family:"General Sans",sans-serif}
+  .E .camp h3,.E .bio h4{font-family:"Clash Display",sans-serif;font-weight:600;letter-spacing:-.01em}
+
+  .camp h3{font-size:2.1rem}
+  .bio h4{font-size:1.55rem}
+  .text{font-size:1rem}
+  .grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+  @media (max-width:860px){ .grid{grid-template-columns:1fr} .camp h3{font-size:1.75rem} }
+  @media (max-width:520px){ .head{flex-direction:column;align-items:flex-start;gap:.2rem} .head a{margin-left:0} }
+</style>
+</head>
+<body>
+<div class="note">Still the skeleton: greys only. The fonts here are real; colors and imagery come in Sections 7–8.</div>
+
+<div class="intro">
+  <h1>Typeface directions for Kel's site</h1>
+  <p>Each card sets your real words in one direction: the top-left wordmark, a mini nucleus, a campaign headline and your bio. "See it on the nucleus" opens the full Home sketch in that font.</p>
+  <div class="tabs" role="group" aria-label="Show">
+    <button data-show="all" aria-pressed="true">All</button>
+    <button data-show="A" aria-pressed="false">A · Soft &amp; fluid</button>
+    <button data-show="B" aria-pressed="false">B · Confident character</button>
+    <button data-show="C" aria-pressed="false">C · Clean &amp; effortless</button>
+    <button data-show="D" aria-pressed="false">D · Bold display, calm text</button>
+    <button data-show="CDE" aria-pressed="false">C vs D vs blend</button>
+  </div>
+</div>
+
+<div class="grid" id="grid"></div>
+
+<template id="tpl">
+  <article class="opt">
+    <div class="head"><b class="name"></b><span class="fonts"></span><a class="see" href="#">See it on the nucleus</a></div>
+    <div class="sample">
+      <div class="mhead"><span class="wordmark display">Kel <small class="text">Multicreative Artist</small></span><span class="btn text">Book a call</span></div>
+      <div class="nuc">
+        <svg aria-hidden="true"></svg>
+        <div class="photo"></div><span class="tap text">Tap to meet me</span>
+        <div class="pill" style="left:70%;top:16%"><i class="display">Services</i><em class="text">What you can hire me for</em></div>
+        <div class="pill" style="left:86%;top:62%"><i class="display">Campaigns</i><em class="text">Ads, start to finish</em></div>
+        <div class="pill" style="left:20%;top:80%"><i class="display">The Fun</i><em class="text">Quick ideas + on the mic</em></div>
+        <div class="pill act" style="left:16%;top:30%"><i class="display">Let's Talk</i><em class="text">Book a quick intro call</em></div>
+      </div>
+      <div class="camp"><p class="meta text">PlayStation · OOH + Social + Print + Rebrand · 2023</p><h3 class="display">No changes. Just improvements.</h3></div>
+      <div class="bio"><h4 class="display">Who says you can't do it all?</h4>
+        <p class="text">Content creator, copywriter, idea person, and the guy with the mic when the night needs one.</p>
+        <p class="text">I'm a big believer that the best ideas come from both sides of the brain: creative enough to stand out, smart enough to work.</p></div>
+    </div>
+    <div class="verdict"></div>
+  </article>
+</template>
+
+<script>
+  const OPTS=[
+    {k:'A',name:'A · Soft & fluid',fonts:'Fraunces (headings) + Instrument Sans (text)',v:'<strong>Best for:</strong> warm, personal, a little bubbly. <strong>Watch:</strong> a serif reads more "editorial"; it needs restraint to stay effortless, not fancy.'},
+    {k:'B',name:'B · Confident character',fonts:'Bricolage Grotesque (one family)',v:'<strong>Best for:</strong> undeniable and smart, with quirks up close. <strong>Watch:</strong> very bold settings get loud fast; keep the heavy weights for short lines.'},
+    {k:'C',name:'C · Clean & effortless',fonts:'General Sans (one family)',v:'<strong>Best for:</strong> calm and modern; the nucleus and the work lead. <strong>Watch:</strong> the most neutral option, so personality has to come from the words and motion.'},
+    {k:'E',name:'E · The C + D blend',fonts:'General Sans everywhere + Clash Display for big statements only',v:'<strong>Best for:</strong> calm, effortless everyday text and nodes (C), with D\'s punch saved for the moments that matter: case-study titles and the About headline. <strong>Why it works:</strong> your campaigns already have loud type of their own, so a calm site lets them pop.'},
+    {k:'D',name:'D · Bold display, calm text',fonts:'Clash Display (headings) + Satoshi (text)',v:'<strong>Best for:</strong> punchy headlines with an ad-campaign feel, very readable text. <strong>Watch:</strong> the display face is strong; use it sparingly so it doesn\'t feel try-hard.'},
+  ];
+  const grid=document.getElementById('grid'), tpl=document.getElementById('tpl');
+  OPTS.forEach(o=>{
+    const el=tpl.content.firstElementChild.cloneNode(true); el.classList.add(o.k); el.dataset.k=o.k;
+    el.querySelector('.name').textContent=o.name; el.querySelector('.fonts').textContent=o.fonts;
+    el.querySelector('.see').href='home-wireframe.html?font='+o.k; el.querySelector('.verdict').innerHTML=o.v;
+    grid.appendChild(el);
+  });
+  // curved threads in each mini nucleus
+  function threads(){document.querySelectorAll('.nuc').forEach(n=>{
+    const r=n.getBoundingClientRect(), svg=n.querySelector('svg'), cx=r.width/2, cy=r.height/2; svg.innerHTML='';
+    n.querySelectorAll('.pill').forEach(p=>{const pr=p.querySelector('i').getBoundingClientRect(); const x=pr.left+pr.width/2-r.left, y=pr.top+pr.height/2-r.top;
+      const ey=y<cy?y+pr.height/2+18:y; const path=document.createElementNS('http://www.w3.org/2000/svg','path');
+      path.setAttribute('d',`M${cx},${cy} Q${(cx+x)/2+(ey-cy)*.12},${(cy+ey)/2-(x-cx)*.12} ${x},${ey}`); svg.appendChild(path);});
+  });}
+  addEventListener('resize',threads); document.fonts.ready.then(threads); threads();
+  document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{
+    document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+    const k=b.dataset.show; grid.classList.toggle('three',k==='CDE');
+    grid.classList.toggle('one',k.length===1); grid.querySelectorAll('.opt').forEach(o=>o.hidden=(k!=='all'&&!k.includes(o.dataset.k))); threads();
+  }));
+</script>
+</body>
+</html>

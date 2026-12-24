@@ -1,0 +1,9 @@
+# Mac clutter
+.DS_Store
+# Secrets never go in the repo (CLAUDE.md Build Rule 9)
+.env
+.env.*
+*.key
+*.pem
+# Local-only settings
+.claude/settings.local.json

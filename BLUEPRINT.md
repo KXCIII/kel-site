@@ -64,7 +64,7 @@ _Everything still to review, finish, or revisit, sorted by section. Checked at t
 | **10. Functionality** | Calendly connector? · Fiverr link? · tap-to-call? · inquiry form fields | To decide | Section 10 |
 | **11. Copy** | Page names & button words (currently placeholders) · install Brand Voice | To complete | Section 11 |
 | **13. SEO** | Install SearchFit SEO · local SEO for Orange County | To complete | Section 13 |
-| **Build start** | Install Superpowers, context7, Security Guidance · start the weekly plugin check · start git save points | To complete | Build start |
+| **Build start** | Install Superpowers, context7, Security Guidance · start the weekly plugin check · ~~set up git + GitHub~~ ✅ 2026-12-23 (private repo `KXCIII/kel-site`); keep a commit at every milestone | To complete | Build start |
 | **14. Hosting** | Go-live decision (Cloudflare Pages / Netlify). ON HOLD | To review | Completion review |
 | **16. Launch** | Analytics / Search Console connector | To decide | Section 16 |
 | **7. Color** | Revisit the final color and overall look once the real photo and imagery are in (Kel is still a little unsure) | To revisit | End review |
@@ -1088,6 +1088,7 @@ _Ideas that belong to a later section. We'll pick them up when we get there._
 - 2026-12-19: Sketch v5: kept circular at every size (orbit ring, nucleus moves as one, faint threads); options as a column on desktop and a list under the circle on tablet/phone; stand-in pages added. v3 hybrid kept for comparison.
 - 2026-12-20: Review round 1 applied: header-only Book a call + soft lines; spec credits de-duplicated; hint folded into wake-up; Hosting clip plays in Services; phone bottom bar retired; Campaigns shown as visual cards. New work incoming: Taco Bell packet + movie posters.
 - 2026-12-20: Whole-site review written (repeats, near-empty pages, About access, Services trim, functions). Waiting on Kel's calls before Section 10.
+- 2026-12-23: Project moved to a permanent folder (Documents/kel-site). Git repository started; first save point committed and pushed to a **private** GitHub repository, https://github.com/KXCIII/kel-site. Repository only: nothing published, go-live hold unchanged.
 - 2026-12-19: Section 9 round 2: the four sections now appear once (the nucleus is the menu; a top row when a topic is open; header menu and bottom dock removed). Scroll float parked to revisit.
 - 2026-12-19: Section 9 → sketch v8: invisible threads (changes Section 5's faint threads, on purpose), wake-up moment, one lit line per case study, gentle float-in, carousel for the work; 3D skipped.
 - 2026-12-19: 🔒 Section 8 locked. Imagery rules added to CLAUDE.md §4. Section 9 opened with five motion proposals.

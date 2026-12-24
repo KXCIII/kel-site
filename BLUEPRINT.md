@@ -19,8 +19,8 @@ Status: ⬜ Not started · 🟡 In progress · 🔒 Locked
 | 6 | **Typeface** | 🔒 Locked | 92% | — |
 | 7 | **Color** | 🔒 Locked | 92% | — |
 | 8 | **Imagery & Media Style**: photos, video, icons | 🔒 Locked | 92% | — (photo incoming) |
-| 9 | **Motion & Interaction** | 🟡 Ready to lock | ~90% | Your confidence check (scroll float parked) |
-| 10 | **Functionality**: booking, inquiry form, filters, embeds, analytics | 🟡 | ~50% | Booking tool, form fields |
+| 9 | **Motion & Interaction** | 🔒 Locked | 90% | — (scroll float parked on the Register) |
+| 10 | **Functionality**: booking, inquiry form, filters, embeds, analytics | 🟡 In progress | ~55% | Kel's answers, round 1 |
 | 11 | **Copy**: the words on every page | ⬜ | — | Sections 1 & 4 |
 | 12 | **Mobile & Accessibility** | ⬜ | — | Section 5 |
 | 13 | **SEO & Social Sharing** | ⬜ | — | Section 1 |
@@ -835,7 +835,7 @@ The photo is the center of the whole site (the orb) and the face of the About pa
 ### ❓ Still open
 - ✅ **Icons: A, none** (Kel, 2026-12-19). Only functional icons: close, arrows, play. Locked; imagery rules in CLAUDE.md §4.
 
-## Section 9: Motion & Interaction 🟡 _(in progress, ~88%)_
+## Section 9: Motion & Interaction 🔒 _(locked 2026-12-23, both ≥90%; scroll float parked)_
 
 _The rule from the design guidance: **one signature moment**, and everything else is motion that answers what the visitor does. Scattered fade-ins on every section read as generic. Your Brief: fluid and inviting, never try-hard._
 
@@ -870,8 +870,44 @@ _The rule from the design guidance: **one signature moment**, and everything els
 - **Sections shown once, at the top.** Before, Services / Campaigns / The Fun / Let's Talk appeared twice when a topic was open (the header menu + the dock at the bottom). Now **the nucleus is the menu**: the header shows only "Kel · Multicreative Artist" and **Book a call**; when a topic opens, the four sections float up into **one row at the top** beside the small photo, and the panel opens below. No bottom dock. On phones the row fits with room at both edges. _(Updates Section 5's dock, on purpose.)_
 - **The scroll float: Kel isn't sure about it yet.** It stays in the sketch for now and goes on the Register to revisit; easy to tone down or switch off.
 
-### ❓ Still open
-- Whether you're at 90% on Section 9 with the scroll float parked for later.
+### ✅ Round 3 (whole-site review, 2026-12-20 to 2026-12-23)
+- **The Fun = a shelf** you swipe sideways (arrows for mouse users); each piece opens its own view with no long scroll; posters flip one at a time.
+- **Nodes go straight to their page**; the first-visit hint and hover previews are retired with the options list.
+- **‹ Back on every page**, top-left, mirroring Close.
+
+### 🔒 Locked (2026-12-23)
+Kel: "Lock 9, start 10." Claude: 90%. Parked: the scroll float (on the Register to revisit).
+
+---
+
+## Section 10: Functionality 🟡 _(in progress, ~55%)_
+
+_What the site has to **do**: get a visitor from "I like this" to a booked call or a sent inquiry with no friction. The live site uses no connectors; these are services the page embeds or links to (CLAUDE.md §2d)._
+
+### ✅ Already decided (earlier sections)
+- **Book a call** is the main action: the header button on every page, one soft line at the end of each page, all leading to **Let's Talk** (§3d).
+- Let's Talk order: **Book a call** first, **Send an inquiry** second, **Email** third, then **How I work**.
+- **No sorting filters** until there's enough work to need them (§3d).
+- **Embeds already in the sketch:** Boiler Room clips (privacy-enhanced YouTube), Dove as a looping video.
+- **Visitor data stays with the form and booking services**, never piped through Claude (§2d rule 7).
+
+### 🧩 Proposals (Claude)
+| # | Piece | Proposal | Why |
+|---|---|---|---|
+| **1** | **Booking calendar** | Embed a scheduler right on Let's Talk (no leaving the site): one **intro call** event | Fewest steps from "yes" to booked. Calendly's free plan covers one event type; Cal.com's free plan allows more. Either embeds cleanly |
+| **2** | **Inquiry form** | Short form: name · email · who you are (business / brand / event / individual) · what you need (the 4 services) · timeline · a few lines about the project. **Budget optional** | Short forms get finished. Every field must earn its place |
+| **3** | **Where inquiries go** | A form service that emails Kel each inquiry (e.g. Formspree or Web3Forms free tiers), with spam protection. Final pick depends on the host (Section 14) | No server to run; nothing passes through Claude |
+| **4** | **After sending** | A thank-you in Kel's voice right on the page + "want to skip the wait? Book a call" | Keeps the momentum |
+| **5** | **Analytics** | **Cloudflare Web Analytics** (free, no cookies, no banner needed) to count visitors → calls → inquiries | Measures the Section 2 goal without tracking people |
+| **6** | **Pricing on the site** | Kel's call: "starting at" prices vs "let's talk" | Small businesses like to know the range; Kel sets any numbers (never invented) |
+
+_Plan details (free-tier limits) get re-checked at build start; plans change._
+
+### ❓ Round 1 questions (2026-12-23)
+1. Booking tool, call length and format.
+2. Inquiry form fields (budget in or out).
+3. Pricing: "starting at" or "let's talk".
+4. Contact: public email, phone, socials, Fiverr.
 
 ---
 
@@ -1101,6 +1137,7 @@ _Ideas that belong to a later section. We'll pick them up when we get there._
 - 2026-12-23: Punctuation pass on the movie poster write-ups (Kel asked): Hail Mary "at the same time: the one thing"; Michael comma after "like Michael"; Gladiator option 1; Truman no comma before "and marks". Words unchanged.
 - 2026-12-23: Kel asked whether clicking a node (e.g. The Fun) should go straight to its page. Built three to compare (?nav=A|B|C) with a sketch-only switcher on Home; tested with real clicks on desktop and phone. Current behavior (C) stays the default until Kel picks.
 - 2026-12-23: Section 5 reopened on purpose by Kel: clicking a node now goes **straight to its page** (no options list on Home; no first-visit hint). **‹ Back** added top-left of every page: steps back through what you opened; from a shared link it goes up a level (piece → its section → Home). Close stays top-right. Tested with real clicks, desktop + phone.
+- 2026-12-23: 🔒 Section 9 locked (Kel + Claude at 90%; scroll float parked). Motion rules added to CLAUDE.md §4. Section 10 opened with proposals and round 1 questions.
 - 2026-12-19: Section 9 round 2: the four sections now appear once (the nucleus is the menu; a top row when a topic is open; header menu and bottom dock removed). Scroll float parked to revisit.
 - 2026-12-19: Section 9 → sketch v8: invisible threads (changes Section 5's faint threads, on purpose), wake-up moment, one lit line per case study, gentle float-in, carousel for the work; 3D skipped.
 - 2026-12-19: 🔒 Section 8 locked. Imagery rules added to CLAUDE.md §4. Section 9 opened with five motion proposals.

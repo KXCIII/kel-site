@@ -186,7 +186,15 @@ MCP connectors link Claude to outside services (calendars, hosts, design tools).
   - **Video:** Dove as a 1 MB looping MP4; Boiler Room embedded at Kel's intros (privacy-enhanced YouTube embed), never re-cut.
   - **Icons: none** beyond functional ones (close, arrows, play). No decorative icon sets; no icon-over-every-service rows.
   - **No thumbnails inside the nodes.**
-- Motion & interaction: _TBD (Section 9)_
+- **Motion & interaction 🔒 (Section 9, locked 2026-12-23)**
+  - **One signature moment:** on load, the photo orb fades and swells in, then the four nodes float out of it (~1.5 s). Plays once; skipped for reduce motion and for shared topic links.
+  - Everything else is **motion that answers the visitor**: nodes lift on hover; topics open in place (nodes float up into one row, the panel rises in); pictures expand full screen.
+  - **Ambient life:** the nucleus drifts as one, the orb's rim turns and its glow breathes, the light behind everything drifts (~24 s). Never hard or fast.
+  - **One lit line per case study**, word by word as it scrolls into view. Never whole paragraphs.
+  - **Gentle float** for story sections as they arrive; no snapping. _(Parked: Kel may tone it down or remove it.)_
+  - **Carousels** for groups of work (arrows + counter on desktop, swipe on phones); **The Fun is a sideways shelf**; posters flip one at a time.
+  - **Threads are invisible.** No 3D at launch.
+  - **Reduce motion** turns off all decorative motion. Motion pauses off screen; lightweight only; tested on phones.
 
 ## 5. Build Rules (from Kel's Merged Chart v2, adopted 2026-12-18; more added as Sections 10, 12–15 lock)
 

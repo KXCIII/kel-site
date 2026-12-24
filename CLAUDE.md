@@ -91,7 +91,8 @@ MCP connectors link Claude to outside services (calendars, hosts, design tools).
 ## 3. Brand & Voice Rules 🔒 (Section 1, locked 2026-12-13)
 
 **Identity**
-- Name on site: **Kel** (Kelvin in the bio and search info). Title: **Multicreative Artist**.
+- Name on site: **Kel** (Kelvin in the bio and search info). Title: **Multicreative Artist**. Tagline: **"Left brain. Right brain. Both on your side."** (leads About; Kel, 2026-12-23).
+- **Writing together** _(Kel, 2026-12-23)_: Kel writes the lines that carry Kel's voice (service "what it is" lines, Services intro, About story, soft lines). Claude drafts only supporting text (lists, labels, form text, error lines) and offers options, never final lines, for those voice pieces.
 - Core idea: **both sides of the brain.** Creativity with strategy behind it.
 - Core traits: **Smart · Creative · Witty · Easygoing & reliable**.
 - Disciplines: lead **Copywriting & Creative Concepts · Content Creation**; supporting Hosting/MC, Voiceover, Writing. **Never present Kel as a designer** (visuals are by Creative Director Aimee Hernandez, always credited).

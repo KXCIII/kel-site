@@ -21,7 +21,7 @@ Status: ⬜ Not started · 🟡 In progress · 🔒 Locked
 | 8 | **Imagery & Media Style**: photos, video, icons | 🔒 Locked | 92% | — (photo incoming) |
 | 9 | **Motion & Interaction** | 🔒 Locked | 90% | — (scroll float parked on the Register) |
 | 10 | **Functionality**: booking, inquiry form, filters, embeds, analytics | 🔒 Locked | 90% | — (email, phone, Calendly setup, form service on the Register) |
-| 11 | **Copy**: the words on every page | 🟡 In progress | ~30% | Kel's answers, round 1 |
+| 11 | **Copy**: the words on every page | 🟡 In progress | ~45% | Kel's first drafts (service lines, Services intro) |
 | 12 | **Mobile & Accessibility** | ⬜ | — | Section 5 |
 | 13 | **SEO & Social Sharing** | ⬜ | — | Section 1 |
 | 14 | **Tech, Hosting & Domain** | 🟡 | ~70% | Confirm host |
@@ -978,8 +978,8 @@ Legend: 🔒 Kel's approved words · ✅ Kel approved in review · ✍️ Claude
 | Where | What it says now | Status |
 |---|---|---|
 | **Header** | Kel · Multicreative Artist · Book a call | 🔒 |
-| **Tagline** | _Not on the site yet._ Front-runners: "Jack of all trades. 'Master' of some." / "Left brain. Right brain. Both on your side." | ⬜ pick + placement |
-| **Home nodes** | Services · Campaigns · The Fun · Let's Talk | ⬜ names were placeholders (§3d) |
+| **Tagline** | "Left brain. Right brain. Both on your side." on About | ✅ 2026-12-23 |
+| **Home nodes** | Services · Campaigns · The Fun · Let's Talk | ✅ kept 2026-12-23 |
 | **Home node hints** | What you can hire me for · Ads, start to finish · Spec ideas + on the mic · Book a quick intro call | ✍️ |
 | **Photo** | Tap to meet me | ✍️ |
 | **Footer** | Based in Orange County, CA · Working everywhere · Email · Phone | ✍️ |
@@ -1003,6 +1003,14 @@ Legend: 🔒 Kel's approved words · ✅ Kel approved in review · ✍️ Claude
 2. Page names: keep or rename.
 3. Services: Claude drafts in Kel's voice for review, or Kel writes first.
 4. Brand Voice plugin (toolkit §2b, suggested for this stage).
+
+### ✅ Decided (round 1, 2026-12-23)
+- **Tagline: "Left brain. Right brain. Both on your side."** It leads the About page, under the headline "Who says you can't do it all?" (in the sketch now).
+- **Page names stay:** Services · Campaigns · The Fun · Let's Talk.
+- **How we write: together.** Kel writes where Kel's voice matters most; Claude drafts only the supporting pieces (lists, labels, form text, error lines) and offers options, never final lines. Kel: "I don't want you taking over where I need to speak the most in my voice."
+  - **Kel writes:** each service's "what it is" line, the Services intro, the About story, the soft lines (Claude can offer options).
+  - **Claude drafts for Kel's edit:** "who it's for" and "what you get" lists, node hints, form labels and messages, How I work lines, the footer.
+- **Brand Voice plugin** offered as an install card (toolkit §2b); Kel's choice.
 
 ---
 

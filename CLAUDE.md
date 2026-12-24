@@ -149,15 +149,16 @@ MCP connectors link Claude to outside services (calendars, hosts, design tools).
   - **Home = the nucleus only:** Kel's photo in the center (→ About; "Tap to meet me"), four nodes around it: Services · Campaigns · The Fun · Let's Talk. No scrolling sections on Home.
   - **The wide shape** (sketch v6): nodes on a wide oval at uneven angles. **Threads are invisible** _(changed 2026-12-19, Section 9)_: the nodes and options float in the same shape with no connecting lines. The whole nucleus drifts as one. Same shape on every screen size.
   - **Threads never run through text.**
-  - **Click a node → only its options open, on its own side** (desktop: a column outside; tablet/phone: above or below the node, and the ring eases down to make room).
-  - **First visit:** Services opens by itself once (~1.5 s), closes ~2.5 s later; skipped if the visitor acts first.
+  - **Click a node → straight to its page** _(changed 2026-12-23, Kel)_. No options list on Home and no first-visit hint. (The older options-on-its-side behavior is kept in the sketch at `?nav=C`.)
+  - ~~First visit: Services opens by itself once~~ _(retired 2026-12-23: nodes go straight to their pages)._
   - **The name "Kel" is not in the center**; it stays top-left in the header as "Kel · Multicreative Artist".
   - **Topics open in place:** clicking an option opens its panel on the Home screen; the photo shrinks to the top-left and the four nodes float up into **one row at the top** beside it _(changed 2026-12-19: no bottom dock)_.
   - **Sections appear once:** the nucleus is the menu. No separate menu in the header (only "Kel · Multicreative Artist" and Book a call). **The photo always opens About** (from Home and from inside any topic; Kel, 2026-12-23). Close / the "Kel" wordmark / Esc / browser back return to the nucleus. Every topic keeps its own address (`?p=…`).
+  - **‹ Back on every page** _(Kel, 2026-12-23)_: top-left, mirroring Close. Steps back through what you opened; from a shared link it goes up a level (piece → its section → Home).
   - **Each topic shows only itself:** its content, the next item in the same topic, a small Book a call.
   - **Click any picture to expand it** (full screen, caption, n of N; arrows/swipe/keys move through the topic; Close/Esc/tap outside returns to the same spot).
   - **Services is an offer page:** one-line intro · **split view** (services listed left; the selected one's what it is, proof, who it's for, what you get, Book a call about this on the right; chips on phones; click-only, swaps in place) · How I work (Talk → Ideas → Make it work) · closing Book a call.
-  - **Hover previews** _(desktop only)_: hovering an option shows a preview card in the middle of the nucleus (real work for campaigns and The Fun, one line for services and contact).
+  - ~~Hover previews~~ _(retired with the options list, 2026-12-23)_: hovering an option shows a preview card in the middle of the nucleus (real work for campaigns and The Fun, one line for services and contact).
   - **Campaign labels:** Client · Style · Year on cards; a caption under every visual.
   - **The Fun = a shelf** _(Kel, 2026-12-23)_: one row of covers (cover, title, the line) you swipe sideways, with ‹ › arrows for mouse users. Each opens its own view with no long scroll: pieces as a swipe-through; posters flip one at a time beside their write-up; Next goes to the next piece, "‹ All of The Fun" goes back.
   - **Reference sketch:** `sketches/home-wireframe.html` (v7.3).

@@ -49,6 +49,9 @@
   .panel{position:absolute;left:50%;transform:translate(-50%,16px);top:86px;bottom:74px;width:min(820px,calc(100% - 2rem));overflow:auto;z-index:5;
          background:#fff;border:1px solid var(--line);border-radius:26px;padding:2rem 2.2rem 2.5rem;opacity:0;pointer-events:none;transition:opacity .35s,transform .35s}
   .panel.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+  .panel .back{position:sticky;top:0;float:left;z-index:2;font:inherit;font-weight:600;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:.3rem .85rem;cursor:pointer;color:var(--ink)}
+  .panel .back:hover,.panel .close:hover{border-color:var(--ink)}
+  .panel .back~h1{clear:both;padding-top:.6rem}
   .panel .close{position:sticky;top:0;float:right;font:inherit;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:.3rem .8rem;cursor:pointer}
   .panel h1{font-size:clamp(1.9rem,4.5vw,3rem);line-height:1.05;margin:.2rem 0 .4rem}
   .panel .meta{color:var(--soft);font-size:.88rem;margin:0 0 1rem}
@@ -435,7 +438,7 @@
   ];
   const ANG=[-62,18,138,212];
 
-  const NAV=(new URLSearchParams(location.search).get('nav')||'C').toUpperCase(); // A direct · B peek on hover, click goes straight · C click shows options (current)
+  const NAV=(new URLSearchParams(location.search).get('nav')||'A').toUpperCase(); // Kel picked A (2026-12-23): a node goes straight to its page. ?nav=B|C still shows the other two
   const canHover=matchMedia('(hover:hover)').matches;
   const web=document.getElementById('web'), svg=document.getElementById('lines'), center=document.getElementById('center'), panel=document.getElementById('panel'), prev=document.getElementById('preview');
   const isPhone=()=>innerWidth<=700, reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -543,7 +546,7 @@
     else if(f.mic) body=`<figure class="svc-proof"><button class="proof" data-play="t_7AbjAEJAU"><img src="${YT}" alt="Boiler Room LA: heds"></button><figcaption>Boiler Room LA: heds, starting at my intro · tap to play</figcaption></figure>`;
     else body=`<div class="carousel"><div class="track" tabindex="0" aria-label="The work: swipe or use the arrows">${f.pieces.map(([src,cap])=>`<figure class="slide fl"><button class="img zoom" data-zoom="${src}" data-cap="${esc(cap)}" aria-label="Expand: ${esc(cap)}">${media(src,cap,'')}</button><figcaption>${cap}</figcaption></figure>`).join('')}</div>
         <div class="car-nav"><button data-car="-1" aria-label="Previous piece">‹</button><span class="car-count">1 / ${f.pieces.length}</span><button data-car="1" aria-label="Next piece">›</button></div></div>`;
-    return `<p class="fun-back"><button class="linkish" data-fun="">‹ All of The Fun</button></p><h2 style="font-size:clamp(1.5rem,3.4vw,2.2rem);margin:.2rem 0 1rem">${f.t}</h2>${body}
+    return `<h2 style="font-size:clamp(1.5rem,3.4vw,2.2rem);margin:.2rem 0 1rem">${f.t}</h2>${body}
       ${f.wu?`<p class="wu">${f.wu}</p>`:''}${f.credit?`<p class="cap" style="margin-top:.8rem">${f.credit}</p>`:''}
       <div class="end"><button class="linkish" data-fun="${nx.id}">Next: ${nx.t}</button></div>`;
   }
@@ -585,7 +588,8 @@
     const [key,anchor]=href.split('#'); if(!PAGES[key]) return;
     if(openId) toggle(openId);
     if(key==='fun'){ funItem=FUNIDS.includes(anchor)?anchor:null; }
-    current=key; document.body.classList.toggle('on-talk',key==='talk'); web.classList.add('docked'); panel.innerHTML=render(key); panel.classList.add('show'); panel.scrollTop=0;
+    current=key; document.body.classList.toggle('on-talk',key==='talk'); web.classList.add('docked'); panel.innerHTML=`<button class="back" data-back aria-label="Go back">‹ Back</button>`+render(key); panel.classList.add('show'); panel.scrollTop=0;
+    if(!fromHistory) navStack.push(href);
     NODES.forEach(n=>n.el.classList.toggle('current',n.id===topicNode[key]));
     setupMotion();
     if(anchor&&!(key==='fun'&&funItem)){const t=panel.querySelector('#b-'+anchor); if(t){ if(t.classList.contains('svc-tab')) selectSvc(+t.dataset.svc); else setTimeout(()=>t.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'}),380);}}
@@ -593,7 +597,7 @@
     panel.querySelector('[data-close]').focus({preventScroll:true});
   }
   function closeTopic(fromHistory){
-    if(!current) return; current=null; document.body.classList.remove('on-talk'); web.classList.remove('docked'); panel.classList.remove('show');
+    if(!current) return; current=null; if(!fromHistory) navStack=[]; document.body.classList.remove('on-talk'); web.classList.remove('docked'); panel.classList.remove('show');
     NODES.forEach(n=>n.el.classList.remove('current'));
     if(!fromHistory) history.pushState({},'',location.pathname+keepFontQ());
   }
@@ -606,7 +610,12 @@
   document.querySelectorAll('nav a,.bar>.btn').forEach(a=>a.addEventListener('click',e=>{e.preventDefault(); const u=new URL(a.href); openTopic(u.searchParams.get('p')+(u.hash||''));
     document.getElementById('menu').classList.remove('open');}));
   document.querySelector('[data-home]').addEventListener('click',e=>{e.preventDefault(); closeTopic();});
-  addEventListener('popstate',()=>{const p=new URLSearchParams(location.search).get('p'); p?openTopic(p+(location.hash||''),true):closeTopic(true);});
+  // Back: one step back through what you opened; arriving from a shared link, it goes up a level (piece → its section → home)
+  let navStack=[];
+  const parentOf=()=>{ if(current==='fun'&&funItem) return 'fun'; if(current==='playstation'||current==='tayst') return 'campaigns'; return null; };
+  panel.addEventListener('click',e=>{ if(!e.target.closest('[data-back]')) return;
+    if(navStack.length>1) history.back(); else { const up=parentOf(); navStack=[]; up?openTopic(up):closeTopic(); } });
+  addEventListener('popstate',()=>{ navStack.pop();const p=new URLSearchParams(location.search).get('p'); p?openTopic(p+(location.hash||''),true):closeTopic(true);});
   document.addEventListener('keydown',e=>{ if(e.key!=='Escape') return; if(!lb.hidden){ lbClose(); return; } if(openId) toggle(openId); else if(current) closeTopic(); });
   web.addEventListener('click',e=>{if((e.target===web||e.target===svg)&&openId)toggle(openId)});
 

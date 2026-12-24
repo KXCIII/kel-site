@@ -20,7 +20,7 @@ Status: ⬜ Not started · 🟡 In progress · 🔒 Locked
 | 7 | **Color** | 🔒 Locked | 92% | — |
 | 8 | **Imagery & Media Style**: photos, video, icons | 🔒 Locked | 92% | — (photo incoming) |
 | 9 | **Motion & Interaction** | 🔒 Locked | 90% | — (scroll float parked on the Register) |
-| 10 | **Functionality**: booking, inquiry form, filters, embeds, analytics | 🟡 In progress | ~55% | Kel's answers, round 1 |
+| 10 | **Functionality**: booking, inquiry form, filters, embeds, analytics | 🟡 Ready to lock | ~90% | Analytics OK + Kel's confidence |
 | 11 | **Copy**: the words on every page | ⬜ | — | Sections 1 & 4 |
 | 12 | **Mobile & Accessibility** | ⬜ | — | Section 5 |
 | 13 | **SEO & Social Sharing** | ⬜ | — | Section 1 |
@@ -50,6 +50,9 @@ _Everything still to review, finish, or revisit, sorted by section. Checked at t
 | | Fix the Universal event copy typos | To complete | Build |
 | | Compress the large files (29 MB PNG, 26 MB GIF → video) | To complete | Build |
 | **4. Site map** | Book-a-call level: revisit A vs. B vs. middle ground | To revisit | End review |
+| **10. Functionality** | Business email: Gmail as is / forward from the name domain / buy workwithktoday.com; phone: Google Voice or personal | Kel's call | Before build |
+| **10. Functionality** | Kel sets up Calendly (free): one 20-min video intro call; Claude embeds it at build | To complete | Before build |
+| **14. Hosting** | Form service: email delivery, file uploads or a share-a-link field, spam protection | Decide at go-live review | Go-live |
 | **12. Mobile & Accessibility** | ~~Sticky ‹ Back / Close float over the text when you scroll~~ ✅ 2026-12-23: frosted strip added | Polish | Done |
 | **5. Interface** | ~~**Node click on Home**~~ ✅ 2026-12-23: **A, straight to the page** (Kel: "perfect"), plus a **‹ Back** button on every page | Kel's call | Done |
 | **5. Interface** | ~~**The Fun layout:** pick A Wall / B Shelf / C Spotlight / D Float~~ ✅ 2026-12-23: **B Shelf** (Kel: "great! Love that one") | Kel's call | Done |
@@ -936,7 +939,7 @@ _Plan details (free-tier limits) get re-checked at build start; plans change._
 
 ### ✅ Decided (round 4, 2026-12-23)
 - **Timing = one optional date picker:** "When do you need it by?" (calendar; no past dates). The dropdown is gone; a start date was tried and dropped (Kel: work starts after the call or message).
-- **Business email: free forwarding** through Squarespace (hello@ the domain → Kel's new Gmail). Replies showing the Gmail address are fine (Kel). Kel sets it up; the address goes into the site at build time.
+- **Business email:** Kel made a "workwithktoday" Gmail and owns a first-and-last-name .com on Squarespace. Options: (1) use the Gmail as is, (2) **free forwarding** from an address on the name domain to the Gmail (Claude's pick), (3) buy workwithktoday.com at go-live. **Kel: decide later.** The address goes into the site at build time.
 - **Reference files:** "share a link" option to be discussed at the go-live review, with the form service.
 
 ### 🧪 Inquiry form, built in the sketch (2026-12-23)

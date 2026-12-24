@@ -934,6 +934,11 @@ _Plan details (free-tier limits) get re-checked at build start; plans change._
 - **Confirmation simplified:** the boxed "Got it, thank you…" is gone; now one line: _"Sent. I reply within one business day."_ (wording open for Section 11).
 - Polish done early: a soft frosted strip behind the sticky ‹ Back / Close so they no longer sit on top of text.
 
+### ✅ Decided (round 4, 2026-12-23)
+- **Timing = one optional date picker:** "When do you need it by?" (calendar; no past dates). The dropdown is gone; a start date was tried and dropped (Kel: work starts after the call or message).
+- **Business email: free forwarding** through Squarespace (hello@ the domain → Kel's new Gmail). Replies showing the Gmail address are fine (Kel). Kel sets it up; the address goes into the site at build time.
+- **Reference files:** "share a link" option to be discussed at the go-live review, with the form service.
+
 ### 🧪 Inquiry form, built in the sketch (2026-12-23)
 - Fields: **name · email** (required) · **who are you?** (a local business / a brand / an event / just me) · **what do you need?** (the 4 services + "not sure yet", pick any) · **when?** (ASAP / within a month / 1–3 months / just exploring) · **budget in mind?** (optional free text) · **about the project** (required).
 - Missing fields get one plain message ("Add your name and a valid email to send."); a successful send swaps the form for a thank-you in place: _"Got it, thank you. I reply within one business day. Want to skip the wait? Book a call."_ _(Claude's wording, flagged for Section 11.)_

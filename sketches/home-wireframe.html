@@ -171,6 +171,7 @@
   .inq .send{justify-self:start;font:inherit;font-weight:600;border:0;border-radius:999px;padding:.65rem 1.3rem;background:var(--ink);color:#fff;cursor:pointer}
   .inq-err{margin:0;color:#B3261E;font-size:.9rem}
   .inq-done{margin:1rem 0 0;font-weight:600;font-size:1.05rem}
+  .inq .due input{max-width:260px}
   .inq .upload input{padding:.5rem;border-style:dashed}
   .talk-tabs{display:flex;gap:.5rem;margin:.4rem 0 1.2rem;flex-wrap:wrap}
   .talk-tab{font:inherit;font-weight:600;cursor:pointer;border:1.5px solid var(--line);background:rgba(255,255,255,.75);border-radius:999px;padding:.5rem 1.1rem;color:var(--ink)}
@@ -607,7 +608,7 @@
     <div class="row2"><label>Your name<input name="name" autocomplete="name" required></label><label>Email<input name="email" type="email" autocomplete="email" required></label></div>
     <fieldset><legend>Who are you?</legend>${['A local business','A brand','An event','Individual'].map((x,i)=>`<label class="chip"><input type="radio" name="who" value="${x}" ${i?'':'required'}><span>${x}</span></label>`).join('')}</fieldset>
     <fieldset><legend>What do you need? <small>Pick any</small></legend>${['Copywriting & Creative Concepts','Content Creation','Hosting / MC','Writing','Not sure yet'].map(x=>`<label class="chip"><input type="checkbox" name="need" value="${x}"><span>${x}</span></label>`).join('')}</fieldset>
-    <label>When do you need it?<select name="when"><option value="">Choose one</option><option>As soon as possible</option><option>Within a month</option><option>In 1–3 months</option><option>Just exploring</option></select></label>
+    <label class="due">When do you need it by? <small>Optional · tap to pick a date</small><input name="due" type="date"></label>
     <label>Tell me about the project<textarea name="details" rows="4" required></textarea></label>
     <label class="upload">Any references? <small>Optional · PDF or images, up to 10 MB</small><input name="refs" type="file" accept=".pdf,image/*" multiple></label>
     <p class="inq-err" role="alert" hidden></p>
@@ -619,6 +620,8 @@
     const E=f.elements; if(!E['name'].value.trim()) bad.push('your name'); if(!/^\S+@\S+\.\S+$/.test(E['email'].value.trim())) bad.push('a valid email'); if(!E['details'].value.trim()) bad.push('a few lines about the project');
     if(bad.length){ err.textContent='Add '+(bad.length>1?bad.slice(0,-1).join(', ')+' and '+bad.at(-1):bad[0])+' to send.'; err.hidden=false; return; }
     err.hidden=true; f.hidden=true; const d=f.nextElementSibling; d.hidden=false; d.focus({preventScroll:true}); d.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'}); });
+  const today=()=>{ const d=new Date(); d.setMinutes(d.getMinutes()-d.getTimezoneOffset()); return d.toISOString().slice(0,10); };
+  new MutationObserver(()=>{ panel.querySelectorAll('.inq input[type=date]').forEach(i=>{ if(!i.min) i.min=today(); }); }).observe(panel,{childList:true,subtree:true});
   panel.addEventListener('input',e=>{ const f=e.target.closest('.inq'); if(f) f.querySelector('.inq-err').hidden=true; });
   // How I work: lives on Let's Talk (what happens after you reach out)
   const STEPS=[['Talk','A quick intro call. You tell me what you need, I ask the questions that matter.'],['Ideas','I come back with directions, not one guess. We pick together and sharpen it.'],['Make it work','Final copy, content or the night itself, delivered and ready to use. Then I stay in touch.']];

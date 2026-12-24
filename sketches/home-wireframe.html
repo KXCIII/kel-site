@@ -48,6 +48,8 @@
   .web.docked .center small{position:absolute;left:0;top:calc(100% + 8px);transform:none;white-space:nowrap;pointer-events:none;
     background:rgba(255,255,255,.92);border:1px solid rgba(255,255,255,.95);border-radius:999px;padding:.25rem .7rem;box-shadow:0 10px 24px -14px rgba(20,21,26,.45);color:var(--ink)}
   .web.docked .center:hover small,.web.docked .center:focus-visible small{opacity:1}
+  .node.dock-only{opacity:0;pointer-events:none;transition:opacity .35s}
+  .web.docked .node.dock-only{opacity:1;pointer-events:auto}
   .panel .statement{font-size:clamp(1.6rem,3.4vw,2.5rem);line-height:1.08;margin:.15rem 0 .6rem;font-weight:600}
   .web.docked .node>button{padding:.4rem .9rem;font-size:.9rem}
   .panel{position:absolute;left:50%;transform:translate(-50%,16px);top:86px;bottom:74px;width:min(820px,calc(100% - 2rem));overflow:auto;z-index:5;
@@ -464,7 +466,7 @@
       ['dove','Dove: "Yes, there\'s other flavors."','','','previews/lg/dove-animated.mp4',[['previews/lg/dove-1.png','Dove: "Yes, there\'s other flavors."'],['previews/lg/dove-3.png','Dove wrapper'],['previews/lg/dove-4.png','Dove wrapper']]],
 ['tacobell','Taco Bell: The Sauce Packets','A sauce packet is the smallest ad surface there is. A few words, a couple of seconds to make a statement, and it either lands or it doesn’t. So I wrote one voice across all four heat levels, with each packet doing a different job. Mild plays with your head. “It’s only spicy if you believe it.” Hot wants you to think twice. “Let’s keep things mild.” Fire sends you to quench the heat. “This calls for a Baja Blast.” And Diablo doesn’t explain anything. It just dares you. “Yearn for the burn.”<span class="credit">Copywriter: Kelvin Attabuatsi</span>','','previews/lg/tb-packets.jpg',[['previews/lg/tb-mild.jpg','Mild: “It’s only spicy if you believe it.”'],['previews/lg/tb-hot.jpg','Hot: “Let’s keep things mild.”'],['previews/lg/tb-fire.jpg','Fire: “This calls for a Baja Blast.”'],['previews/lg/tb-diablo.jpg','Diablo: “Yearn for the burn.”']]],
       ['ideas','Quick ideas: short spec lines and product copy (more incoming)'],['mic','On the Mic: Boiler Room LA: heds, starting at Kel\'s intro','','',YT]]},
-    about:{t:'The Individual',st:'Who says you can’t do it all?',l:'Left brain. Right brain. Both on your side.',b:[],
+    about:{t:'Who says you can’t do it all?',l:'Left brain. Right brain. Both on your side.',b:[],
       bio:['I’m Kelvin (Kel) Attabuatsi, and I believe the best ideas are born when both sides of the brain collide… right and left. Creative and analytical. Each enhancing one another, making for stronger, smarter work.','This balance shapes my approach to every project, combining creativity with strategy to deliver results. So if you’re looking for innovative, thoughtful, and results-driven work, or a voice that can carry a room, I’m your person.','But for now, I’ll let my words do the talking.']},
     talk:{t:'Let\'s Talk',l:'Book a call first; send an inquiry if you prefer. I reply within one business day.',b:[['book','Book a call','A 20-minute video call. Pick a time that works (Calendly goes here).'],['inquiry','Send an inquiry','Sketch: nothing is sent yet. The form service gets picked with the host (Section 14).'],['email','Email or call','Email and phone go here (Kel to provide).']]},
   };
@@ -499,6 +501,8 @@
     }
     [el,...n.optEls].forEach(x=>{x.addEventListener('mouseenter',()=>n.hover=true);x.addEventListener('mouseleave',()=>n.hover=false);});
   });
+  const indiv=document.createElement('div'); indiv.className='node dock-only'; indiv.innerHTML='<button>The Individual</button><span class="hint" aria-hidden="true">Get to know me</span>'; web.appendChild(indiv); // the hidden hint keeps it level with the other chips
+  indiv.querySelector('button').addEventListener('click',()=>openTopic('about'));
   function toggle(id){
     openId = openId===id ? null : id;
     NODES.forEach(n=>{const on=n.id===openId; n.el.classList.toggle('open',on); n.el.querySelector('button').setAttribute('aria-expanded',on); n.optEls.forEach(o=>o.classList.toggle('show',on));});
@@ -673,15 +677,15 @@
     if(key==='fun'){ funItem=FUNIDS.includes(anchor)?anchor:null; }
     current=key; document.body.classList.toggle('on-talk',key==='talk'); web.classList.add('docked'); panel.innerHTML=`<button class="back" data-back aria-label="Go back">‹ Back</button>`+render(key); panel.classList.add('show'); panel.scrollTop=0;
     if(!fromHistory) navStack.push(href);
-    NODES.forEach(n=>n.el.classList.toggle('current',n.id===topicNode[key]));
+    NODES.forEach(n=>n.el.classList.toggle('current',n.id===topicNode[key])); indiv.classList.toggle('current',key==='about');
     setupMotion();
     if(anchor&&!(key==='fun'&&funItem)){const t=panel.querySelector('#b-'+anchor); if(t){ if(t.classList.contains('svc-tab')) selectSvc(+t.dataset.svc); else if(t.classList.contains('talk-tab')) selectTalk(anchor); else setTimeout(()=>t.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'}),380);}}
     if(!fromHistory) history.pushState({p:href},'','?p='+key+keepFont()+(anchor?'#'+anchor:''));
     panel.querySelector('[data-close]').focus({preventScroll:true});
   }
   function closeTopic(fromHistory){
-    if(!current) return; current=null; if(!fromHistory) navStack=[]; document.body.classList.remove('on-talk'); web.classList.remove('docked'); panel.classList.remove('show');
-    NODES.forEach(n=>n.el.classList.remove('current'));
+    if(!current) return; current=null; if(!fromHistory) navStack=[]; panel.style.top=''; document.body.classList.remove('on-talk'); web.classList.remove('docked'); panel.classList.remove('show');
+    NODES.forEach(n=>n.el.classList.remove('current')); indiv.classList.remove('current');
     if(!fromHistory) history.pushState({},'',location.pathname+keepFontQ());
   }
   const fontParam=new URLSearchParams(location.search).get('font');
@@ -765,9 +769,12 @@
       center.style.left=P0.cx+'px'; center.style.top=P0.cy+'px';
       // dock: the four nodes sit in one row at the bottom, spaced by their real widths so they never overlap
       // the four sections appear ONCE, in a row at the top next to the photo (they replace the menu)
-      const ws=NODES.map(n=>n.el.querySelector('button').offsetWidth), sp=phone?4:14, tot=ws.reduce((a,b)=>a+b,0)+sp*3;
-      const left=phone?54:96; let xx=phone? Math.max(left,w-8-tot) : left; // phone: right-aligned so nothing touches the edge
-      NODES.forEach((n,i)=>{ const x=ease(n,'px',xx+ws[i]/2), y=ease(n,'py',phone?34:44); xx+=ws[i]+sp; n.el.style.left=x+'px'; n.el.style.top=y+'px'; });
+      const ROW=[{el:indiv},...NODES]; // The Individual first, right after the photo
+      const ws=ROW.map(n=>n.el.querySelector('button').offsetWidth), sp=phone?5:14;
+      const left=phone?54:96, maxX=w-8, y0=phone?34:44, lineH=phone?32:44; let xx=left, line=0;
+      ROW.forEach((n,i)=>{ if(xx+ws[i]>maxX && xx>left){ line++; xx=left; } // wraps onto a second line when the screen is too narrow (phones)
+        const x=ease(n,'px',xx+ws[i]/2), y=ease(n,'py',y0+line*lineH); xx+=ws[i]+sp; n.el.style.left=x+'px'; n.el.style.top=y+'px'; });
+      panel.style.top = line ? (phone?70+line*lineH:86+line*lineH)+'px' : '';
     } else {
       const rx=phone?w*0.36:Math.min(w*0.34,400), ry=phone?Math.min(w*0.37,145):Math.min(h*0.33,215), r=ry;
       const open=NODES.find(n=>n.id===openId);

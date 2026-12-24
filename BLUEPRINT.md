@@ -1022,7 +1022,8 @@ Legend: 🔒 Kel's approved words · ✅ Kel approved in review · ✍️ Claude
 ### ✅ Round 4 (2026-12-24)
 - **About is named "The Individual"** (option C, from Kel's old site). The page shows "The Individual" as its title, then the statement "Who says you can't do it all?", the tagline and Kel's write-up.
 - **"Tap to meet me" helps people find it:** now shown under the photo on phones too (it was hidden before), and it pops up when you hover the small photo inside any page (desktop). The photo's screen-reader name: "The Individual: about Kel."
-- **Book a call → Let's Talk:** three landing options shown (A now · B say it back · C title follows the tab). Waiting on Kel's pick.
+- **Book a call → Let's Talk:** three landing options shown; **Kel picked A** (as it is now: the page names the place, the selected tab matches the button).
+- **"The Individual" is its own chip in the top row**, first, right after the photo (Kel). It shows inside pages only; on Home the photo stays the door ("Tap to meet me"). The page itself no longer shows "The Individual" as a title: the headline is "Who says you can't do it all?" again (Kel: clear the title that popped up). On phones the top row wraps onto two lines so all five chips fit.
 
 ### ✅ Round 3 (2026-12-23)
 - **Hosting / MC** now includes shows (Kel): _"Whether it's an event, a launch, a show or a night out, I know how to bring a group together for a night to remember."_ The add-on line (A/B/C) is still Kel's pick; option B was applied by a mis-click and undone.

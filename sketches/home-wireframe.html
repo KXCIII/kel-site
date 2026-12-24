@@ -148,6 +148,7 @@
   .svc-detail dd{margin:.1rem 0 0;color:var(--mid)}
   .svc-detail .btn{padding:.45rem .95rem;font-size:.9rem;border:0;cursor:pointer;font:inherit;font-weight:600}
   .how-title{margin:2.6rem 0 1rem;font-size:1.35rem}
+  .zoom[hidden]{display:none}
   .flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;position:relative}
   .flow::before{content:"";position:absolute;left:6px;right:6px;top:7px;border-top:1.5px solid var(--line)}
   .flow li{position:relative;padding-top:1.5rem}
@@ -349,7 +350,7 @@
       ['','Sidewalk poster','','','previews/lg/t-sidewalk.jpg'],['','Shopping cart','','','previews/lg/t-cart.jpg'],['','Men\'s Health banner','','','previews/lg/t-menshealth.jpg'],
       ['','Patagonia × Tayst','','','previews/lg/t-patagonia.jpg'],['','Ben & Jerry\'s × Tayst: "Compost Cocoa"','','','previews/lg/t-bj.jpg'],['','Compost Cocoa pint','','','previews/lg/t-pint.jpg']]},
     fun:{t:'The Fun',l:'Quick ideas that keep the creative juices flowing.',img:true,b:[
-      ['dove','Dove: "Yes, there\'s other flavors." (animation)','','','previews/lg/dove-animated.mp4'],['','Dove: "Yes, there\'s other flavors."','','','previews/lg/dove-1.png'],['','Dove wrapper','','','previews/lg/dove-3.png'],['','Dove wrapper','','','previews/lg/dove-4.png'],
+      ['dove','Dove: "Yes, there\'s other flavors."','','','previews/lg/dove-animated.mp4',[['previews/lg/dove-1.png','Dove: "Yes, there\'s other flavors."'],['previews/lg/dove-3.png','Dove wrapper'],['previews/lg/dove-4.png','Dove wrapper']]],
       ['ideas','Quick ideas: short spec lines and product copy (more incoming)'],['mic','On the Mic: Boiler Room LA: heds, starting at Kel\'s intro','','',YT]]},
     about:{t:'Who says you can\'t do it all?',l:'The About page: the multicreativity story, the new photo, and the bio.',b:[]},
     talk:{t:'Let\'s Talk',l:'Book a call first; send an inquiry if you prefer.',b:[['book','Book a call','The booking calendar goes here (Section 10).'],['inquiry','Send an inquiry','The inquiry form goes here (Section 10).'],['email','Email','Email + socials.']]},
@@ -391,8 +392,7 @@
       :img?`<figure class="svc-proof">${go?`<button class="proof" data-go="${go}">`:'<div class="proof">'}<img src="${img==='__YT__'?YT:img}" alt="${cap}">${go?'</button>':'</div>'}<figcaption>${cap}${go?' · see it':''}</figcaption></figure>`
                     :`<figure class="svc-proof empty"><div class="proof">${cap||'Proof to add'}</div></figure>`;
     return `<h2>${name}</h2><p class="svc-what">${what}</p>${proof}
-      <dl><dt>Who it's for</dt><dd>${who}</dd><dt>What you get</dt><dd>${get}</dd></dl>
-      <button class="btn" data-go="talk#book">Book a call about this</button>`;
+      <dl><dt>Who it's for</dt><dd>${who}</dd><dt>What you get</dt><dd>${get}</dd></dl>`;
   }
   function selectSvc(i){
     const tabs=[...panel.querySelectorAll('.svc-tab')], d=panel.querySelector('.svc-detail'); if(!d) return;
@@ -410,17 +410,17 @@
     ];
     window.__SV=SV;
     const list=SV.map(([id,name],i)=>`<button class="svc-tab" role="tab" id="b-${id}" data-svc="${i}" aria-selected="${i===0}">${name}</button>`).join('');
-    const steps=[['Talk','A quick intro call. You tell me what you need, I ask the questions that matter.'],['Ideas','I come back with directions, not one guess. We pick together and sharpen it.'],['Make it work','Final copy, content or the night itself, delivered and ready to use. Then I stay in touch.']];
     return `<button class="close" data-close aria-label="Close and go back to the nucleus">Close</button>
       <h1>Services</h1><p class="lede">What you can hire me for. Written for small businesses first. <span class="ph">(Placeholder copy until Section 11)</span></p>
       <div class="svc-split">
         <div class="svc-list" role="tablist" aria-label="Services">${list}</div>
         <div class="svc-detail" role="tabpanel" aria-live="polite">${svcDetail(SV[0])}</div>
       </div>
-      <h2 class="how-title">How I work</h2>
-      <ol class="flow">${steps.map(([h,p])=>`<li><b>${h}</b><span>${p}</span></li>`).join('')}</ol>
       <p class="soft">Not sure which one fits? <button class="linkish" data-go="talk#book">That's what the call is for.</button></p>`;
   }
+  // How I work: lives on Let's Talk (what happens after you reach out)
+  const STEPS=[['Talk','A quick intro call. You tell me what you need, I ask the questions that matter.'],['Ideas','I come back with directions, not one guess. We pick together and sharpen it.'],['Make it work','Final copy, content or the night itself, delivered and ready to use. Then I stay in touch.']];
+  const howWork=()=>`<h2 class="how-title" id="b-how">How I work</h2><ol class="flow">${STEPS.map(([h,p])=>`<li><b>${h}</b><span>${p}</span></li>`).join('')}</ol>`;
   function render(key){
     const P=PAGES[key]; if(!P) return '';
     if(P.custom==='services') return renderServices();
@@ -431,14 +431,15 @@
         <div class="car-nav"><button data-car="-1" aria-label="Previous piece">‹</button><span class="car-count">1 / ${P.b.filter(b=>b[4]).length}</span><button data-car="1" aria-label="Next piece">›</button></div></div>`;
     }
     if(P.cards){ var cardsHtml=`<div class="cards">${P.cards.map(([go,t,m,line,img])=>`<button class="card fl" data-go="${go}"><img src="${img}" alt="${t} key visual"><span class="card-t">${t}</span><span class="card-m">${m}</span><span class="card-l">${line}</span></button>`).join('')}</div>`; }
-    const blocks=P.cards?cardsHtml:P.before?carousel:P.b.map(([id,h,p,go,img])=> P.img
-      ? `<div class="block" ${id?`id="b-${id}"`:''}>${img?`<button class="img zoom" data-zoom="${img}" data-cap="${h.replace(/"/g,'&quot;')}" aria-label="Expand: ${h.replace(/"/g,'&quot;')}">${/\.mp4$/.test(img)?`<video src="${img}" autoplay muted loop playsinline aria-label="${h.replace(/"/g,'&quot;')}"></video>`:`<img src="${img}" alt="${h.replace(/"/g,'&quot;')}" loading="lazy">`}</button>`:`<div class="img">${h}</div>`}<div class="cap">${img?h:(p||'')}</div></div>`
+    const more=x=>x?x.map(([im,c])=>`<button class="zoom" hidden data-zoom="${im}" data-cap="${c.replace(/"/g,'&quot;')}" aria-label="Expand: ${c.replace(/"/g,'&quot;')}"></button>`).join(''):'';
+    const blocks=P.cards?cardsHtml:P.before?carousel:P.b.map(([id,h,p,go,img,x])=> P.img
+      ? `<div class="block" ${id?`id="b-${id}"`:''}>${img?`<button class="img zoom" data-zoom="${img}" data-cap="${h.replace(/"/g,'&quot;')}" aria-label="Expand: ${h.replace(/"/g,'&quot;')}">${/\.mp4$/.test(img)?`<video src="${img}" autoplay muted loop playsinline aria-label="${h.replace(/"/g,'&quot;')}"></video>`:`<img src="${img}" alt="${h.replace(/"/g,'&quot;')}" loading="lazy">`}</button>`:`<div class="img">${h}</div>`}${more(x)}<div class="cap">${img?h:(p||'')}${x?` · ${x.length+1} pieces, tap to see them all`:''}</div></div>`
       : `<div class="block" ${id?`id="b-${id}"`:''}><h2>${go?`<button class="linkish" data-go="${go}">${h}</button>`:h}</h2><p>${p}</p></div>`).join('');
     const story=arr=>(arr||[]).map(([h,p])=>`<section class="story fl"><h2>${h}</h2><p>${p}</p></section>`).join('');
     const facts=P.facts?`<dl class="facts">${P.facts.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`:'';
     return `<button class="close" data-close aria-label="Close and go back to the nucleus">Close</button>
       <h1>${P.t}</h1>${P.m?`<p class="meta">${P.m}</p>`:''}${facts}${P.l?`<p class="lede">${P.l}</p>`:''}${story(P.before)}
-      ${P.before?'<h2 class="work-title">The work</h2>':''}${blocks}${story(P.after)}
+      ${P.before?'<h2 class="work-title">The work</h2>':''}${blocks}${key==='talk'?howWork():''}${story(P.after)}
       ${P.spec?`<p class="cap" style="margin-top:1.6rem">${SPEC}</p>`:''}
       ${P.next?`<div class="end"><button class="linkish" data-go="${P.next[0]}">${P.next[1]}</button></div>`:''}
       ${SOFT[key]?`<p class="soft">${SOFT[key][0]} <button class="linkish" data-go="talk#book">${SOFT[key][1]}</button></p>`:''}`;

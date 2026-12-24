@@ -108,7 +108,7 @@ MCP connectors link Claude to outside services (calendars, hosts, design tools).
 - Primary: **Content Creator**. Secondary: **Copywriter**. The visible title stays "Multicreative Artist".
 - Page title pattern: `Kel | Multicreative Artist · Content Creator & Copywriter`
 
-**Approved bio:** the source of truth is BLUEPRINT.md, Section 1 "Final bio".
+**Approved bio:** About uses **Kel's original write-up** (Kel, 2026-12-23; text in BLUEPRINT.md Section 11, round 3). The Section 1 "Version B" bio stays on file.
 
 ## 3b. Audience & Goals Rules 🔒 (Section 2, locked 2026-12-13)
 

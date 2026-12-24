@@ -182,7 +182,7 @@ Visitors never see this. It's what shows in the browser tab and in Google result
 - **Google description:** _"Kel (Kelvin) is a content creator, copywriter and designer who mixes creativity with strategy. Brands, events, people: let's make something worth sharing."_
 - Service pages use the plain terms too ("Content Creation", "Copywriting"), so each one can show up in searches by itself.
 
-### ✅ Final bio (Version B + your original ending)
+### ✅ Final bio (Version B + your original ending) _(About now uses Kel's original write-up instead, Kel 2026-12-23; see Section 11)_
 _✏️ Line 2 updated 2026-12-18: "designer" → "idea person" (Kel approved)._
 > Hey, I'm Kel.
 > Content creator, copywriter, idea person, and the guy with the mic when the night needs one.
@@ -1019,6 +1019,11 @@ Legend: 🔒 Kel's approved words · ✅ Kel approved in review · ✍️ Claude
 - **Dove Promises** (from Kel's new PDF): Kel's write-up added in full ("mid bite" → "mid-bite"); the three new full-foil wrappers (1290 px) replace the old cut-outs; **the animation stays first** (Kel: don't remove it). Captions use each wrapper's line. _Open: credit (solo or with Aimee)._
 - **Brand Voice:** install card shown again; not installed yet (installs happen on Kel's side).
 
+### ✅ Round 3 (2026-12-23)
+- **Hosting / MC** now includes shows (Kel): _"Whether it's an event, a launch, a show or a night out, I know how to bring a group together for a night to remember."_ The add-on line (A/B/C) is still Kel's pick; option B was applied by a mis-click and undone.
+- **Dove credit** (Kel): _Copywriter: Kelvin Attabuatsi · Editing & Creative Direction: Aimee Hernandez_ (Kel said "Edit/Creative direction").
+- **About = Kel's original write-up** (from the old site), Kel's words with light punctuation only (comma after "Kelvin", space after "…", comma after "one another"). Last line set in bold. **This replaces the Section 1 "Version B" bio on About, on purpose (Kel, 2026-12-23).** Version B stays on file in Section 1.
+
 ---
 
 ## Draft v1 reference (original notes)
@@ -1251,6 +1256,7 @@ _Ideas that belong to a later section. We'll pick them up when we get there._
 - 2026-12-23: 🔒 Section 9 locked (Kel + Claude at 90%; scroll float parked). Motion rules added to CLAUDE.md §4. Section 10 opened with proposals and round 1 questions.
 - 2026-12-23: 🔒 Section 10 locked (Kel + Claude at 90%). Analytics: Cloudflare Web Analytics, set up at go-live. Functionality rules added to CLAUDE.md §5.
 - 2026-12-23: Section 11 opened with a full copy inventory (every line on the site, marked Kel's / approved / Claude's draft / placeholder). Flag: the search description still says "designer".
+- 2026-12-23: Section 1 bio reopened on purpose: About uses Kel's original write-up instead of Version B (Kel asked). Hosting adds shows; Dove credited (Kel copy, Aimee editing + creative direction).
 - 2026-12-19: Section 9 round 2: the four sections now appear once (the nucleus is the menu; a top row when a topic is open; header menu and bottom dock removed). Scroll float parked to revisit.
 - 2026-12-19: Section 9 → sketch v8: invisible threads (changes Section 5's faint threads, on purpose), wake-up moment, one lit line per case study, gentle float-in, carousel for the work; 3D skipped.
 - 2026-12-19: 🔒 Section 8 locked. Imagery rules added to CLAUDE.md §4. Section 9 opened with five motion proposals.

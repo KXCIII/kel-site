@@ -145,7 +145,7 @@ _Kel asked for a full pass over every page and function, because some things may
 ### ❓ Kel's calls (remaining)
 1. ~~Book a call~~ ✅
 2. ~~**Services:** split view + one Book a call; How I work moves to Let's Talk?~~ ✅ 2026-12-23: per-service "Book a call about this" dropped; How I work now on Let's Talk (applied in the sketch).
-3. **Campaigns:** visual cards (my pick) or cut? _Kel asked for a visual example (2026-12-23); side-by-side shown, waiting on the pick._
+3. ~~**Campaigns:** visual cards (my pick) or cut?~~ ✅ 2026-12-23: **keep the cards** (key visual, title, year and style, headline line; tap opens the case study). Already in the sketch.
 4. ~~**The Fun:** Dove as one item~~ ✅ 2026-12-23: Dove is its own single item (animation leads; the stills open inside it, 4 pieces). Taco Bell and the movie posters get added as their own items when they arrive.
 5. **About:** the photo means About everywhere; "Kel" and Close go home?
 
@@ -1089,7 +1089,7 @@ _Ideas that belong to a later section. We'll pick them up when we get there._
 - 2026-12-20: Review round 1 applied: header-only Book a call + soft lines; spec credits de-duplicated; hint folded into wake-up; Hosting clip plays in Services; phone bottom bar retired; Campaigns shown as visual cards. New work incoming: Taco Bell packet + movie posters.
 - 2026-12-20: Whole-site review written (repeats, near-empty pages, About access, Services trim, functions). Waiting on Kel's calls before Section 10.
 - 2026-12-23: Project moved to a permanent folder (Documents/kel-site). Git repository started; first save point committed and pushed to a **private** GitHub repository, https://github.com/KXCIII/kel-site. Repository only: nothing published, go-live hold unchanged.
-- 2026-12-23: Whole-site review: Services drops the per-service Book a call (header + soft line only); How I work moves to Let's Talk; Dove becomes one item in The Fun. Q3 (cards vs cut) and Q5 (photo opens About) still open.
+- 2026-12-23: Whole-site review: Services drops the per-service Book a call (header + soft line only); How I work moves to Let's Talk; Dove becomes one item in The Fun. Q3: Kel picked the visual cards for Campaigns. Q5 (photo opens About) still open.
 - 2026-12-19: Section 9 round 2: the four sections now appear once (the nucleus is the menu; a top row when a topic is open; header menu and bottom dock removed). Scroll float parked to revisit.
 - 2026-12-19: Section 9 → sketch v8: invisible threads (changes Section 5's faint threads, on purpose), wake-up moment, one lit line per case study, gentle float-in, carousel for the work; 3D skipped.
 - 2026-12-19: 🔒 Section 8 locked. Imagery rules added to CLAUDE.md §4. Section 9 opened with five motion proposals.

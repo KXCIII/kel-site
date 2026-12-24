@@ -149,6 +149,8 @@
   .svc-detail .btn{padding:.45rem .95rem;font-size:.9rem;border:0;cursor:pointer;font:inherit;font-weight:600}
   .how-title{margin:2.6rem 0 1rem;font-size:1.35rem}
   .zoom[hidden]{display:none}
+  .wu{max-width:62ch;margin:.9rem 0 0;line-height:1.6}
+  .wu .credit{display:block;margin-top:.7rem;font-size:.85rem;color:var(--mid)}
   .flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;position:relative}
   .flow::before{content:"";position:absolute;left:6px;right:6px;top:7px;border-top:1.5px solid var(--line)}
   .flow li{position:relative;padding-top:1.5rem}
@@ -328,7 +330,7 @@
   const PAGES={
     services:{t:'Services',custom:'services'},
     campaigns:{t:'Campaigns',l:'Ads, start to finish. Pick one.',cards:[['playstation','PlayStation','2023 · OOH + Social + Print + Rebrand','"No changes. Just improvements."','previews/lg/ps-billboard.jpg'],['tayst','Tayst Coffee Roaster','2024 · OOH + Social + Partnership + Rebrand','"Don\'t give up your seat."','previews/lg/t-bus.jpg']],b:[]},
-    playstation:{t:'PlayStation: Timelessly ahead.',facts:[['Client','PlayStation'],['Project style','OOH + Social + Print + Rebrand'],['Year','2023'],['Credits','Copywriter: Kel · Creative Director: Aimee Hernandez']],
+    playstation:{t:'PlayStation: Timelessly ahead.',facts:[['Client','PlayStation'],['Project style','OOH + Social + Print + Rebrand'],['Year','2023'],['Credits','Copywriter: Kelvin Attabuatsi · Creative Director: Aimee Hernandez']],
       before:[['The context','Since the early \'90s, Sony has commanded the gaming industry. From fresh classics like Crash Bandicoot to Final Fantasy, PlayStation has entertained millions of people worldwide. With its fifth-generation console, PlayStation showed us once again that innovation never goes out of style.'],
               ['The idea','This is what innovation is about. Aimee and I wanted to show how we see innovation, and we built the whole campaign on one motto: <strong>Innovation Beyond Boundaries.</strong> We brought it to life across print, OOH and social, with one line that stretches across every product: <em>No changes. Just improvements.</em>'],
               ['The manifesto','<q class="litline">History has shown us that in order to survive, we must continue to reinvent ourselves. Evolution is hardcoded within our DNA and our products. Sony is seamlessly intertwined with the future of gaming. So while the competition attempts to close in, we branch out. That is the beauty of Sony Gaming: innovation beyond boundaries.</q>']],
@@ -339,7 +341,7 @@
       ['','Poster: "Sound You Can Feel"','','','previews/lg/ps-sound.jpg'],['','Poster: "Outpace Evolution"','','','previews/lg/ps-evolution.jpg'],
       ['','Banner: "No Changes. Just Eye Tracking."','','','previews/lg/ps-eye.jpg'],['','Banner: "No Changes. Just Haptic Feedback."','','','previews/lg/ps-haptic.jpg'],
       ['','Event: Universal Studios × The Walking Dead VR','','','previews/lg/ps-universal.jpg']]},
-    tayst:{t:'Tayst: Genuine flavor, genuine product.',facts:[['Client','Tayst Coffee Roaster'],['Project style','OOH + Social + Partnership + Rebrand'],['Year','2024'],['Credits','Copywriter: Kel · Creative Director: Aimee Hernandez']],
+    tayst:{t:'Tayst: Genuine flavor, genuine product.',facts:[['Client','Tayst Coffee Roaster'],['Project style','OOH + Social + Partnership + Rebrand'],['Year','2024'],['Credits','Copywriter: Kelvin Attabuatsi · Creative Director: Aimee Hernandez']],
       before:[['The context','Tayst\'s mission is clear: flavor for all to enjoy… sustainably. The company prides itself on delivering rich, ethically sourced coffee.'],
               ['The thinking','A bold coffee deserves a bold rebrand campaign. Working on this one reminded me why I love advertising: the campaign changed with every meeting. At first, we focused on how people weren\'t being sustainable enough and needed to take more action in their everyday lives. Over time, we realized most people already know. Most try to do the right thing. They just need to be reminded, and guided.'],
               ['The idea','<span class="litline">So how else would we do it than by respectfully calling them out?</span> The out-of-home ads, brought to life by Aimee Hernandez, tell people that if they have to make a choice, it should be Tayst. Every piece signs off the same way: <em>Fuel your fight.</em>']],
@@ -349,8 +351,9 @@
       ['','Bus shelter: "Don\'t give up your seat."','','','previews/lg/t-bus.jpg'],['','Subway: "Good people drink Tayst."','','','previews/lg/t-subway.jpg'],
       ['','Sidewalk poster','','','previews/lg/t-sidewalk.jpg'],['','Shopping cart','','','previews/lg/t-cart.jpg'],['','Men\'s Health banner','','','previews/lg/t-menshealth.jpg'],
       ['','Patagonia × Tayst','','','previews/lg/t-patagonia.jpg'],['','Ben & Jerry\'s × Tayst: "Compost Cocoa"','','','previews/lg/t-bj.jpg'],['','Compost Cocoa pint','','','previews/lg/t-pint.jpg']]},
-    fun:{t:'The Fun',l:'Quick ideas that keep the creative juices flowing.',img:true,b:[
+    fun:{t:'The Fun',l:'Quick ideas that keep the creative juices flowing.',img:true,spec:'Spec work. Not affiliated with or produced for these brands.',b:[
       ['dove','Dove: "Yes, there\'s other flavors."','','','previews/lg/dove-animated.mp4',[['previews/lg/dove-1.png','Dove: "Yes, there\'s other flavors."'],['previews/lg/dove-3.png','Dove wrapper'],['previews/lg/dove-4.png','Dove wrapper']]],
+['tacobell','Taco Bell: The Sauce Packets','A sauce packet is the smallest ad surface there is. A few words, a couple of seconds to make a statement, and it either lands or it doesn’t. So I wrote one voice across all four heat levels, with each packet doing a different job. Mild plays with your head. “It’s only spicy if you believe it.” Hot wants you to think twice. “Let’s keep things mild.” Fire sends you to quench the heat. “This calls for a Baja Blast.” And Diablo doesn’t explain anything. It just dares you. “Yearn for the burn.”<span class="credit">Copywriter: Kelvin Attabuatsi</span>','','previews/lg/tb-packets.jpg',[['previews/lg/tb-mild.jpg','Mild: “It’s only spicy if you believe it.”'],['previews/lg/tb-hot.jpg','Hot: “Let’s keep things mild.”'],['previews/lg/tb-fire.jpg','Fire: “This calls for a Baja Blast.”'],['previews/lg/tb-diablo.jpg','Diablo: “Yearn for the burn.”']]],
       ['ideas','Quick ideas: short spec lines and product copy (more incoming)'],['mic','On the Mic: Boiler Room LA: heds, starting at Kel\'s intro','','',YT]]},
     about:{t:'Who says you can\'t do it all?',l:'The About page: the multicreativity story, the new photo, and the bio.',b:[]},
     talk:{t:'Let\'s Talk',l:'Book a call first; send an inquiry if you prefer.',b:[['book','Book a call','The booking calendar goes here (Section 10).'],['inquiry','Send an inquiry','The inquiry form goes here (Section 10).'],['email','Email','Email + socials.']]},
@@ -359,7 +362,7 @@
   const NODES=[
     {id:'services',label:'Services',hint:'What you can hire me for',opts:[['Copywriting & Creative Concepts','services#copy',0,'Taglines, headlines and campaign ideas people remember.'],['Content Creation','services#content',0,'Content for your channels, built around your brand.'],['Hosting / MC','services#hosting',0,'Events, stages and live moments with energy.'],['Writing','services#writing',0,'Website words, bios, anything that needs to read right.']]},
     {id:'campaigns',label:'Campaigns',hint:'Ads, start to finish',opts:[['PlayStation','playstation','previews/playstation.jpg','"No changes. Just improvements."'],['Tayst','tayst','previews/tayst.jpg','"Don\'t give up your seat."']]},
-    {id:'fun',label:'The Fun',hint:'Quick ideas + on the mic',opts:[['Dove wrappers','fun#dove','previews/dove.jpg','"Yes, there\'s other flavors."'],['Quick ideas','fun#ideas',0,'Short spec lines and product copy.'],['On the Mic','fun#mic',YT,'Boiler Room LA: heds']]},
+    {id:'fun',label:'The Fun',hint:'Quick ideas + on the mic',opts:[['Dove wrappers','fun#dove','previews/dove.jpg','"Yes, there\'s other flavors."'],['Taco Bell packets','fun#tacobell','previews/tacobell.jpg','"Yearn for the burn."'],['Quick ideas','fun#ideas',0,'Short spec lines and product copy.'],['On the Mic','fun#mic',YT,'Boiler Room LA: heds']]},
     {id:'talk',label:"Let's Talk",hint:'Book a quick intro call',action:true,opts:[['Book a call','talk#book',0,'A quick intro call. No pressure.'],['Send an inquiry','talk#inquiry',0,'Tell me about the project.'],['Email','talk#email',0,'Prefer email? That works too.']]},
   ];
   const ANG=[-62,18,138,212];
@@ -433,14 +436,14 @@
     if(P.cards){ var cardsHtml=`<div class="cards">${P.cards.map(([go,t,m,line,img])=>`<button class="card fl" data-go="${go}"><img src="${img}" alt="${t} key visual"><span class="card-t">${t}</span><span class="card-m">${m}</span><span class="card-l">${line}</span></button>`).join('')}</div>`; }
     const more=x=>x?x.map(([im,c])=>`<button class="zoom" hidden data-zoom="${im}" data-cap="${c.replace(/"/g,'&quot;')}" aria-label="Expand: ${c.replace(/"/g,'&quot;')}"></button>`).join(''):'';
     const blocks=P.cards?cardsHtml:P.before?carousel:P.b.map(([id,h,p,go,img,x])=> P.img
-      ? `<div class="block" ${id?`id="b-${id}"`:''}>${img?`<button class="img zoom" data-zoom="${img}" data-cap="${h.replace(/"/g,'&quot;')}" aria-label="Expand: ${h.replace(/"/g,'&quot;')}">${/\.mp4$/.test(img)?`<video src="${img}" autoplay muted loop playsinline aria-label="${h.replace(/"/g,'&quot;')}"></video>`:`<img src="${img}" alt="${h.replace(/"/g,'&quot;')}" loading="lazy">`}</button>`:`<div class="img">${h}</div>`}${more(x)}<div class="cap">${img?h:(p||'')}${x?` · ${x.length+1} pieces, tap to see them all`:''}</div></div>`
+      ? `<div class="block" ${id?`id="b-${id}"`:''}>${img?`<button class="img zoom" data-zoom="${img}" data-cap="${h.replace(/"/g,'&quot;')}" aria-label="Expand: ${h.replace(/"/g,'&quot;')}">${/\.mp4$/.test(img)?`<video src="${img}" autoplay muted loop playsinline aria-label="${h.replace(/"/g,'&quot;')}"></video>`:`<img src="${img}" alt="${h.replace(/"/g,'&quot;')}" loading="lazy">`}</button>`:`<div class="img">${h}</div>`}${more(x)}<div class="cap">${img?h:(p||'')}${x?` · ${x.length+1} pieces, tap to see them all`:''}</div>${img&&p?`<p class="wu">${p}</p>`:''}</div>`
       : `<div class="block" ${id?`id="b-${id}"`:''}><h2>${go?`<button class="linkish" data-go="${go}">${h}</button>`:h}</h2><p>${p}</p></div>`).join('');
     const story=arr=>(arr||[]).map(([h,p])=>`<section class="story fl"><h2>${h}</h2><p>${p}</p></section>`).join('');
     const facts=P.facts?`<dl class="facts">${P.facts.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`:'';
     return `<button class="close" data-close aria-label="Close and go back to the nucleus">Close</button>
       <h1>${P.t}</h1>${P.m?`<p class="meta">${P.m}</p>`:''}${facts}${P.l?`<p class="lede">${P.l}</p>`:''}${story(P.before)}
       ${P.before?'<h2 class="work-title">The work</h2>':''}${blocks}${key==='talk'?howWork():''}${story(P.after)}
-      ${P.spec?`<p class="cap" style="margin-top:1.6rem">${SPEC}</p>`:''}
+      ${P.spec?`<p class="cap" style="margin-top:1.6rem">${P.spec===true?SPEC:P.spec}</p>`:''}
       ${P.next?`<div class="end"><button class="linkish" data-go="${P.next[0]}">${P.next[1]}</button></div>`:''}
       ${SOFT[key]?`<p class="soft">${SOFT[key][0]} <button class="linkish" data-go="talk#book">${SOFT[key][1]}</button></p>`:''}`;
   }

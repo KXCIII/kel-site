@@ -21,7 +21,7 @@ Status: ⬜ Not started · 🟡 In progress · 🔒 Locked
 | 8 | **Imagery & Media Style**: photos, video, icons | 🔒 Locked | 92% | — (photo incoming) |
 | 9 | **Motion & Interaction** | 🔒 Locked | 90% | — (scroll float parked on the Register) |
 | 10 | **Functionality**: booking, inquiry form, filters, embeds, analytics | 🔒 Locked | 90% | — (email, phone, Calendly setup, form service on the Register) |
-| 11 | **Copy**: the words on every page | ⬜ | — | Sections 1 & 4 |
+| 11 | **Copy**: the words on every page | 🟡 In progress | ~30% | Kel's answers, round 1 |
 | 12 | **Mobile & Accessibility** | ⬜ | — | Section 5 |
 | 13 | **SEO & Social Sharing** | ⬜ | — | Section 1 |
 | 14 | **Tech, Hosting & Domain** | 🟡 | ~70% | Confirm host |
@@ -968,6 +968,44 @@ Kel: "Yes, go ahead and lock it." Claude: 90%. On the Register: business email +
 
 ---
 
+## Section 11: Copy 🟡 _(in progress, ~30%)_
+
+_Every word a visitor reads. The rules: Kel's voice (§3: first person, relaxed, bold and few words, one witty touch per section, smart first, funny second); Kel's own words wherever they exist (copy-edit, never invent); anything Claude drafts is marked ✍️ and needs Kel's yes. Sentence case, no all caps._
+
+### 🗂️ Copy inventory (everything on the site today)
+Legend: 🔒 Kel's approved words · ✅ Kel approved in review · ✍️ Claude's draft, needs Kel · ⬜ placeholder, needs writing
+
+| Where | What it says now | Status |
+|---|---|---|
+| **Header** | Kel · Multicreative Artist · Book a call | 🔒 |
+| **Tagline** | _Not on the site yet._ Front-runners: "Jack of all trades. 'Master' of some." / "Left brain. Right brain. Both on your side." | ⬜ pick + placement |
+| **Home nodes** | Services · Campaigns · The Fun · Let's Talk | ⬜ names were placeholders (§3d) |
+| **Home node hints** | What you can hire me for · Ads, start to finish · Spec ideas + on the mic · Book a quick intro call | ✍️ |
+| **Photo** | Tap to meet me | ✍️ |
+| **Footer** | Based in Orange County, CA · Working everywhere · Email · Phone | ✍️ |
+| **Services intro** | "What you can hire me for. Written for small businesses first." | ⬜ (the second sentence was a note to us, not copy) |
+| **Services: 4 offers** | What it is · Who it's for · What you get, for Copywriting & Creative Concepts, Content Creation, Hosting / MC, Writing | ✍️ all drafts |
+| **Services closing** | "Not sure which one fits? That's what the call is for." | ✍️ |
+| **Campaigns** | "Ads, start to finish. Pick one." + cards | ✍️ intro · 🔒 card lines |
+| **Case studies** | PlayStation + Tayst write-ups, titles, lit lines | ✅ approved 2026-12-19 |
+| **The Fun** | "Quick ideas that keep the creative juices flowing." | ✍️ (from the old site's spirit) |
+| **The Fun pieces** | Dove line · Taco Bell write-up · movie poster write-ups | 🔒 / ✅ |
+| **About** | Headline "Who says you can't do it all?" · bio · languages | 🔒 headline + bio · ⬜ languages line · ⬜ rest of the page |
+| **Let's Talk** | "Book a call first; send an inquiry if you prefer. I reply within one business day." · tab lines · "Prefer email or a quick call?" | ✍️ (reply line ✅) |
+| **How I work** | Talk · Ideas · Make it work (+ one line each) | ✍️ |
+| **Inquiry form** | Labels, "Sent. I reply within one business day.", error line | ✍️ |
+| **Soft lines** | Like what you see? Let's make yours. · Want this for your brand? Let's talk. · Got a wild idea? Let's talk. · Sounds like a fit? Let's talk. | ✍️ |
+| **Spec labels** | "Spec campaign. Not affiliated with or produced for the brand." · "Spec work. Not affiliated with or produced for these brands." | ✅ rule (§3c) |
+| **Search description** (Section 13) | Still says "designer" | ⚠️ must change: never "designer" (§3) |
+
+### ❓ Round 1 questions (2026-12-23)
+1. Tagline: which one, and where it lives.
+2. Page names: keep or rename.
+3. Services: Claude drafts in Kel's voice for review, or Kel writes first.
+4. Brand Voice plugin (toolkit §2b, suggested for this stage).
+
+---
+
 ## Draft v1 reference (original notes)
 
 **One creative, every angle.** A personal site under your own name that positions you as the go-to creative — the person brands, event planners and individuals call when they need ideas brought to life, whether that's words, content, design, or a mic in hand.
@@ -1197,6 +1235,7 @@ _Ideas that belong to a later section. We'll pick them up when we get there._
 - 2026-12-23: Section 5 reopened on purpose by Kel: clicking a node now goes **straight to its page** (no options list on Home; no first-visit hint). **‹ Back** added top-left of every page: steps back through what you opened; from a shared link it goes up a level (piece → its section → Home). Close stays top-right. Tested with real clicks, desktop + phone.
 - 2026-12-23: 🔒 Section 9 locked (Kel + Claude at 90%; scroll float parked). Motion rules added to CLAUDE.md §4. Section 10 opened with proposals and round 1 questions.
 - 2026-12-23: 🔒 Section 10 locked (Kel + Claude at 90%). Analytics: Cloudflare Web Analytics, set up at go-live. Functionality rules added to CLAUDE.md §5.
+- 2026-12-23: Section 11 opened with a full copy inventory (every line on the site, marked Kel's / approved / Claude's draft / placeholder). Flag: the search description still says "designer".
 - 2026-12-19: Section 9 round 2: the four sections now appear once (the nucleus is the menu; a top row when a topic is open; header menu and bottom dock removed). Scroll float parked to revisit.
 - 2026-12-19: Section 9 → sketch v8: invisible threads (changes Section 5's faint threads, on purpose), wake-up moment, one lit line per case study, gentle float-in, carousel for the work; 3D skipped.
 - 2026-12-19: 🔒 Section 8 locked. Imagery rules added to CLAUDE.md §4. Section 9 opened with five motion proposals.

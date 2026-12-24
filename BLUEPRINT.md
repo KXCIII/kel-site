@@ -924,6 +924,12 @@ _Plan details (free-tier limits) get re-checked at build start; plans change._
 ### ❓ Open (round 3)
 - Budget field: optional free-text "budget in mind?" vs none.
 - Phone: personal number or a free Google Voice number (Kel sets it up; not set up yet).
+
+### 🔎 Fiverr profile check (2026-12-23, fiverr.com/kelvin_atta, read in the browser)
+- **Title:** Copywriter, Content Strategist. 3 gigs; 2 shown: captions, headlines and ad copy, and taglines and headlines, each **from $15 / project**. Average response time shown: 5 hours. No reviews shown.
+- **For pricing later:** $15 is a Fiverr entry price; it shouldn't anchor the site's local small-business pricing. Supports "Let's talk" for now.
+- **New facts for About (Section 11, from Kel's own profile):** speaks **English, Italian, Spanish**; **Brand Manager (freelance), LifeShack**, Oct 2023 – Feb 2024 (ideation, content creation to drive app users, influencer sourcing). _Kel to confirm before use._
+- **Flag:** the Fiverr portfolio's PlayStation piece ("Innovation Beyond Boundaries") doesn't say it's spec. Worth adding "Spec campaign, not affiliated with PlayStation" there too.
 - Instagram: leave off, or make a public/work account later.
 
 ---

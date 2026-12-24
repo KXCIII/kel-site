@@ -209,6 +209,15 @@ MCP connectors link Claude to outside services (calendars, hosts, design tools).
 9. **No secrets** (keys, passwords) in browser code or in the repository.
 10. **Save points.** The project is in git, on Kel's GitHub repository `KXCIII/kel-site` (set up 2026-12-23; **made public by Kel 2026-12-23** to share with other devs). Commit at every milestone (each section locked, plan approved, v1, polish, tests pass) and push to it. Because the repository is public, **never commit secrets, contact details or anything Kel hasn't approved for public view**. GitHub Pages stays **off** (go-live hold, §2c): a public repo is not a live site. Commits use Kel's GitHub no-reply email, never a personal one.
 
+### Functionality rules 🔒 (Section 10, locked 2026-12-23)
+11. **Let's Talk = two tabs:** Book a call (default) and Send an inquiry, switched in place; the reply line _"I reply within one business day."_; "Prefer email or a quick call?" under both; How I work below.
+12. **Booking:** Calendly embed, one 20-minute video intro call. No connector; Kel owns the account.
+13. **Inquiry form:** name and email (required) · who are you (a local business / a brand / an event / individual) · what do you need (the services + "not sure yet") · when do you need it by (optional date, no past dates) · about the project (required) · references (optional upload, or a share-a-link field, decided at go-live). **No budget question** (budget is for the call). One plain error line; one-line confirmation in place. Send is ink, never violet.
+14. **Pricing:** "Let's talk." No prices on the site until Kel sets them.
+15. **Contact:** email and phone, tap-to-use on phones. No Instagram (private), no Fiverr link (no buyers yet) until Kel says so.
+16. **Analytics: Cloudflare Web Analytics** (no cookies, no banner), switched on at go-live.
+17. **Spam protection** on the form; visitor data goes only to the form and booking services (§2d rule 7).
+
 ## 6. Review Checklist (run on every update)
 
 - [ ] Matches the locked decisions in BLUEPRINT.md

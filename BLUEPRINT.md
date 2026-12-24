@@ -20,7 +20,7 @@ Status: ⬜ Not started · 🟡 In progress · 🔒 Locked
 | 7 | **Color** | 🔒 Locked | 92% | — |
 | 8 | **Imagery & Media Style**: photos, video, icons | 🔒 Locked | 92% | — (photo incoming) |
 | 9 | **Motion & Interaction** | 🔒 Locked | 90% | — (scroll float parked on the Register) |
-| 10 | **Functionality**: booking, inquiry form, filters, embeds, analytics | 🟡 Ready to lock | ~90% | Analytics OK + Kel's confidence |
+| 10 | **Functionality**: booking, inquiry form, filters, embeds, analytics | 🔒 Locked | 90% | — (email, phone, Calendly setup, form service on the Register) |
 | 11 | **Copy**: the words on every page | ⬜ | — | Sections 1 & 4 |
 | 12 | **Mobile & Accessibility** | ⬜ | — | Section 5 |
 | 13 | **SEO & Social Sharing** | ⬜ | — | Section 1 |
@@ -52,6 +52,7 @@ _Everything still to review, finish, or revisit, sorted by section. Checked at t
 | **4. Site map** | Book-a-call level: revisit A vs. B vs. middle ground | To revisit | End review |
 | **10. Functionality** | Business email: Gmail as is / forward from the name domain / buy workwithktoday.com; phone: Google Voice or personal | Kel's call | Before build |
 | **10. Functionality** | Kel sets up Calendly (free): one 20-min video intro call; Claude embeds it at build | To complete | Before build |
+| **14. Hosting** | Cloudflare account (Kel creates it; Claude guides): host the site on Pages and switch on Web Analytics | Go-live | Go-live |
 | **14. Hosting** | Form service: email delivery, file uploads or a share-a-link field, spam protection | Decide at go-live review | Go-live |
 | **12. Mobile & Accessibility** | ~~Sticky ‹ Back / Close float over the text when you scroll~~ ✅ 2026-12-23: frosted strip added | Polish | Done |
 | **5. Interface** | ~~**Node click on Home**~~ ✅ 2026-12-23: **A, straight to the page** (Kel: "perfect"), plus a **‹ Back** button on every page | Kel's call | Done |
@@ -884,7 +885,7 @@ Kel: "Lock 9, start 10." Claude: 90%. Parked: the scroll float (on the Register 
 
 ---
 
-## Section 10: Functionality 🟡 _(in progress, ~55%)_
+## Section 10: Functionality 🔒 _(locked 2026-12-23, both ≥90%)_
 
 _What the site has to **do**: get a visitor from "I like this" to a booked call or a sent inquiry with no friction. The live site uses no connectors; these are services the page embeds or links to (CLAUDE.md §2d)._
 
@@ -955,6 +956,15 @@ _Plan details (free-tier limits) get re-checked at build start; plans change._
 - **New facts for About (Section 11, from Kel's own profile):** speaks **English, Italian, Spanish** → **goes on the About page** with the bio, as a personal bit (Kel, 2026-12-23; not in the approved bio yet; how fluent in each to confirm). ~~LifeShack~~ **left off the site** (Kel: "very minimal… didn't do much").
 - **Flag:** the Fiverr portfolio's PlayStation piece ("Innovation Beyond Boundaries") doesn't say it's spec. Worth adding "Spec campaign, not affiliated with PlayStation" there too.
 - Instagram: leave off, or make a public/work account later.
+
+---
+
+### ✅ Decided (round 5, 2026-12-23)
+- **Analytics: Cloudflare Web Analytics** (Kel: "I love that"). Free, no cookies, no cookie banner. Counts visits and page views to track visitors → calls → inquiries.
+- **Account setup waits for go-live:** Kel asked Claude to create the account now. Claude can't set the password or verification for Kel's account, and the tracker needs the live site's address (the domain is still undecided), so there's nothing to measure yet. At the go-live review, the same Cloudflare account can host the site (Cloudflare Pages) and turn analytics on with one switch.
+
+### 🔒 Locked (2026-12-23)
+Kel: "Yes, go ahead and lock it." Claude: 90%. On the Register: business email + phone, Calendly setup, form service and file sharing, the Cloudflare account at go-live.
 
 ---
 
@@ -1186,6 +1196,7 @@ _Ideas that belong to a later section. We'll pick them up when we get there._
 - 2026-12-23: Kel asked whether clicking a node (e.g. The Fun) should go straight to its page. Built three to compare (?nav=A|B|C) with a sketch-only switcher on Home; tested with real clicks on desktop and phone. Current behavior (C) stays the default until Kel picks.
 - 2026-12-23: Section 5 reopened on purpose by Kel: clicking a node now goes **straight to its page** (no options list on Home; no first-visit hint). **‹ Back** added top-left of every page: steps back through what you opened; from a shared link it goes up a level (piece → its section → Home). Close stays top-right. Tested with real clicks, desktop + phone.
 - 2026-12-23: 🔒 Section 9 locked (Kel + Claude at 90%; scroll float parked). Motion rules added to CLAUDE.md §4. Section 10 opened with proposals and round 1 questions.
+- 2026-12-23: 🔒 Section 10 locked (Kel + Claude at 90%). Analytics: Cloudflare Web Analytics, set up at go-live. Functionality rules added to CLAUDE.md §5.
 - 2026-12-19: Section 9 round 2: the four sections now appear once (the nucleus is the menu; a top row when a topic is open; header menu and bottom dock removed). Scroll float parked to revisit.
 - 2026-12-19: Section 9 → sketch v8: invisible threads (changes Section 5's faint threads, on purpose), wake-up moment, one lit line per case study, gentle float-in, carousel for the work; 3D skipped.
 - 2026-12-19: 🔒 Section 8 locked. Imagery rules added to CLAUDE.md §4. Section 9 opened with five motion proposals.

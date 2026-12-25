@@ -125,7 +125,7 @@ MCP connectors link Claude to outside services (calendars, hosts, design tools).
 - **Case study format:** title line (e.g. "PlayStation: Timelessly ahead.") → facts row (Client · Project style · Year · Credits) → the story in short sections (context, thinking, idea…) → The work (each piece standalone, captioned, expandable) → the rest of the story (event, partnerships, behind it) → spec label → next campaign + Book a call. **Use Kel's own words**; copy-edit, never invent. Any line Claude adds is flagged for Kel.
 - **All brand work (campaigns and The Fun) is labeled spec**, e.g. _"Spec campaign. Not affiliated with or produced for [brand]."_
 - **Credit Aimee on every piece she worked on:** _Copywriter: Kelvin Attabuatsi · Creative Director: Aimee Hernandez_. **Every Copywriter credit uses Kel's full name, Kelvin Attabuatsi** (Kel, 2026-12-23). Solo pieces: _Copywriter: Kelvin Attabuatsi_.
-- **PlayStation pieces are shown standalone**, each as its own item.
+- **PlayStation pieces are shown standalone**, each as its own item. **Pictures that belong to a story section sit with it** (Kel, 2026-12-24): partnership and event images go beside their section (under it on phones), not in the standalone carousel.
 - **Universal event copy, fixed and approved:** _The Walking Dead: Saints & Sinners_ · "Universal Studios" · no doubled "the the" · **"VR"** (not VR2).
 - **Hosting:** embed the Boiler Room LA: heds videos (WondaGurl t_7AbjAEJAU · DJ Sliink HaLqe-Jraz4 · The Glitch Mob qC7yjEyom3w) starting at Kel's moments. Never re-cut Boiler Room's footage. **They live in Services → Hosting / MC as its proof** (Kel, 2026-12-24), not in The Fun.
 - **Content creation:** option C. Copywriting leads; content work is added as it's made.

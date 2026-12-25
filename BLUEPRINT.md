@@ -21,7 +21,7 @@ Status: ⬜ Not started · 🟡 In progress · 🔒 Locked
 | 8 | **Imagery & Media Style**: photos, video, icons | 🔒 Locked | 92% | — (photo incoming) |
 | 9 | **Motion & Interaction** | 🔒 Locked | 90% | — (scroll float parked on the Register) |
 | 10 | **Functionality**: booking, inquiry form, filters, embeds, analytics | 🔒 Locked | 90% | — (email, phone, Calendly setup, form service on the Register) |
-| 11 | **Copy**: the words on every page | 🟡 In progress | ~72% | The Fun soft line, service details |
+| 11 | **Copy**: the words on every page | 🟡 In progress | ~75% | The Fun soft line, languages line, service details |
 | 12 | **Mobile & Accessibility** | ⬜ | — | Section 5 |
 | 13 | **SEO & Social Sharing** | ⬜ | — | Section 1 |
 | 14 | **Tech, Hosting & Domain** | 🟡 | ~70% | Confirm host |
@@ -1019,6 +1019,12 @@ Legend: 🔒 Kel's approved words · ✅ Kel approved in review · ✍️ Claude
 - **Content Creation, Writing:** current lines kept (Kel: "they are ok").
 - **Dove Promises** (from Kel's new PDF): Kel's write-up added in full ("mid bite" → "mid-bite"); the three new full-foil wrappers (1290 px) replace the old cut-outs; **the animation stays first** (Kel: don't remove it). Captions use each wrapper's line. _Open: credit (solo or with Aimee)._
 - **Brand Voice:** install card shown again; not installed yet (installs happen on Kel's side).
+
+### ✅ Round 7 (2026-12-24)
+- **Campaigns soft line approved** ("From idea to campaign. Let's make yours.") and the glass pill buttons approved (Kel: "glossy and clear").
+- **Pictures sit with their story** (Kel): on Tayst, the Patagonia × Tayst and Ben & Jerry's × Tayst banners now sit beside "The partnerships" (stacked, to the right on desktop, under the text on phones), and the Compost Cocoa pint sits beside its quote. They're out of the standalone carousel, which now holds the five campaign pieces (1/5). **Same fix on PlayStation:** the Universal Studios event photo sits beside "The event", and the carousel holds the six standalone pieces. Every picture still expands and the lightbox still walks through all of them.
+- **The Fun soft line:** Kel likes the current one ("Got a wild idea? Let's talk.") and likes the idea behind option D; rewordings of D offered. _Open._
+- **Languages line:** Kel unsure it helps; options offered (keep, move, or cut). _Open._
 
 ### ✅ Round 6 (2026-12-24)
 - **The Individual:** the tagline line under the headline ("Left brain. Right brain. Both on your side.") is removed from the page (Kel). The tagline stays on file for search info and elsewhere.

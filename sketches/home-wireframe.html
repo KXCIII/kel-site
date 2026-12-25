@@ -100,6 +100,15 @@
   .story{max-width:62ch;margin:0 0 1.5rem}
   .story h2{font-size:1.15rem;margin:0 0 .35rem}
   .story p{margin:0;color:var(--mid);line-height:1.65}
+.story.with-art{max-width:none;display:grid;gap:1rem 1.6rem;align-items:center}
+  .story-text{max-width:62ch}
+  .story-art{display:grid;gap:.8rem;grid-template-columns:1fr}
+  .story-art figure{margin:0}
+  .panel .story-art .img{aspect-ratio:auto;min-height:0;margin:0;display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:14px;overflow:hidden;box-shadow:0 18px 40px -22px rgba(20,21,26,.45)}
+  .panel .story-art .img img{width:100%;max-height:none;height:auto}
+  .story-art img{display:block;width:100%;height:auto}
+  .story-art figcaption{font-size:.84rem;color:var(--mid);margin-top:.4rem}
+  @media (min-width:760px){.story.with-art{grid-template-columns:minmax(0,1fr) minmax(0,.9fr)} .story.two{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}}
   .story q{display:block;quotes:none;font-style:normal;color:var(--ink);border-left:2px solid var(--ink);padding-left:1rem}
   .work-title{font-size:1.15rem;margin:2rem 0 .2rem}
   @media (max-width:700px){ .facts{grid-template-columns:1fr 1fr} }
@@ -453,23 +462,21 @@
       before:[['The context','Since the early \'90s, Sony has commanded the gaming industry. From fresh classics like Crash Bandicoot to Final Fantasy, PlayStation has entertained millions of people worldwide. With its fifth-generation console, PlayStation showed us once again that innovation never goes out of style.'],
               ['The idea','This is what innovation is about. Aimee and I wanted to show how we see innovation, and we built the whole campaign on one motto: <strong>Innovation Beyond Boundaries.</strong> We brought it to life across print, OOH and social, with one line that stretches across every product: <em>No changes. Just improvements.</em>'],
               ['The manifesto','<q class="litline">History has shown us that in order to survive, we must continue to reinvent ourselves. Evolution is hardcoded within our DNA and our products. Sony is seamlessly intertwined with the future of gaming. So while the competition attempts to close in, we branch out. That is the beauty of Sony Gaming: innovation beyond boundaries.</q>']],
-      after:[['The event: Run for your life with VR','<q>Come on and take fear to new heights! Will you survive? Take your chances with The Walking Dead: Saints &amp; Sinners VR. Rest in fear.</q> Sony sets up a VR gaming booth beside The Walking Dead maze at Universal Studios, so guests can play the soon-to-be-released <em>The Walking Dead: Saints &amp; Sinners</em> VR game before they walk into the maze.'],
+      after:[['The event: Run for your life with VR','<q>Come on and take fear to new heights! Will you survive? Take your chances with The Walking Dead: Saints &amp; Sinners VR. Rest in fear.</q> Sony sets up a VR gaming booth beside The Walking Dead maze at Universal Studios, so guests can play the soon-to-be-released <em>The Walking Dead: Saints &amp; Sinners</em> VR game before they walk into the maze.',[['previews/lg/ps-universal.jpg','Event: Universal Studios × The Walking Dead VR']]],
              ['Behind it','What started as a simple homework presentation in class led to a great friendship and the project you see today. Aimee and I both have an affinity for PlayStation.']],
       l:'',img:true,spec:true,next:['tayst','Next campaign: Tayst'],b:[
       ['','Billboard: "No Changes. Just Improvements."','','','previews/lg/ps-billboard.jpg'],['','Magazine: "An Extension of Mankind"','','','previews/lg/ps-magazine.png'],
       ['','Poster: "Sound You Can Feel"','','','previews/lg/ps-sound.jpg'],['','Poster: "Outpace Evolution"','','','previews/lg/ps-evolution.jpg'],
-      ['','Banner: "No Changes. Just Eye Tracking."','','','previews/lg/ps-eye.jpg'],['','Banner: "No Changes. Just Haptic Feedback."','','','previews/lg/ps-haptic.jpg'],
-      ['','Event: Universal Studios × The Walking Dead VR','','','previews/lg/ps-universal.jpg']]},
+      ['','Banner: "No Changes. Just Eye Tracking."','','','previews/lg/ps-eye.jpg'],['','Banner: "No Changes. Just Haptic Feedback."','','','previews/lg/ps-haptic.jpg']]},
     tayst:{t:'Tayst: Genuine flavor, genuine product.',facts:[['Client','Tayst Coffee Roaster'],['Project style','OOH + Social + Partnership + Rebrand'],['Year','2024'],['Credits','Copywriter: Kelvin Attabuatsi · Creative Director: Aimee Hernandez']],
       before:[['The context','Tayst\'s mission is clear: flavor for all to enjoy… sustainably. The company prides itself on delivering rich, ethically sourced coffee.'],
               ['The thinking','A bold coffee deserves a bold rebrand campaign. Working on this one reminded me why I love advertising: the campaign changed with every meeting. At first, we focused on how people weren\'t being sustainable enough and needed to take more action in their everyday lives. Over time, we realized most people already know. Most try to do the right thing. They just need to be reminded, and guided.'],
               ['The idea','<span class="litline">So how else would we do it than by respectfully calling them out?</span> The out-of-home ads, brought to life by Aimee Hernandez, tell people that if they have to make a choice, it should be Tayst. Every piece signs off the same way: <em>Fuel your fight.</em>']],
-      after:[['The partnerships','Exclusive partnerships with Patagonia and Ben &amp; Jerry\'s carry the message further, showing coffee lovers that Tayst is the ideal choice for drinking coffee ethically, while encouraging everyone to fuel their fight.'],
-             ['Compost Cocoa (Ben &amp; Jerry\'s × Tayst)','<q>From the mug to the pint… chocolate and coffee are reunited once again. With a twist. A twist so bold and brazen, we paired up with Tayst. For Mother Earth and the joy of your tayst buds. The mission is clear… save her!</q>']],
+      after:[['The partnerships','Exclusive partnerships with Patagonia and Ben &amp; Jerry\'s carry the message further, showing coffee lovers that Tayst is the ideal choice for drinking coffee ethically, while encouraging everyone to fuel their fight.',[['previews/lg/t-patagonia.jpg','Patagonia × Tayst'],['previews/lg/t-bj.jpg','Ben & Jerry\'s × Tayst: "Compost Cocoa"']]],
+             ['Compost Cocoa (Ben &amp; Jerry\'s × Tayst)','<q>From the mug to the pint… chocolate and coffee are reunited once again. With a twist. A twist so bold and brazen, we paired up with Tayst. For Mother Earth and the joy of your tayst buds. The mission is clear… save her!</q>',[['previews/lg/t-pint.jpg','Compost Cocoa pint']]]],
       l:'',img:true,spec:true,next:['playstation','Next campaign: PlayStation'],b:[
       ['','Bus shelter: "Don\'t give up your seat."','','','previews/lg/t-bus.jpg'],['','Subway: "Good people drink Tayst."','','','previews/lg/t-subway.jpg'],
-      ['','Sidewalk poster','','','previews/lg/t-sidewalk.jpg'],['','Shopping cart','','','previews/lg/t-cart.jpg'],['','Men\'s Health banner','','','previews/lg/t-menshealth.jpg'],
-      ['','Patagonia × Tayst','','','previews/lg/t-patagonia.jpg'],['','Ben & Jerry\'s × Tayst: "Compost Cocoa"','','','previews/lg/t-bj.jpg'],['','Compost Cocoa pint','','','previews/lg/t-pint.jpg']]},
+      ['','Sidewalk poster','','','previews/lg/t-sidewalk.jpg'],['','Shopping cart','','','previews/lg/t-cart.jpg'],['','Men\'s Health banner','','','previews/lg/t-menshealth.jpg']]},
     fun:{t:'The Fun',l:'Quick ideas that keep the creative juices flowing.',img:true,spec:'Spec work. Not affiliated with or produced for these brands.',b:[
       ['dove','Dove: "Yes, there\'s other flavors."','','','previews/lg/dove-animated.mp4',[['previews/lg/dove-1.png','Dove: "Yes, there\'s other flavors."'],['previews/lg/dove-3.png','Dove wrapper'],['previews/lg/dove-4.png','Dove wrapper']]],
 ['tacobell','Taco Bell: The Sauce Packets','A sauce packet is the smallest ad surface there is. A few words, a couple of seconds to make a statement, and it either lands or it doesn’t. So I wrote one voice across all four heat levels, with each packet doing a different job. Mild plays with your head. “It’s only spicy if you believe it.” Hot wants you to think twice. “Let’s keep things mild.” Fire sends you to quench the heat. “This calls for a Baja Blast.” And Diablo doesn’t explain anything. It just dares you. “Yearn for the burn.”<span class="credit">Copywriter: Kelvin Attabuatsi</span>','','previews/lg/tb-packets.jpg',[['previews/lg/tb-mild.jpg','Mild: “It’s only spicy if you believe it.”'],['previews/lg/tb-hot.jpg','Hot: “Let’s keep things mild.”'],['previews/lg/tb-fire.jpg','Fire: “This calls for a Baja Blast.”'],['previews/lg/tb-diablo.jpg','Diablo: “Yearn for the burn.”']]],
@@ -670,7 +677,7 @@
     const blocks=P.cards?cardsHtml:P.before?carousel:P.b.map(([id,h,p,go,img,x])=> P.img
       ? `<div class="block" ${id?`id="b-${id}"`:''}>${img?`<button class="img zoom" data-zoom="${img}" data-cap="${h.replace(/"/g,'&quot;')}" aria-label="Expand: ${h.replace(/"/g,'&quot;')}">${/\.mp4$/.test(img)?`<video src="${img}" autoplay muted loop playsinline aria-label="${h.replace(/"/g,'&quot;')}"></video>`:`<img src="${img}" alt="${h.replace(/"/g,'&quot;')}" loading="lazy">`}</button>`:`<div class="img">${h}</div>`}${more(x)}<div class="cap">${img?h:(p||'')}${x?` · ${x.length+1} pieces, tap to see them all`:''}</div>${img&&p?`<p class="wu">${p}</p>`:''}</div>`
       : `<div class="block" ${id?`id="b-${id}"`:''}><h2>${go?`<button class="linkish" data-go="${go}">${h}</button>`:h}</h2><p>${p}</p>${id==='inquiry'?inquiryForm():''}</div>`).join('');
-    const story=arr=>(arr||[]).map(([h,p])=>`<section class="story fl"><h2>${h}</h2><p>${p}</p></section>`).join('');
+    const story=arr=>(arr||[]).map(([h,p,art])=>art?`<section class="story fl with-art${art.length>1?' two':''}"><div class="story-text"><h2>${h}</h2><p>${p}</p></div><div class="story-art">${art.map(([im,c])=>`<figure>${zoomBtn(im,c)}<figcaption>${c}</figcaption></figure>`).join('')}</div></section>`:`<section class="story fl"><h2>${h}</h2><p>${p}</p></section>`).join('');
     const facts=P.facts?`<dl class="facts">${P.facts.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`:'';
     return `<button class="close" data-close aria-label="Close and go back to the nucleus">Close</button>
       <h1>${P.t}</h1>${P.st?`<p class="statement">${P.st}</p>`:''}${P.m?`<p class="meta">${P.m}</p>`:''}${facts}${P.l?`<p class="lede">${P.l}</p>`:''}${P.bio?`<div class="bio">${P.bio.map((x,i)=>(P.langs&&i===P.bio.length-1?`<p class="langs">${P.langs}</p>`:'')+`<p>${x}</p>`).join('')}</div>`:''}${story(P.before)}

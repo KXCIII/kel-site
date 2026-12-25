@@ -100,15 +100,17 @@
   .story{max-width:62ch;margin:0 0 1.5rem}
   .story h2{font-size:1.15rem;margin:0 0 .35rem}
   .story p{margin:0;color:var(--mid);line-height:1.65}
-.story.with-art{max-width:none;display:grid;gap:1rem 1.6rem;align-items:center}
+.story.with-art{max-width:none;display:grid;gap:1rem 2rem;align-items:start;margin:2.4rem 0}
   .story-text{max-width:62ch}
-  .story-art{display:grid;gap:.8rem;grid-template-columns:1fr}
+  .story-art{display:grid;gap:1.1rem;grid-template-columns:1fr}
   .story-art figure{margin:0}
   .panel .story-art .img{aspect-ratio:auto;min-height:0;margin:0;display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:14px;overflow:hidden;box-shadow:0 18px 40px -22px rgba(20,21,26,.45)}
+  .story-art figure{width:100%}
   .panel .story-art .img img{width:100%;max-height:none;height:auto}
   .story-art img{display:block;width:100%;height:auto}
   .story-art figcaption{font-size:.84rem;color:var(--mid);margin-top:.4rem}
-  @media (min-width:760px){.story.with-art{grid-template-columns:minmax(0,1fr) minmax(0,.9fr)} .story.two{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}}
+  @media (min-width:760px){.story.with-art{grid-template-columns:minmax(0,1fr) minmax(0,1fr)} .story-text h2{margin-top:-.2rem}}
+  .story q{margin-bottom:.7rem}
   .story q{display:block;quotes:none;font-style:normal;color:var(--ink);border-left:2px solid var(--ink);padding-left:1rem}
   .work-title{font-size:1.15rem;margin:2rem 0 .2rem}
   @media (max-width:700px){ .facts{grid-template-columns:1fr 1fr} }
@@ -129,7 +131,7 @@
   .litline .w{color:color-mix(in srgb,var(--ink) 28%,transparent);transition:color .35s}
   .litline .w.on{color:var(--ink)}
   /* The work: a swipeable carousel */
-  .carousel{margin:.4rem 0 1.8rem}
+  .carousel{margin:.4rem 0 2.6rem}
   .track{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:.4rem .2rem 1rem;scrollbar-width:none}
   .track::-webkit-scrollbar{display:none}
   .slide{flex:none;scroll-snap-align:start;margin:0;max-width:85%}
@@ -481,7 +483,7 @@
       ['dove','Dove: "Yes, there\'s other flavors."','','','previews/lg/dove-animated.mp4',[['previews/lg/dove-1.png','Dove: "Yes, there\'s other flavors."'],['previews/lg/dove-3.png','Dove wrapper'],['previews/lg/dove-4.png','Dove wrapper']]],
 ['tacobell','Taco Bell: The Sauce Packets','A sauce packet is the smallest ad surface there is. A few words, a couple of seconds to make a statement, and it either lands or it doesn’t. So I wrote one voice across all four heat levels, with each packet doing a different job. Mild plays with your head. “It’s only spicy if you believe it.” Hot wants you to think twice. “Let’s keep things mild.” Fire sends you to quench the heat. “This calls for a Baja Blast.” And Diablo doesn’t explain anything. It just dares you. “Yearn for the burn.”<span class="credit">Copywriter: Kelvin Attabuatsi</span>','','previews/lg/tb-packets.jpg',[['previews/lg/tb-mild.jpg','Mild: “It’s only spicy if you believe it.”'],['previews/lg/tb-hot.jpg','Hot: “Let’s keep things mild.”'],['previews/lg/tb-fire.jpg','Fire: “This calls for a Baja Blast.”'],['previews/lg/tb-diablo.jpg','Diablo: “Yearn for the burn.”']]],
       ['ideas','Quick ideas: short spec lines and product copy (more incoming)'],['mic','On the Mic: Boiler Room LA: heds, starting at Kel\'s intro','','',YT]]},
-    about:{t:'Who says you can’t do it all?',b:[],langs:'Italian: fluent. Spanish: conversational. Fante: I catch every word, I just answer in English. (Sorry, Mom.)',
+    about:{t:'Who says you can’t do it all?',b:[],
       bio:['I’m Kelvin (Kel) Attabuatsi, and I believe the best ideas are born when both sides of the brain collide… right and left. Creative and analytical. Each enhancing one another, making for stronger, smarter work.','This balance shapes my approach to every project, combining creativity with strategy to deliver results. So if you’re looking for innovative, thoughtful, and results-driven work, or a voice that can carry a room, I’m your person.','But for now, I’ll let my words do the talking.']},
     talk:{t:'Let\'s Talk',l:'Book a call first; send an inquiry if you prefer. I reply within one business day.',b:[['book','Book a call','A 20-minute video call. Pick a time that works (Calendly goes here).'],['inquiry','Send an inquiry','Sketch: nothing is sent yet. The form service gets picked with the host (Section 14).'],['email','Email or call','Email and phone go here (Kel to provide).']]},
   };

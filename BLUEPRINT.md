@@ -21,7 +21,7 @@ Status: ⬜ Not started · 🟡 In progress · 🔒 Locked
 | 8 | **Imagery & Media Style**: photos, video, icons | 🔒 Locked | 92% | — (photo incoming) |
 | 9 | **Motion & Interaction** | 🔒 Locked | 90% | — (scroll float parked on the Register) |
 | 10 | **Functionality**: booking, inquiry form, filters, embeds, analytics | 🔒 Locked | 90% | — (email, phone, Calendly setup, form service on the Register) |
-| 11 | **Copy**: the words on every page | 🟡 In progress | ~75% | The Fun soft line, languages line, service details |
+| 11 | **Copy**: the words on every page | 🟡 In progress | ~80% | Service details (who it's for / what you get) |
 | 12 | **Mobile & Accessibility** | ⬜ | — | Section 5 |
 | 13 | **SEO & Social Sharing** | ⬜ | — | Section 1 |
 | 14 | **Tech, Hosting & Domain** | 🟡 | ~70% | Confirm host |
@@ -68,6 +68,7 @@ _Everything still to review, finish, or revisit, sorted by section. Checked at t
 | **9. Motion** | How the Home hub sections "reveal" the work · 3D piece (Meshy) yes/no | To decide | Section 9 |
 | **11. Copy** | ~~Review the case-study write-ups~~ ✅ approved 2026-12-19 (edits, added lines, "VR"). Final voice pass only | To complete | Section 11 |
 | | Services wording: each service's what / who / what you get, and the three How-I-work steps (drafts in the sketch) | To complete | Section 11 |
+| | Revisit The Fun soft line (kept "Got a wild idea? Let's talk." for now; D-style rewordings on file in round 7) · languages line cut for now (wording on file in round 6) | Revisit later | Section 11 / polish |
 | | Prices on Services: "starting at" or "let's talk" (still open from Section 4) | To decide | Section 10/11 |
 | **10. Functionality** | Calendly connector? · Fiverr link? · tap-to-call? · inquiry form fields | To decide | Section 10 |
 | **11. Copy** | Page names & button words (currently placeholders) · install Brand Voice | To complete | Section 11 |
@@ -1023,8 +1024,9 @@ Legend: 🔒 Kel's approved words · ✅ Kel approved in review · ✍️ Claude
 ### ✅ Round 7 (2026-12-24)
 - **Campaigns soft line approved** ("From idea to campaign. Let's make yours.") and the glass pill buttons approved (Kel: "glossy and clear").
 - **Pictures sit with their story** (Kel): on Tayst, the Patagonia × Tayst and Ben & Jerry's × Tayst banners now sit beside "The partnerships" (stacked, to the right on desktop, under the text on phones), and the Compost Cocoa pint sits beside its quote. They're out of the standalone carousel, which now holds the five campaign pieces (1/5). **Same fix on PlayStation:** the Universal Studios event photo sits beside "The event", and the carousel holds the six standalone pieces. Every picture still expands and the lightbox still walks through all of them.
-- **The Fun soft line:** Kel likes the current one ("Got a wild idea? Let's talk.") and likes the idea behind option D; rewordings of D offered. _Open._
-- **Languages line:** Kel unsure it helps; options offered (keep, move, or cut). _Open._
+- **Languages line: cut for now** (Kel). The wording stays on file in round 6.
+- **The Fun soft line: keep "Got a wild idea? Let's talk."** (Kel); revisit later (Register).
+- **Story pictures tidied** (Kel: "doesn't feel as fluid"): every story section with pictures uses the same half-and-half columns, pictures and headings line up at the top, every picture fills its column (so edges line up from section to section), a bit of space after quotes, and more room under the carousel. Checked at desktop, tablet and phone.
 
 ### ✅ Round 6 (2026-12-24)
 - **The Individual:** the tagline line under the headline ("Left brain. Right brain. Both on your side.") is removed from the page (Kel). The tagline stays on file for search info and elsewhere.

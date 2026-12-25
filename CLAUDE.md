@@ -102,6 +102,7 @@ MCP connectors link Claude to outside services (calendars, hosts, design tools).
 - Confident, never stiff. Bold statements and few words, with warmth up close.
 - One witty touch per section at most, so the wit lands instead of crowding.
 - Every clever line still has to be clear. Smart first, funny second.
+- **Serial comma** in every list ("A, B, and C"), Kel, 2026-12-24. Say **click**, not tap.
 - Pair creativity with results (the both-sides-of-the-brain idea).
 
 **Search wording** (hidden page titles and descriptions)

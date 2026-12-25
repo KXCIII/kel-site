@@ -1021,6 +1021,15 @@ Legend: 🔒 Kel's approved words · ✅ Kel approved in review · ✍️ Claude
 - **Dove Promises** (from Kel's new PDF): Kel's write-up added in full ("mid bite" → "mid-bite"); the three new full-foil wrappers (1290 px) replace the old cut-outs; **the animation stays first** (Kel: don't remove it). Captions use each wrapper's line. _Open: credit (solo or with Aimee)._
 - **Brand Voice:** install card shown again; not installed yet (installs happen on Kel's side).
 
+### ✅ Round 9 (2026-12-24): Brand Voice check fixes
+Brand Voice ran in a separate session (report only). Applied with Kel's yes:
+- Footer: "Working locally and remotely" (was "Working everywhere").
+- "Tap" → "click": "Click to meet me", "click to play", "click to pick a date", "click to see them all".
+- Form: "An individual" (matches "A local business / A brand / An event"); textarea label "Project details" (was a repeat of the line above it; the box still needs a label for screen readers).
+- Hosting "What you get": "A host who keeps the night moving · input on the run of show · a quick prep call beforehand."
+- **Serial comma everywhere** (Kel: fix all): "print, OOH, and social" · "Taglines, headlines, and names" · "posters, billboards, and social" · "a show, or a night out" · "content, or the night itself" (+ hidden hover previews).
+- _Open, options offered to Kel:_ Let's Talk intro · How I work "Then I stay in touch" · inquiry confirmation · PlayStation caption casing · Gladiator line · spec label naming the brand · Kel's own typo flags (stomachache, "fifth console", "from… to").
+
 ### ✅ Round 8 (2026-12-24): Services "Who it's for / What you get"
 Facts from Kel; supporting text drafted by Claude (flagged for Kel to approve or reword).
 - **Copywriting & Creative Concepts.** Kel offers all four: taglines/headlines, full campaign concepts, ad/poster/social copy, naming. _Who:_ Small businesses launching or refreshing · brands with a campaign to land. _Get:_ Taglines, headlines and names · a full campaign idea with sample ads · copy for ads, posters, billboards and social. (The "3–5 headline options" number is gone: no fixed count promised.)

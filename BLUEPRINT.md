@@ -21,8 +21,8 @@ Status: ⬜ Not started · 🟡 In progress · 🔒 Locked
 | 8 | **Imagery & Media Style**: photos, video, icons | 🔒 Locked | 92% | — (photo incoming) |
 | 9 | **Motion & Interaction** | 🔒 Locked | 90% | — (scroll float parked on the Register) |
 | 10 | **Functionality**: booking, inquiry form, filters, embeds, analytics | 🔒 Locked | 90% | — (email, phone, Calendly setup, form service on the Register) |
-| 11 | **Copy**: the words on every page | 🟡 In progress | ~92% | Read-through passed; awaiting Kel's confidence to lock |
-| 12 | **Mobile & Accessibility** | ⬜ | — | Section 5 |
+| 11 | **Copy**: the words on every page | 🔒 Locked | 92% | — (proof pieces, The Fun soft line on the Register) |
+| 12 | **Mobile & Accessibility** | 🟡 In progress | — | Round 1 |
 | 13 | **SEO & Social Sharing** | ⬜ | — | Section 1 |
 | 14 | **Tech, Hosting & Domain** | 🟡 | ~70% | Confirm host |
 | 15 | **Updates & Maintenance** | 🟡 | ~75% | Confirm workflow |
@@ -975,7 +975,7 @@ Kel: "Yes, go ahead and lock it." Claude: 90%. On the Register: business email +
 
 ---
 
-## Section 11: Copy 🟡 _(in progress, ~30%)_
+## Section 11: Copy 🔒 _(locked 2026-12-24, both ≥90%)_
 
 _Every word a visitor reads. The rules: Kel's voice (§3: first person, relaxed, bold and few words, one witty touch per section, smart first, funny second); Kel's own words wherever they exist (copy-edit, never invent); anything Claude drafts is marked ✍️ and needs Kel's yes. Sentence case, no all caps._
 
@@ -1291,7 +1291,18 @@ _Ideas that belong to a later section. We'll pick them up when we get there._
 
 ---
 
+## Section 12: Mobile & Accessibility 🟡 _(started 2026-12-24)_
+
+What it covers: the site works for everyone, on every screen. Phones, tablets and desktops; keyboard-only visitors; screen readers; people who turn on reduce motion; readable contrast and text size (WCAG 2.1 AA, already a Color rule).
+
+**Already decided in earlier sections** (carried in, not re-opened): same nucleus shape on every screen (S5) · AA contrast (S7) · reduce motion turns off decorative motion (S9) · every visual captioned and expandable (S8) · tap-to-use email and phone (S10) · real-click testing at phone and desktop (Build Rule 5).
+
+**Plan:** run the Design plugin's accessibility audit on the sketch, fix what it finds, then settle the open questions with Kel (round 1).
+
+---
+
 ## Change Log
+- 2026-12-24: **Section 11 Copy locked** (Kel and Claude ≥90%). Kel's read-through passed; Brand Voice check applied; serial comma and "click" wording adopted site-wide.
 - 2026-12-24: **Section 5 (unlocked on purpose, Kel):** topic pages open in a wider card (up to 1160 px, was 820 px) and carousels show one whole piece at a time. Why: the work felt cut off. Full-page option C kept for later.
 
 - 2026-12-04: Draft v1 written.

@@ -146,6 +146,14 @@ MCP connectors link Claude to outside services (calendars, hosts, design tools).
 - **Every page ends by pointing to the next step.**
 - **Each page shows only its own topic** _(2026-12-19)_: no menu of other topics, no cross-links. Only: Back to the nucleus, the next item in the same topic, and a small Book a call.
 
+## 3e. Copy Rules 🔒 (Section 11, locked 2026-12-24)
+- **Kel writes the voice lines**; Claude drafts supporting text and offers options only (§3). Every line that's on the site is recorded in BLUEPRINT Section 11, rounds 1–13.
+- **Soft lines:** campaigns "From idea to campaign. / Let's make yours." · case studies "Let's talk." · The Fun "Got a wild idea? / Let's talk." · The Individual "Let's talk… and create." Clickable part = a glass pill.
+- **Let's Talk:** intro "Pick a time to talk, or tell me about it in writing. Either way, I reply within one business day." · confirmation "Message received! Talk soon (within one business day, to be exact)."
+- **Services:** each service = what it is (Kel) · proof (only when real) · who it's for · what you get. No prices; no fixed counts promised.
+- **Style:** serial comma; "click", not "tap"; sentence case in captions; spec labels name the brand; every caption starts with a work-type label.
+- **No placeholder text in the final build** ("Proof to add" boxes are hidden, not shown).
+
 ## 4. Design Rules — _TBD_
 - **Interface / layout 🔒 (Section 5, locked 2026-12-19; re-locked 2026-12-19 with v7.3):**
   - **Home = the nucleus only:** Kel's photo in the center (→ About; "Tap to meet me"), four nodes around it: Services · Campaigns · The Fun · Let's Talk. No scrolling sections on Home.

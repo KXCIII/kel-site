@@ -21,7 +21,7 @@ Status: ⬜ Not started · 🟡 In progress · 🔒 Locked
 | 8 | **Imagery & Media Style**: photos, video, icons | 🔒 Locked | 92% | — (photo incoming) |
 | 9 | **Motion & Interaction** | 🔒 Locked | 90% | — (scroll float parked on the Register) |
 | 10 | **Functionality**: booking, inquiry form, filters, embeds, analytics | 🔒 Locked | 90% | — (email, phone, Calendly setup, form service on the Register) |
-| 11 | **Copy**: the words on every page | 🟡 In progress | ~80% | Service details (who it's for / what you get) |
+| 11 | **Copy**: the words on every page | 🟡 In progress | ~88% | Writing line (bios vs speeches), final voice read-through |
 | 12 | **Mobile & Accessibility** | ⬜ | — | Section 5 |
 | 13 | **SEO & Social Sharing** | ⬜ | — | Section 1 |
 | 14 | **Tech, Hosting & Domain** | 🟡 | ~70% | Confirm host |
@@ -1020,6 +1020,15 @@ Legend: 🔒 Kel's approved words · ✅ Kel approved in review · ✍️ Claude
 - **Content Creation, Writing:** current lines kept (Kel: "they are ok").
 - **Dove Promises** (from Kel's new PDF): Kel's write-up added in full ("mid bite" → "mid-bite"); the three new full-foil wrappers (1290 px) replace the old cut-outs; **the animation stays first** (Kel: don't remove it). Captions use each wrapper's line. _Open: credit (solo or with Aimee)._
 - **Brand Voice:** install card shown again; not installed yet (installs happen on Kel's side).
+
+### ✅ Round 8 (2026-12-24): Services "Who it's for / What you get"
+Facts from Kel; supporting text drafted by Claude (flagged for Kel to approve or reword).
+- **Copywriting & Creative Concepts.** Kel offers all four: taglines/headlines, full campaign concepts, ad/poster/social copy, naming. _Who:_ Small businesses launching or refreshing · brands with a campaign to land. _Get:_ Taglines, headlines and names · a full campaign idea with sample ads · copy for ads, posters, billboards and social. (The "3–5 headline options" number is gone: no fixed count promised.)
+- **Content Creation.** Kel does ideas + scripts and captions + a posting plan (no filming/editing, not on camera for now). _Who:_ Local businesses and creators who want to show up consistently. _Get:_ Content ideas + scripts · captions · a simple posting plan (unchanged; it already matched).
+- **Hosting / MC.** Kel wants music events/nightlife, brand launches & pop-ups, private events. _Who:_ Music events and nightlife · brand launches and pop-ups · private events and celebrations. _Get:_ Hosting / MC for your event · input on the run of show · a quick prep call beforehand.
+- **Writing.** Kel wants website copy, editing, speeches & scripts (not bios). _Who:_ Small businesses and individuals who need their words sharpened. _Get:_ Website copy · speeches and scripts · edits of what you already have.
+- _Open (Kel's call):_ the Writing "what it is" line still says "bios, about pages". Keep it, or change it to match (e.g., mention speeches)?
+- _Answered:_ listing every copywriting skill is not too much. The proof sits right beside it, and four short items still scan fast.
 
 ### ✅ Round 7 (2026-12-24)
 - **Campaigns soft line approved** ("From idea to campaign. Let's make yours.") and the glass pill buttons approved (Kel: "glossy and clear").

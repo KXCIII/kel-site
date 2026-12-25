@@ -21,7 +21,7 @@ Status: ⬜ Not started · 🟡 In progress · 🔒 Locked
 | 8 | **Imagery & Media Style**: photos, video, icons | 🔒 Locked | 92% | — (photo incoming) |
 | 9 | **Motion & Interaction** | 🔒 Locked | 90% | — (scroll float parked on the Register) |
 | 10 | **Functionality**: booking, inquiry form, filters, embeds, analytics | 🔒 Locked | 90% | — (email, phone, Calendly setup, form service on the Register) |
-| 11 | **Copy**: the words on every page | 🟡 In progress | ~45% | Kel's first drafts (service lines, Services intro) |
+| 11 | **Copy**: the words on every page | 🟡 In progress | ~65% | 2 soft lines, languages line, service details |
 | 12 | **Mobile & Accessibility** | ⬜ | — | Section 5 |
 | 13 | **SEO & Social Sharing** | ⬜ | — | Section 1 |
 | 14 | **Tech, Hosting & Domain** | 🟡 | ~70% | Confirm host |
@@ -1019,6 +1019,14 @@ Legend: 🔒 Kel's approved words · ✅ Kel approved in review · ✍️ Claude
 - **Content Creation, Writing:** current lines kept (Kel: "they are ok").
 - **Dove Promises** (from Kel's new PDF): Kel's write-up added in full ("mid bite" → "mid-bite"); the three new full-foil wrappers (1290 px) replace the old cut-outs; **the animation stays first** (Kel: don't remove it). Captions use each wrapper's line. _Open: credit (solo or with Aimee)._
 - **Brand Voice:** install card shown again; not installed yet (installs happen on Kel's side).
+
+### ✅ Round 5 (2026-12-24)
+- **Services intro:** "What you can hire me for." (Kel: keep; the second sentence was a note, removed).
+- **Soft lines:** PlayStation / Tayst → just "Let's talk." · The Individual → "Let's talk… and create." (Kel). _Open: Campaigns (Kel's idea: "Campaigns creation bringing your ideas to life") and The Fun (Kel's idea: "I can be just as fun for your brand… Let's talk")._
+- **Campaigns intro:** "Ads, start to finish." ("Pick one" removed, Kel).
+- **Approved:** the Home node hints, How I work, The Fun intro. _Open: Kel's note "content creation we can add as well"; "ideas" vs "spec work" wording on The Fun._
+- **Languages (facts from Kel):** Italian fluent · Spanish conversational · Fante: speaks a little, understands most. Wording open (Kel wants a fun way to say the Fante part).
+- **"Who it's for / What you get":** Kel wants to go through it in depth (next).
 
 ### ✅ Round 4 (2026-12-24)
 - **About is named "The Individual"** (option C, from Kel's old site). The page shows "The Individual" as its title, then the statement "Who says you can't do it all?", the tagline and Kel's write-up.

@@ -69,6 +69,9 @@ _Everything still to review, finish, or revisit, sorted by section. Checked at t
 | **11. Copy** | ~~Review the case-study write-ups~~ ✅ approved 2026-12-19 (edits, added lines, "VR"). Final voice pass only | To complete | Section 11 |
 | | Services wording: each service's what / who / what you get, and the three How-I-work steps (drafts in the sketch) | To complete | Section 11 |
 | | Proof for Content Creation and Writing: add one real piece each when ready (ideas in Section 11, round 11) | When ready | Content |
+| | **Donut shop (friend), January 2027:** real content work, so it's NOT labeled spec. Ask the owner's OK to show it, ask for a testimonial, and save before/after numbers if any (Section 2 targets) | January | Content |
+| | **Intro video on Kel's own channel:** Kel on camera, introducing himself and explaining what he does. Could also become About/Services proof (that would add "on camera" to Content Creation) | When ready | Content |
+| | **Before/after rewrites** (a real brand's post or a local About page, shown beside Kel's version, labeled spec) for future proof | Later | Content |
 | | Revisit The Fun soft line (kept "Got a wild idea? Let's talk." for now; D-style rewordings on file in round 7) · languages line cut for now (wording on file in round 6) | Revisit later | Section 11 / polish |
 | | Prices on Services: "starting at" or "let's talk" (still open from Section 4) | To decide | Section 10/11 |
 | **10. Functionality** | Calendly connector? · Fiverr link? · tap-to-call? · inquiry form fields | To decide | Section 10 |

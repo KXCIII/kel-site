@@ -21,7 +21,7 @@ Status: ⬜ Not started · 🟡 In progress · 🔒 Locked
 | 8 | **Imagery & Media Style**: photos, video, icons | 🔒 Locked | 92% | — (photo incoming) |
 | 9 | **Motion & Interaction** | 🔒 Locked | 90% | — (scroll float parked on the Register) |
 | 10 | **Functionality**: booking, inquiry form, filters, embeds, analytics | 🔒 Locked | 90% | — (email, phone, Calendly setup, form service on the Register) |
-| 11 | **Copy**: the words on every page | 🟡 In progress | ~90% | Final voice read-through |
+| 11 | **Copy**: the words on every page | 🟡 In progress | ~92% | Kel's final read-through |
 | 12 | **Mobile & Accessibility** | ⬜ | — | Section 5 |
 | 13 | **SEO & Social Sharing** | ⬜ | — | Section 1 |
 | 14 | **Tech, Hosting & Domain** | 🟡 | ~70% | Confirm host |
@@ -1028,7 +1028,8 @@ Legend: 🔒 Kel's approved words · ✅ Kel approved in review · ✍️ Claude
 ### ✅ Round 12 (2026-12-24)
 - **Inquiry confirmation (Kel, from B):** "Message received! Talk soon (within one business day, to be exact)."
 - **How I work, last step (Kel picked B):** "Final copy, content, or the night itself, delivered and ready to use. Need a tweak later? I'm a message away."
-- _Open:_ PlayStation caption casing. The ads themselves are set in all caps, so captions follow the site's own rule; example shown to Kel.
+- **PlayStation captions in sentence case (Kel):** e.g. Billboard: "No changes. Just improvements." (the ads are set in all caps, so captions follow the site's sentence-case rule and now match the Services caption and Campaigns card).
+- **All Section 11 copy items are settled.** Left: Kel's final read-through, then lock.
 
 ### ✅ Round 11 (2026-12-24)
 - **Let's Talk intro (Kel picked A):** "Pick a time to talk, or tell me about it in writing. Either way, I reply within one business day." (The one-business-day promise stays, as locked in Section 10.)

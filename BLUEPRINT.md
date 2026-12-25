@@ -22,7 +22,7 @@ Status: ⬜ Not started · 🟡 In progress · 🔒 Locked
 | 9 | **Motion & Interaction** | 🔒 Locked | 90% | — (scroll float parked on the Register) |
 | 10 | **Functionality**: booking, inquiry form, filters, embeds, analytics | 🔒 Locked | 90% | — (email, phone, Calendly setup, form service on the Register) |
 | 11 | **Copy**: the words on every page | 🔒 Locked | 92% | — (proof pieces, The Fun soft line on the Register) |
-| 12 | **Mobile & Accessibility** | 🟡 In progress | — | Round 1 |
+| 12 | **Mobile & Accessibility** | 🟡 In progress | ~80% | Round 2 questions for Kel |
 | 13 | **SEO & Social Sharing** | ⬜ | — | Section 1 |
 | 14 | **Tech, Hosting & Domain** | 🟡 | ~70% | Confirm host |
 | 15 | **Updates & Maintenance** | 🟡 | ~75% | Confirm workflow |
@@ -1298,6 +1298,18 @@ What it covers: the site works for everyone, on every screen. Phones, tablets an
 **Already decided in earlier sections** (carried in, not re-opened): same nucleus shape on every screen (S5) · AA contrast (S7) · reduce motion turns off decorative motion (S9) · every visual captioned and expandable (S8) · tap-to-use email and phone (S10) · real-click testing at phone and desktop (Build Rule 5).
 
 **Plan:** run the Design plugin's accessibility audit on the sketch, fix what it finds, then settle the open questions with Kel (round 1).
+
+### ✅ Round 1 (2026-12-24): accessibility audit (Design plugin, WCAG 2.1 AA)
+Automated scan of every page + real keyboard testing (Tab / Enter / Esc / arrows) + 320 px reflow + phone tap sizes. **Found 7, fixed 7, all rechecked:**
+1. 🔴 **Small grey text failed contrast** (captions, facts labels, "1 / 6" counters, spec labels, form hints: 2.7:1, AA needs 4.5:1). Greys darkened; every text now measures **≥5.46:1**.
+2. 🟡 **Focus lost after closing a page** (it stayed on a hidden button). Now it returns to the node or photo you came from.
+3. 🟡 **Opening a page put focus on Close.** Now it starts at the page title, so screen readers announce where you are.
+4. 🟡 **Tab could leave the expanded picture** into the page behind. Focus now stays inside until it's closed (Esc returns you to the picture).
+5. 🟡 **Looping videos had no pause** (Dove animation; WCAG 2.2.2). Every looping video now has a "Pause animation / Play animation" button; with reduce motion on, they start paused.
+6. 🟢 **Home had no main heading** for screen readers. Added a hidden one: "Kel, Multicreative Artist: copywriting, content creation, hosting and writing."
+7. 🟢 **Small phones (320 px):** the form's name field ran past the card. Fixed. Phone buttons, tabs and chips raised to 44 px tall (Apple's comfortable size; AA only needs 24).
+**Already passing:** alt text on every image · every button and field named · page language · landmarks (header, nav, main, footer) · one h1 per page · visible focus outline · logical tab order · the form's error line is announced · no sideways scroll at 320–1440 px · Esc closes pages and pictures.
+
 
 ---
 

@@ -22,7 +22,7 @@ Status: ⬜ Not started · 🟡 In progress · 🔒 Locked
 | 9 | **Motion & Interaction** | 🔒 Locked | 90% | — (scroll float parked on the Register) |
 | 10 | **Functionality**: booking, inquiry form, filters, embeds, analytics | 🔒 Locked | 90% | — (email, phone, Calendly setup, form service on the Register) |
 | 11 | **Copy**: the words on every page | 🔒 Locked | 92% | — (proof pieces, The Fun soft line on the Register) |
-| 12 | **Mobile & Accessibility** | 🟡 In progress | ~80% | Round 2 questions for Kel |
+| 12 | **Mobile & Accessibility** | 🟡 In progress | ~90% | Kel's look at the new top bar |
 | 13 | **SEO & Social Sharing** | ⬜ | — | Section 1 |
 | 14 | **Tech, Hosting & Domain** | 🟡 | ~70% | Confirm host |
 | 15 | **Updates & Maintenance** | 🟡 | ~75% | Confirm workflow |
@@ -73,6 +73,7 @@ _Everything still to review, finish, or revisit, sorted by section. Checked at t
 | | **Intro video on Kel's own channel:** Kel on camera, introducing himself and explaining what he does. Could also become About/Services proof (that would add "on camera" to Content Creation) | When ready | Content |
 | | **Before/after rewrites** (a real brand's post or a local About page, shown beside Kel's version, labeled spec) for future proof | Later | Content |
 | | Revisit page size C (full page, carousel to the screen edge): `?panel=C` | Later | Section 5 / polish |
+| | Real screen reader test (VoiceOver on iPhone) on the finished build | Before launch | Section 12 / 16 |
 | | Revisit The Fun soft line (kept "Got a wild idea? Let's talk." for now; D-style rewordings on file in round 7) · languages line cut for now (wording on file in round 6) | Revisit later | Section 11 / polish |
 | | Prices on Services: "starting at" or "let's talk" (still open from Section 4) | To decide | Section 10/11 |
 | **10. Functionality** | Calendly connector? · Fiverr link? · tap-to-call? · inquiry form fields | To decide | Section 10 |
@@ -1308,6 +1309,8 @@ Automated scan of every page + real keyboard testing (Tab / Enter / Esc / arrows
 5. 🟡 **Looping videos had no pause** (Dove animation; WCAG 2.2.2). Every looping video now has a "Pause animation / Play animation" button; with reduce motion on, they start paused.
 6. 🟢 **Home had no main heading** for screen readers. Added a hidden one: "Kel, Multicreative Artist: copywriting, content creation, hosting and writing."
 7. 🟢 **Small phones (320 px):** the form's name field ran past the card. Fixed. Phone buttons, tabs and chips raised to 44 px tall (Apple's comfortable size; AA only needs 24).
+**Kel's answers (round 2):** background motion stays as is (no extra pause switch; reduce motion already stills it) · Dove animation keeps playing on its own (pause button stays) · real screen reader test (VoiceOver) moves to the end, on the launch checklist (Register).
+**Back / Close bar redesigned (Kel: on phones they looked out of place, too close to everything, and text slid under them when scrolling):** Back and Close now sit in one real top bar inside the page (not floating over the text). Matching small glass pills, Back on the left and Close on the right. The bar stays put when you scroll, is solid (no text showing through), and gets a thin line under it once you've scrolled. The tap area is still comfortable on phones. Checked with real taps at phone, tablet and desktop.
 **Already passing:** alt text on every image · every button and field named · page language · landmarks (header, nav, main, footer) · one h1 per page · visible focus outline · logical tab order · the form's error line is announced · no sideways scroll at 320–1440 px · Esc closes pages and pictures.
 
 

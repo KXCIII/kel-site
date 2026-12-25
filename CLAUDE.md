@@ -91,7 +91,7 @@ MCP connectors link Claude to outside services (calendars, hosts, design tools).
 ## 3. Brand & Voice Rules 🔒 (Section 1, locked 2026-12-13)
 
 **Identity**
-- Name on site: **Kel** (Kelvin in the bio and search info). Title: **Multicreative Artist**. Tagline: **"Left brain. Right brain. Both on your side."** (leads About; Kel, 2026-12-23).
+- Name on site: **Kel** (Kelvin in the bio and search info). Title: **Multicreative Artist**. Tagline: **"Left brain. Right brain. Both on your side."** (Kel, 2026-12-23; removed from the About page 2026-12-24, kept for search info).
 - **Writing together** _(Kel, 2026-12-23)_: Kel writes the lines that carry Kel's voice (service "what it is" lines, Services intro, About story, soft lines). Claude drafts only supporting text (lists, labels, form text, error lines) and offers options, never final lines, for those voice pieces.
 - Core idea: **both sides of the brain.** Creativity with strategy behind it.
 - Core traits: **Smart · Creative · Witty · Easygoing & reliable**.
@@ -140,7 +140,7 @@ MCP connectors link Claude to outside services (calendars, hosts, design tools).
 - **Pages:** Home (a clickable hub, services-first) · Services · Campaigns (PlayStation → Tayst case studies) · The Fun (spec ideas only: Dove, Taco Bell, movie posters; the hosting clips moved to Services → Hosting / MC, 2026-12-24) · About · Let's Talk. No Writing page; old writings live inside the case studies. All names are placeholders until Section 11.
 - **Home = the nucleus only** _(changed 2026-12-19)_: Kel's photo + name in the center (→ About), floating nodes Services · Campaigns · The Fun · Let's Talk, each opening its options, and each option opening its own page. No scrolling sections on Home. **The wide nucleus shape** (photo in the middle, nodes on a wide oval at uneven angles, gently curved faint threads that darken on hover or open), moving as one. Same shape on every screen size. Each node's options open on its own side. Exact content and layout are decided in Section 5.
 - **Services at launch:** Copywriting & Creative Concepts · Content Creation · Hosting / MC · Writing. **Voiceover hidden** until the demos are ready.
-- **Book a call:** one destination (Let's Talk). **The header button is the one visible Book a call** (hidden on Let's Talk itself). Each page ends with **one soft line** in Kel's voice that leads to Let's Talk, never another big button. _(Phone bottom bar retired 2026-12-20.)_
+- **Book a call:** one destination (Let's Talk). **The header button is the one visible Book a call** (hidden on Let's Talk itself). Each page ends with **one soft line** in Kel's voice that leads to Let's Talk: its clickable part is a small frosted-glass pill like the nodes (Kel, 2026-12-24), never violet and never another big Book a call button. _(Phone bottom bar retired 2026-12-20.)_
 - **No sorting filters** on the work until there's enough work to need them.
 - **Every page ends by pointing to the next step.**
 - **Each page shows only its own topic** _(2026-12-19)_: no menu of other topics, no cross-links. Only: Back to the nucleus, the next item in the same topic, and a small Book a call.

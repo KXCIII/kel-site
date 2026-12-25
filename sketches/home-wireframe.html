@@ -71,7 +71,15 @@
   .panel .img img{width:100%;height:100%;object-fit:cover}
   .panel .cap{font-size:.85rem;color:var(--soft)}
   .panel .soft{margin:2rem 0 0;padding-top:1.2rem;border-top:1px solid var(--line);color:var(--mid)}
-  .panel .soft .linkish{font-weight:600;color:var(--ink)}
+  .panel .soft{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem .8rem}
+  .pill{font:inherit;font-weight:600;cursor:pointer;color:var(--ink);white-space:nowrap;border-radius:999px;padding:.55rem 1.15rem;
+    background:linear-gradient(135deg,rgba(255,255,255,.8),rgba(236,231,255,.6));border:1px solid rgba(255,255,255,.95);
+    box-shadow:0 10px 26px -14px rgba(112,82,245,.5),inset 0 1px 0 #fff;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:transform .25s,box-shadow .25s}
+  .pill:hover{transform:translateY(-2px);box-shadow:0 16px 34px -14px rgba(112,82,245,.55),inset 0 1px 0 #fff}
+  .pill:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+  .svc-proof .pill{margin-top:.7rem}
+  .panel .langs{color:var(--mid);max-width:60ch}
+  @media (prefers-reduced-motion:reduce){.pill{transition:none}.pill:hover{transform:none}}
   body.on-talk .bar>.btn{visibility:hidden} /* on Let's Talk you're already there */
   .panel .end{margin-top:2rem;padding-top:1.4rem;border-top:1px solid var(--line);display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
   .panel .end .btn{margin-left:auto;padding:.4rem .9rem;font-size:.9rem}
@@ -435,7 +443,7 @@
   // ---------- Content (each topic shows only itself) ----------
   const SPEC='Spec campaign. Not affiliated with or produced for the brand.'; // credits already sit in the facts row
   // one soft line per page, in Kel's voice (placeholder wording until Section 11); the header button is the one Book a call
-  const SOFT={campaigns:['Like what you see?','Let\'s make yours.'],playstation:['','Let\'s talk.'],tayst:['','Let\'s talk.'],
+  const SOFT={campaigns:['From idea to campaign.','Let\'s make yours.'],playstation:['','Let\'s talk.'],tayst:['','Let\'s talk.'],
               fun:['Got a wild idea?','Let\'s talk.'],about:['','Let’s talk… and create.']};
   const YT='https://i.ytimg.com/vi/t_7AbjAEJAU/hqdefault.jpg';
   const PAGES={
@@ -466,7 +474,7 @@
       ['dove','Dove: "Yes, there\'s other flavors."','','','previews/lg/dove-animated.mp4',[['previews/lg/dove-1.png','Dove: "Yes, there\'s other flavors."'],['previews/lg/dove-3.png','Dove wrapper'],['previews/lg/dove-4.png','Dove wrapper']]],
 ['tacobell','Taco Bell: The Sauce Packets','A sauce packet is the smallest ad surface there is. A few words, a couple of seconds to make a statement, and it either lands or it doesn’t. So I wrote one voice across all four heat levels, with each packet doing a different job. Mild plays with your head. “It’s only spicy if you believe it.” Hot wants you to think twice. “Let’s keep things mild.” Fire sends you to quench the heat. “This calls for a Baja Blast.” And Diablo doesn’t explain anything. It just dares you. “Yearn for the burn.”<span class="credit">Copywriter: Kelvin Attabuatsi</span>','','previews/lg/tb-packets.jpg',[['previews/lg/tb-mild.jpg','Mild: “It’s only spicy if you believe it.”'],['previews/lg/tb-hot.jpg','Hot: “Let’s keep things mild.”'],['previews/lg/tb-fire.jpg','Fire: “This calls for a Baja Blast.”'],['previews/lg/tb-diablo.jpg','Diablo: “Yearn for the burn.”']]],
       ['ideas','Quick ideas: short spec lines and product copy (more incoming)'],['mic','On the Mic: Boiler Room LA: heds, starting at Kel\'s intro','','',YT]]},
-    about:{t:'Who says you can’t do it all?',l:'Left brain. Right brain. Both on your side.',b:[],
+    about:{t:'Who says you can’t do it all?',b:[],langs:'Italian: fluent. Spanish: conversational. Fante: I catch every word, I just answer in English. (Sorry, Mom.)',
       bio:['I’m Kelvin (Kel) Attabuatsi, and I believe the best ideas are born when both sides of the brain collide… right and left. Creative and analytical. Each enhancing one another, making for stronger, smarter work.','This balance shapes my approach to every project, combining creativity with strategy to deliver results. So if you’re looking for innovative, thoughtful, and results-driven work, or a voice that can carry a room, I’m your person.','But for now, I’ll let my words do the talking.']},
     talk:{t:'Let\'s Talk',l:'Book a call first; send an inquiry if you prefer. I reply within one business day.',b:[['book','Book a call','A 20-minute video call. Pick a time that works (Calendly goes here).'],['inquiry','Send an inquiry','Sketch: nothing is sent yet. The form service gets picked with the host (Section 14).'],['email','Email or call','Email and phone go here (Kel to provide).']]},
   };
@@ -518,7 +526,7 @@
   panel.addEventListener('click',e=>{ const c=e.target.closest('[data-clip]'); if(c){ const f=c.closest('.clips'); f.outerHTML=clipProof(+c.dataset.clip); } });
   function svcDetail([id,name,what,who,get,img,cap,go]){
     const proof=go==='__play__'?clipProof(0)
-      :img?`<figure class="svc-proof">${go?`<button class="proof" data-go="${go}">`:'<div class="proof">'}<img src="${img==='__YT__'?YT:img}" alt="${cap}">${go?'</button>':'</div>'}<figcaption>${cap}${go?' · see it':''}</figcaption></figure>`
+      :img?`<figure class="svc-proof">${go?`<button class="proof" data-go="${go}">`:'<div class="proof">'}<img src="${img==='__YT__'?YT:img}" alt="${cap}">${go?'</button>':'</div>'}<figcaption>${cap}</figcaption>${go?`<button class="pill" data-go="${go}">See the full campaign</button>`:''}</figure>`
                     :`<figure class="svc-proof empty"><div class="proof">${cap||'Proof to add'}</div></figure>`;
     return `<h2>${name}</h2><p class="svc-what">${what}</p>${proof}
       <dl><dt>Who it's for</dt><dd>${who}</dd><dt>What you get</dt><dd>${get}</dd></dl>`;
@@ -545,7 +553,7 @@
         <div class="svc-list" role="tablist" aria-label="Services">${list}</div>
         <div class="svc-detail" role="tabpanel" aria-live="polite">${svcDetail(SV[0])}</div>
       </div>
-      <p class="soft">Not sure which one fits? <button class="linkish" data-go="talk#book">That's what the call is for.</button></p>`;
+      <p class="soft">Not sure which one fits? <button class="pill" data-go="talk#book">That's what the call is for.</button></p>`;
   }
 
   // ---------- The Fun: items, four layout options, one item view ----------
@@ -570,7 +578,7 @@
   const tile=f=>`<button class="ftile" data-fun="${f.id}">${media(f.cover,f.t,'cv')}<span class="ft">${f.t}</span><span class="fl2">${f.line}</span></button>`;
   function renderFun(){
     const head=`<button class="close" data-close aria-label="Close and go back to the nucleus">Close</button><h1>The Fun</h1>`;
-    const tail=`<p class="cap" style="margin-top:1.6rem">${PAGES.fun.spec}</p><p class="soft">${SOFT.fun[0]} <button class="linkish" data-go="talk#book">${SOFT.fun[1]}</button></p>`;
+    const tail=`<p class="cap" style="margin-top:1.6rem">${PAGES.fun.spec}</p><p class="soft">${SOFT.fun[0]} <button class="pill" data-go="talk#book">${SOFT.fun[1]}</button></p>`;
     if(funItem) return head+renderFunItem(FUN.find(f=>f.id===funItem))+tail;
     const sw=`<div class="fun-switch" aria-label="Sketch only: compare layouts">Sketch only, compare layouts: ${['A Wall','B Shelf','C Spotlight','D Float'].map(x=>`<button data-funview="${x[0]}" aria-pressed="${x[0]===funView}">${x}</button>`).join('')}</div>`;
     let body='';
@@ -597,7 +605,7 @@
         <div class="car-nav"><button data-car="-1" aria-label="Previous piece">‹</button><span class="car-count">1 / ${f.pieces.length}</span><button data-car="1" aria-label="Next piece">›</button></div></div>`;
     return `<h2 style="font-size:clamp(1.5rem,3.4vw,2.2rem);margin:.2rem 0 1rem">${f.t}</h2>${body}
       ${f.wu?`<p class="wu">${f.wu}</p>`:''}${f.credit?`<p class="cap" style="margin-top:.8rem">${f.credit}</p>`:''}
-      <div class="end"><button class="linkish" data-fun="${nx.id}">Next: ${nx.t}</button></div>`;
+      <div class="end"><button class="pill" data-fun="${nx.id}">Next: ${nx.t}</button></div>`;
   }
   panel.addEventListener('click',e=>{
     const v=e.target.closest('[data-funview]'); if(v){ funView=v.dataset.funview; const u=new URL(location.href); u.searchParams.set('fun',funView); history.replaceState(history.state,'',u); panel.innerHTML=render('fun'); setupMotion(); return; }
@@ -665,11 +673,11 @@
     const story=arr=>(arr||[]).map(([h,p])=>`<section class="story fl"><h2>${h}</h2><p>${p}</p></section>`).join('');
     const facts=P.facts?`<dl class="facts">${P.facts.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`:'';
     return `<button class="close" data-close aria-label="Close and go back to the nucleus">Close</button>
-      <h1>${P.t}</h1>${P.st?`<p class="statement">${P.st}</p>`:''}${P.m?`<p class="meta">${P.m}</p>`:''}${facts}${P.l?`<p class="lede">${P.l}</p>`:''}${P.bio?`<div class="bio">${P.bio.map(x=>`<p>${x}</p>`).join('')}</div>`:''}${story(P.before)}
+      <h1>${P.t}</h1>${P.st?`<p class="statement">${P.st}</p>`:''}${P.m?`<p class="meta">${P.m}</p>`:''}${facts}${P.l?`<p class="lede">${P.l}</p>`:''}${P.bio?`<div class="bio">${P.bio.map((x,i)=>(P.langs&&i===P.bio.length-1?`<p class="langs">${P.langs}</p>`:'')+`<p>${x}</p>`).join('')}</div>`:''}${story(P.before)}
       ${P.before?'<h2 class="work-title">The work</h2>':''}${blocks}${key==='talk'?howWork():''}${story(P.after)}
       ${P.spec?`<p class="cap" style="margin-top:1.6rem">${P.spec===true?SPEC:P.spec}</p>`:''}
-      ${P.next?`<div class="end"><button class="linkish" data-go="${P.next[0]}">${P.next[1]}</button></div>`:''}
-      ${SOFT[key]?`<p class="soft">${SOFT[key][0]?SOFT[key][0]+' ':''}<button class="linkish" data-go="talk#book">${SOFT[key][1]}</button></p>`:''}`;
+      ${P.next?`<div class="end"><button class="pill" data-go="${P.next[0]}">${P.next[1]}</button></div>`:''}
+      ${SOFT[key]?`<p class="soft">${SOFT[key][0]?SOFT[key][0]+' ':''}<button class="pill" data-go="talk#book">${SOFT[key][1]}</button></p>`:''}`;
   }
   function openTopic(href,fromHistory){
     const [key,anchor]=href.split('#'); if(!PAGES[key]) return;

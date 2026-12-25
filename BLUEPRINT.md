@@ -68,6 +68,7 @@ _Everything still to review, finish, or revisit, sorted by section. Checked at t
 | **9. Motion** | How the Home hub sections "reveal" the work · 3D piece (Meshy) yes/no | To decide | Section 9 |
 | **11. Copy** | ~~Review the case-study write-ups~~ ✅ approved 2026-12-19 (edits, added lines, "VR"). Final voice pass only | To complete | Section 11 |
 | | Services wording: each service's what / who / what you get, and the three How-I-work steps (drafts in the sketch) | To complete | Section 11 |
+| | Proof for Content Creation and Writing: add one real piece each when ready (ideas in Section 11, round 11) | When ready | Content |
 | | Revisit The Fun soft line (kept "Got a wild idea? Let's talk." for now; D-style rewordings on file in round 7) · languages line cut for now (wording on file in round 6) | Revisit later | Section 11 / polish |
 | | Prices on Services: "starting at" or "let's talk" (still open from Section 4) | To decide | Section 10/11 |
 | **10. Functionality** | Calendly connector? · Fiverr link? · tap-to-call? · inquiry form fields | To decide | Section 10 |
@@ -1020,6 +1021,11 @@ Legend: 🔒 Kel's approved words · ✅ Kel approved in review · ✍️ Claude
 - **Content Creation, Writing:** current lines kept (Kel: "they are ok").
 - **Dove Promises** (from Kel's new PDF): Kel's write-up added in full ("mid bite" → "mid-bite"); the three new full-foil wrappers (1290 px) replace the old cut-outs; **the animation stays first** (Kel: don't remove it). Captions use each wrapper's line. _Open: credit (solo or with Aimee)._
 - **Brand Voice:** install card shown again; not installed yet (installs happen on Kel's side).
+
+### ✅ Round 11 (2026-12-24)
+- **Let's Talk intro (Kel picked A):** "Pick a time to talk, or tell me about it in writing. Either way, I reply within one business day." (The one-business-day promise stays, as locked in Section 10.)
+- **Content Creation and Writing show no proof box** until there's real work (Kel: a written offer for now). The empty "Proof to add / Examples coming soon" boxes are gone; the offer stands on its own. Proof ideas offered to Kel (Register).
+- _Open:_ confirmation line · How I work last step · PlayStation caption casing.
 
 ### ✅ Round 10 (2026-12-24)
 - **Send an inquiry:** the line "Tell me what you're working on." removed (Kel: the words are already there).

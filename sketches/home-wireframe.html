@@ -485,7 +485,7 @@
       ['ideas','Quick ideas: short spec lines and product copy (more incoming)'],['mic','On the Mic: Boiler Room LA: heds, starting at Kel\'s intro','','',YT]]},
     about:{t:'Who says you can’t do it all?',b:[],
       bio:['I’m Kelvin (Kel) Attabuatsi, and I believe the best ideas are born when both sides of the brain collide… right and left. Creative and analytical. Each enhancing one another, making for stronger, smarter work.','This balance shapes my approach to every project, combining creativity with strategy to deliver results. So if you’re looking for innovative, thoughtful, and results-driven work, or a voice that can carry a room, I’m your person.','But for now, I’ll let my words do the talking.']},
-    talk:{t:'Let\'s Talk',l:'Book a call first; send an inquiry if you prefer. I reply within one business day.',b:[['book','Book a call','A 20-minute video call. Pick a time that works (Calendly goes here).'],['inquiry','Send an inquiry','Sketch: nothing is sent yet. The form service gets picked with the host (Section 14).'],['email','Email or call','Email and phone go here (Kel to provide).']]},
+    talk:{t:'Let\'s Talk',l:'Pick a time to talk, or tell me about it in writing. Either way, I reply within one business day.',b:[['book','Book a call','A 20-minute video call. Pick a time that works (Calendly goes here).'],['inquiry','Send an inquiry','Sketch: nothing is sent yet. The form service gets picked with the host (Section 14).'],['email','Email or call','Email and phone go here (Kel to provide).']]},
   };
   // Nodes, their options, and what each option previews on hover
   const NODES=[
@@ -536,7 +536,7 @@
   function svcDetail([id,name,what,who,get,img,cap,go]){
     const proof=go==='__play__'?clipProof(0)
       :img?`<figure class="svc-proof">${go?`<button class="proof" data-go="${go}">`:'<div class="proof">'}<img src="${img==='__YT__'?YT:img}" alt="${cap}">${go?'</button>':'</div>'}<figcaption>${cap}</figcaption>${go?`<button class="pill" data-go="${go}">See the full campaign</button>`:''}</figure>`
-                    :`<figure class="svc-proof empty"><div class="proof">${cap||'Proof to add'}</div></figure>`;
+                    :''; // no proof yet: the written offer stands on its own
     return `<h2>${name}</h2><p class="svc-what">${what}</p>${proof}
       <dl><dt>Who it's for</dt><dd>${who}</dd><dt>What you get</dt><dd>${get}</dd></dl>`;
   }

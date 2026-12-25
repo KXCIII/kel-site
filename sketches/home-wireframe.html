@@ -452,7 +452,7 @@
     document.querySelector('.note').textContent='Sketch: Glass violet with more life (Blend E fonts). Still placeholder photo and copy.';
     window.__LIFE=true; })();
   // ---------- Content (each topic shows only itself) ----------
-  const SPEC='Spec campaign. Not affiliated with or produced for the brand.'; // credits already sit in the facts row
+  const SPEC=b=>`Spec campaign. Not affiliated with or produced for ${b}.`; // credits already sit in the facts row
   // one soft line per page, in Kel's voice (placeholder wording until Section 11); the header button is the one Book a call
   const SOFT={campaigns:['From idea to campaign.','Let\'s make yours.'],playstation:['','Let\'s talk.'],tayst:['','Let\'s talk.'],
               fun:['Got a wild idea?','Let\'s talk.'],about:['','Let’s talk… and create.']};
@@ -461,7 +461,7 @@
     services:{t:'Services',custom:'services'},
     campaigns:{t:'Campaigns',l:'Ads, start to finish.',cards:[['playstation','PlayStation','2023 · OOH + Social + Print + Rebrand','"No changes. Just improvements."','previews/lg/ps-billboard.jpg'],['tayst','Tayst Coffee Roaster','2024 · OOH + Social + Partnership + Rebrand','"Don\'t give up your seat."','previews/lg/t-bus.jpg']],b:[]},
     playstation:{t:'PlayStation: Timelessly ahead.',facts:[['Client','PlayStation'],['Project style','OOH + Social + Print + Rebrand'],['Year','2023'],['Credits','Copywriter: Kelvin Attabuatsi · Creative Director: Aimee Hernandez']],
-      before:[['The context','Since the early \'90s, Sony has commanded the gaming industry. From fresh classics like Crash Bandicoot to Final Fantasy, PlayStation has entertained millions of people worldwide. With its fifth-generation console, PlayStation showed us once again that innovation never goes out of style.'],
+      before:[['The context','Since the early \'90s, Sony has commanded the gaming industry. With fresh classics like Crash Bandicoot and Final Fantasy, PlayStation has entertained millions of people worldwide. With its fifth console, PlayStation showed us once again that innovation never goes out of style.'],
               ['The idea','This is what innovation is about. Aimee and I wanted to show how we see innovation, and we built the whole campaign on one motto: <strong>Innovation Beyond Boundaries.</strong> We brought it to life across print, OOH, and social, with one line that stretches across every product: <em>No changes. Just improvements.</em>'],
               ['The manifesto','<q class="litline">History has shown us that in order to survive, we must continue to reinvent ourselves. Evolution is hardcoded within our DNA and our products. Sony is seamlessly intertwined with the future of gaming. So while the competition attempts to close in, we branch out. That is the beauty of Sony Gaming: innovation beyond boundaries.</q>']],
       after:[['The event: Run for your life with VR','<q>Come on and take fear to new heights! Will you survive? Take your chances with The Walking Dead: Saints &amp; Sinners VR. Rest in fear.</q> Sony sets up a VR gaming booth beside The Walking Dead maze at Universal Studios, so guests can play the soon-to-be-released <em>The Walking Dead: Saints &amp; Sinners</em> VR game before they walk into the maze.',[['previews/lg/ps-universal.jpg','Event: Universal Studios × The Walking Dead VR']]],
@@ -569,7 +569,7 @@
   const FUN=[
     {id:'dove',t:'Dove Promises',line:'“Yes, there’s other flavors.”',cover:'previews/lg/dove-animated.mp4',
       pieces:[['previews/lg/dove-animated.mp4','Dove Promises (animation)'],['previews/lg/dove-foil-yes-theres-other-flavors.jpg','“Yes, there’s other flavors.”'],['previews/lg/dove-foil-take-a-bite.jpg','“Take a bite… and another.”'],['previews/lg/dove-foil-dont-worry.jpg','“Don’t worry, you can have another one.”']],
-      wu:'I remember sitting at my desk, mindlessly devouring half a bag of these irresistible chocolates. It wasn’t until the mild regret (aka stomach ache) set in that I even noticed the little messages inside the wrappers. Every Dove Promise has one printed inside the foil, so you only ever read them mid-bite, one chocolate at a time. One read, “What are you waiting for?”<br><br>Dove was speaking right through me. I had eaten my way to that message without looking for it. So I took Dove’s advice, with a twist. I reimagined the wrappers with fresh copy of my own, a modern voice that is personable, funny, and tasteful.',credit:'Copywriter: Kelvin Attabuatsi · Graphics: Aimee Hernandez'},
+      wu:'I remember sitting at my desk, mindlessly devouring half a bag of these irresistible chocolates. It wasn’t until the mild regret (aka stomachache) set in that I even noticed the little messages inside the wrappers. Every Dove Promise has one printed inside the foil, so you only ever read them mid-bite, one chocolate at a time. One read, “What are you waiting for?”<br><br>Dove was speaking right through me. I had eaten my way to that message without looking for it. So I took Dove’s advice, with a twist. I reimagined the wrappers with fresh copy of my own, a modern voice that is personable, funny, and tasteful.',credit:'Copywriter: Kelvin Attabuatsi · Graphics: Aimee Hernandez'},
     {id:'tacobell',t:'Taco Bell: The Sauce Packets',line:'“Yearn for the burn.”',cover:'previews/lg/tb-packets.jpg',
       pieces:[['previews/lg/tb-packets.jpg','Taco Bell: all four heat levels'],['previews/lg/tb-mild.jpg','Mild: “It’s only spicy if you believe it.”'],['previews/lg/tb-hot.jpg','Hot: “Let’s keep things mild.”'],['previews/lg/tb-fire.jpg','Fire: “This calls for a Baja Blast.”'],['previews/lg/tb-diablo.jpg','Diablo: “Yearn for the burn.”']],
       wu:'A sauce packet is the smallest ad surface there is. A few words, a couple of seconds to make a statement, and it either lands or it doesn’t. So I wrote one voice across all four heat levels, with each packet doing a different job. Mild plays with your head. “It’s only spicy if you believe it.” Hot wants you to think twice. “Let’s keep things mild.” Fire sends you to quench the heat. “This calls for a Baja Blast.” And Diablo doesn’t explain anything. It just dares you. “Yearn for the burn.”',
@@ -577,7 +577,7 @@
     {id:'posters',t:'Movie posters',line:'“Home is never too far.”',cover:'previews/lg/mp-project-hail-mary.jpg',posters:true,credit:'Copywriter: Kelvin Attabuatsi',
       pieces:[['previews/lg/mp-project-hail-mary.jpg','Project Hail Mary: “Home is never too far.”','Ryland Grace is sent across the universe on a mission with no real way back. I wanted one line to hold the great distance and the goal at the same time: the one thing he is flying toward. Home.'],
               ['previews/lg/mp-michael.jpg','Michael: “A stage set for greatness.”','People bought tickets without knowing what they were about to witness. Not many could command an audience like Michael, and the line points at everything that had to be built, rehearsed, and believed before he ever stepped into the light.'],
-              ['previews/lg/mp-gladiator.jpg','Gladiator: “Mercy is optional.”','In the arena, mercy was a real decision, one that was never given. The line gives life to trivial hope… No one comes out alive.'],
+              ['previews/lg/mp-gladiator.jpg','Gladiator: “Mercy is optional.”','In the arena, mercy was a real decision, one that was never given. The line gives life to a hope that was never real… No one comes out alive.'],
               ['previews/lg/mp-truman-show.jpg','The Truman Show: “Reality starts with him.”','Everything in Truman’s world was built for him, and almost none of it was real. The line says he is the one true thing in it and marks the moment he stops living in their story and starts his own.']]},
   ];
   const FUNIDS=FUN.map(f=>f.id); let funItem=null;
@@ -636,7 +636,7 @@
   function talkBody(id){
     if(id==='book') return `<h2 class="sr-only">Book a call</h2><p class="talk-sub">A 20-minute video call. Pick a time that works.</p>
       <div class="cal-ph">Calendly calendar goes here<br><small>Intro call · 20 min · video</small></div>`;
-    return `<h2 class="sr-only">Send an inquiry</h2><p class="talk-sub">Tell me what you're working on. <span class="ph">(Sketch: nothing is sent yet.)</span></p>${inquiryForm()}`;
+    return `<h2 class="sr-only">Send an inquiry</h2>${inquiryForm()}`;
   }
   function selectTalk(id){ panel.querySelectorAll('.talk-tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.talk===id)); const tp=panel.querySelector('.talk-panel'); if(tp) tp.innerHTML=talkBody(id); }
   panel.addEventListener('click',e=>{ const t=e.target.closest('[data-talk]'); if(t){ selectTalk(t.dataset.talk); history.replaceState(history.state,'','?p=talk'+keepFont()+'#'+t.dataset.talk); } });
@@ -684,7 +684,7 @@
     return `<button class="close" data-close aria-label="Close and go back to the nucleus">Close</button>
       <h1>${P.t}</h1>${P.st?`<p class="statement">${P.st}</p>`:''}${P.m?`<p class="meta">${P.m}</p>`:''}${facts}${P.l?`<p class="lede">${P.l}</p>`:''}${P.bio?`<div class="bio">${P.bio.map((x,i)=>(P.langs&&i===P.bio.length-1?`<p class="langs">${P.langs}</p>`:'')+`<p>${x}</p>`).join('')}</div>`:''}${story(P.before)}
       ${P.before?'<h2 class="work-title">The work</h2>':''}${blocks}${key==='talk'?howWork():''}${story(P.after)}
-      ${P.spec?`<p class="cap" style="margin-top:1.6rem">${P.spec===true?SPEC:P.spec}</p>`:''}
+      ${P.spec?`<p class="cap" style="margin-top:1.6rem">${P.spec===true?SPEC(P.facts[0][1]):P.spec}</p>`:''}
       ${P.next?`<div class="end"><button class="pill" data-go="${P.next[0]}">${P.next[1]}</button></div>`:''}
       ${SOFT[key]?`<p class="soft">${SOFT[key][0]?SOFT[key][0]+' ':''}<button class="pill" data-go="talk#book">${SOFT[key][1]}</button></p>`:''}`;
   }

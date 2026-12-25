@@ -1021,6 +1021,13 @@ Legend: 🔒 Kel's approved words · ✅ Kel approved in review · ✍️ Claude
 - **Dove Promises** (from Kel's new PDF): Kel's write-up added in full ("mid bite" → "mid-bite"); the three new full-foil wrappers (1290 px) replace the old cut-outs; **the animation stays first** (Kel: don't remove it). Captions use each wrapper's line. _Open: credit (solo or with Aimee)._
 - **Brand Voice:** install card shown again; not installed yet (installs happen on Kel's side).
 
+### ✅ Round 10 (2026-12-24)
+- **Send an inquiry:** the line "Tell me what you're working on." removed (Kel: the words are already there).
+- **Gladiator (Kel picked D):** "The line gives life to a hope that was never real… No one comes out alive."
+- **Spec labels name the brand (Kel):** "Spec campaign. Not affiliated with or produced for PlayStation." / "…for Tayst Coffee Roaster." The Fun keeps "these brands" (it covers several brands and films).
+- **Kel's typo flags fixed (Kel: yes):** "stomachache" (Dove) · "With its fifth console" (PlayStation) · "With fresh classics like Crash Bandicoot and Final Fantasy" (PlayStation; "From… to" removed so the sentence reads cleanly).
+- _Open:_ Let's Talk intro (Kel likes C; wants "responsive" instead of "one business day"; that would change the locked Section 10 reply line, so it gets a Change Log note when decided) · confirmation line (after the intro) · How I work last step · PlayStation caption casing.
+
 ### ✅ Round 9 (2026-12-24): Brand Voice check fixes
 Brand Voice ran in a separate session (report only). Applied with Kel's yes:
 - Footer: "Working locally and remotely" (was "Working everywhere").

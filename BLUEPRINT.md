@@ -21,7 +21,7 @@ Status: ⬜ Not started · 🟡 In progress · 🔒 Locked
 | 8 | **Imagery & Media Style**: photos, video, icons | 🔒 Locked | 92% | — (photo incoming) |
 | 9 | **Motion & Interaction** | 🔒 Locked | 90% | — (scroll float parked on the Register) |
 | 10 | **Functionality**: booking, inquiry form, filters, embeds, analytics | 🔒 Locked | 90% | — (email, phone, Calendly setup, form service on the Register) |
-| 11 | **Copy**: the words on every page | 🟡 In progress | ~88% | Writing line (bios vs speeches), final voice read-through |
+| 11 | **Copy**: the words on every page | 🟡 In progress | ~90% | Final voice read-through |
 | 12 | **Mobile & Accessibility** | ⬜ | — | Section 5 |
 | 13 | **SEO & Social Sharing** | ⬜ | — | Section 1 |
 | 14 | **Tech, Hosting & Domain** | 🟡 | ~70% | Confirm host |
@@ -1027,7 +1027,8 @@ Facts from Kel; supporting text drafted by Claude (flagged for Kel to approve or
 - **Content Creation.** Kel does ideas + scripts and captions + a posting plan (no filming/editing, not on camera for now). _Who:_ Local businesses and creators who want to show up consistently. _Get:_ Content ideas + scripts · captions · a simple posting plan (unchanged; it already matched).
 - **Hosting / MC.** Kel wants music events/nightlife, brand launches & pop-ups, private events. _Who:_ Music events and nightlife · brand launches and pop-ups · private events and celebrations. _Get:_ Hosting / MC for your event · input on the run of show · a quick prep call beforehand.
 - **Writing.** Kel wants website copy, editing, speeches & scripts (not bios). _Who:_ Small businesses and individuals who need their words sharpened. _Get:_ Website copy · speeches and scripts · edits of what you already have.
-- _Open (Kel's call):_ the Writing "what it is" line still says "bios, about pages". Keep it, or change it to match (e.g., mention speeches)?
+- **Writing "what it is" line (Kel, 2026-12-24):** _"Websites, speeches, scripts. If it has to land, I'll make sure it does."_ (Kel's wording, built from option C; bios dropped.) Kept short and direct on purpose: no fluff on Services.
+- _Open:_ Writing's "What you get" now repeats the opening list; possible swap offered to Kel.
 - _Answered:_ listing every copywriting skill is not too much. The proof sits right beside it, and four short items still scan fast.
 
 ### ✅ Round 7 (2026-12-24)

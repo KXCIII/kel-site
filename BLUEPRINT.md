@@ -72,6 +72,7 @@ _Everything still to review, finish, or revisit, sorted by section. Checked at t
 | | **Donut shop (friend), January 2027:** real content work, so it's NOT labeled spec. Ask the owner's OK to show it, ask for a testimonial, and save before/after numbers if any (Section 2 targets) | January | Content |
 | | **Intro video on Kel's own channel:** Kel on camera, introducing himself and explaining what he does. Could also become About/Services proof (that would add "on camera" to Content Creation) | When ready | Content |
 | | **Before/after rewrites** (a real brand's post or a local About page, shown beside Kel's version, labeled spec) for future proof | Later | Content |
+| | Revisit page size C (full page, carousel to the screen edge): `?panel=C` | Later | Section 5 / polish |
 | | Revisit The Fun soft line (kept "Got a wild idea? Let's talk." for now; D-style rewordings on file in round 7) · languages line cut for now (wording on file in round 6) | Revisit later | Section 11 / polish |
 | | Prices on Services: "starting at" or "let's talk" (still open from Section 4) | To decide | Section 10/11 |
 | **10. Functionality** | Calendly connector? · Fiverr link? · tap-to-call? · inquiry form fields | To decide | Section 10 |
@@ -1025,9 +1026,12 @@ Legend: 🔒 Kel's approved words · ✅ Kel approved in review · ✍️ Claude
 - **Dove Promises** (from Kel's new PDF): Kel's write-up added in full ("mid bite" → "mid-bite"); the three new full-foil wrappers (1290 px) replace the old cut-outs; **the animation stays first** (Kel: don't remove it). Captions use each wrapper's line. _Open: credit (solo or with Aimee)._
 - **Brand Voice:** install card shown again; not installed yet (installs happen on Kel's side).
 
-### 🟡 Round 13 (2026-12-24): read-through + page size
+### ✅ Round 13 (2026-12-24): read-through + page size
 - **Kel's read-through: all wording and work looks good.**
-- **New question (Kel):** topic pages feel cut off. Why: they open in an 820 px floating card over Home (the Section 5 "topics open in place" idea), so the work scrolls inside a small window. Options in the sketch: **A** current card · **B** wide card (`?panel=B`, up to 1160 px) · **C** full page (`?panel=C`: no card edge, content centered at 1100 px, the carousel runs to the screen edge). Phones barely change (the card is already nearly full width there). _Kel to pick; whichever wins becomes the default, logged as a Section 5 change._
+- **New question (Kel):** topic pages feel cut off. Why: they open in an 820 px floating card over Home (the Section 5 "topics open in place" idea), so the work scrolls inside a small window. Options in the sketch: **A** current card · **B** wide card (`?panel=B`, up to 1160 px) · **C** full page (`?panel=C`: no card edge, content centered at 1100 px, the carousel runs to the screen edge). Phones barely change (the card is already nearly full width there). **Kel picked B (wide card), with nothing cut off**; C stays on file to revisit later (Register). Carousels now show one whole piece at a time, centered and larger (no peeking piece cut by the card edge); arrows, the counter and swipe still move through them.
+- **Work-type labels (Kel: shows range and validity):** a small label before each caption. PlayStation: Out of home (billboard ×3, per Kel the two wide ads are billboards; captions now say "Billboard") · Print (magazine, 2 posters) · Event (Universal). Tayst: Out of home (bus shelter, subway, sidewalk poster, shopping cart screen) · Digital (Men's Health website banner) · Partnership (Patagonia, Ben & Jerry's) · Packaging (Compost Cocoa pint). _Kel to confirm each type._
+- **Bug fixed:** scrolling with the mouse over a carousel didn't scroll the page (the carousel row grabbed the wheel). Fixed.
+- **Section 11: Kel's read-through passed** ("all wording and work looks good").
 
 ### ✅ Round 12 (2026-12-24)
 - **Inquiry confirmation (Kel, from B):** "Message received! Talk soon (within one business day, to be exact)."
@@ -1288,6 +1292,7 @@ _Ideas that belong to a later section. We'll pick them up when we get there._
 ---
 
 ## Change Log
+- 2026-12-24: **Section 5 (unlocked on purpose, Kel):** topic pages open in a wider card (up to 1160 px, was 820 px) and carousels show one whole piece at a time. Why: the work felt cut off. Full-page option C kept for later.
 
 - 2026-12-04: Draft v1 written.
 - 2026-12-12: Added the section tracker (16 sections), the 90% gate rule, the Parking Lot and this Change Log. Created CLAUDE.md (project rules).

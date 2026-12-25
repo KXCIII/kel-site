@@ -59,7 +59,9 @@
   body.panel-B .panel{width:min(1160px,calc(100% - 2.5rem))}
   body.panel-C .panel{width:100%;bottom:0!important;border-radius:0;border:0;border-top:1px solid var(--line);padding-left:max(2.2rem,calc((100% - 1100px)/2));padding-right:max(2.2rem,calc((100% - 1100px)/2))}
   body.panel-C .panel::before{margin-left:calc(-1*max(2.2rem,calc((100% - 1100px)/2)));margin-right:calc(-1*max(2.2rem,calc((100% - 1100px)/2)))}
-  body.panel-B .slide,body.panel-C .slide{max-width:min(85%,760px)}
+  body.panel-B .slide,body.panel-C .slide{flex:0 0 100%;max-width:100%;display:flex;flex-direction:column;align-items:center}
+  body.panel-B .slide img,body.panel-B .slide video,body.panel-C .slide img,body.panel-C .slide video{height:min(440px,52vh)}
+  body.panel-B .slide figcaption,body.panel-C .slide figcaption{text-align:center;max-width:60ch}
   body.panel-C .carousel .track{margin-right:calc(-1*max(2.2rem,calc((100vw - 1100px)/2)));padding-right:2rem}
   .panel .back{position:sticky;top:0;float:left;z-index:2;font:inherit;font-weight:600;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:.3rem .85rem;cursor:pointer;color:var(--ink)}
   .panel .back:hover,.panel .close:hover{border-color:var(--ink)}
@@ -138,16 +140,17 @@
   .litline .w.on{color:var(--ink)}
   /* The work: a swipeable carousel */
   .carousel{margin:.4rem 0 2.6rem}
-  .track{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:.4rem .2rem 1rem;scrollbar-width:none}
+  .track{display:flex;gap:1rem;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:.4rem .2rem 1rem;scrollbar-width:none}
   .track::-webkit-scrollbar{display:none}
   .slide{flex:none;scroll-snap-align:start;margin:0;max-width:85%}
   .slide .zoom{background:transparent;padding:0;border:0;cursor:zoom-in;display:block}
   .slide img,.slide video{display:block;height:min(340px,46vh);width:auto;max-width:100%;object-fit:contain;border-radius:14px;box-shadow:0 22px 44px -26px rgba(20,21,26,.45)}
   .slide figcaption{font-size:.82rem;color:var(--soft);margin-top:.5rem;max-width:40ch}
+  .kind{display:inline-block;font-size:.76rem;font-weight:600;color:var(--ink);background:rgba(255,255,255,.8);border:1px solid var(--line);border-radius:999px;padding:.08rem .55rem;margin-right:.45rem;vertical-align:1px}
   .car-nav{display:flex;align-items:center;gap:.8rem;justify-content:flex-end}
   .car-nav button{font:inherit;width:2.4rem;height:2.4rem;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.7);cursor:pointer;font-size:1.3rem;line-height:1}
   .car-count{font-size:.85rem;color:var(--soft);min-width:3.5em;text-align:center}
-  @media (max-width:700px){ .slide img,.slide video{height:220px} .car-nav{justify-content:center} }
+  @media (max-width:700px){ .slide img,.slide video,body[class*=panel-] .slide img,body[class*=panel-] .slide video{height:auto;max-height:300px} .car-nav{justify-content:center} }
   @media (prefers-reduced-motion:reduce){ .panel .fl{opacity:1;transform:none;transition:none} }
   /* Images: shown at their real size or smaller, never stretched */
   .panel .img{aspect-ratio:auto;min-height:120px;padding:0;border:0;width:100%;cursor:zoom-in;display:flex;align-items:center;justify-content:center;background:var(--fill)}
@@ -456,7 +459,7 @@
   (function(){ const q=new URLSearchParams(location.search); if((q.get('life')||'1')!=='1' || q.get('palette')==='0') return; // default on; ?life=0 turns it off
     document.body.classList.add('life'); if(!document.body.classList.contains('pal')) document.body.classList.add('pal','pal-1');
     document.querySelector('.note').textContent='Sketch: Glass violet with more life (Blend E fonts). Still placeholder photo and copy.';
-    window.__LIFE=true; const PV=new URLSearchParams(location.search).get('panel'); if(PV==='B'||PV==='C') document.body.classList.add('panel-'+PV); })();
+    window.__LIFE=true; const PV=(new URLSearchParams(location.search).get('panel')||'B').toUpperCase(); document.body.classList.add('panel-'+(['A','B','C'].includes(PV)?PV:'B')); /* Kel picked B (2026-12-24); ?panel=A|C for the others */ })();
   // ---------- Content (each topic shows only itself) ----------
   const SPEC=b=>`Spec campaign. Not affiliated with or produced for ${b}.`; // credits already sit in the facts row
   // one soft line per page, in Kel's voice (placeholder wording until Section 11); the header button is the one Book a call
@@ -470,21 +473,21 @@
       before:[['The context','Since the early \'90s, Sony has commanded the gaming industry. With fresh classics like Crash Bandicoot and Final Fantasy, PlayStation has entertained millions of people worldwide. With its fifth console, PlayStation showed us once again that innovation never goes out of style.'],
               ['The idea','This is what innovation is about. Aimee and I wanted to show how we see innovation, and we built the whole campaign on one motto: <strong>Innovation Beyond Boundaries.</strong> We brought it to life across print, OOH, and social, with one line that stretches across every product: <em>No changes. Just improvements.</em>'],
               ['The manifesto','<q class="litline">History has shown us that in order to survive, we must continue to reinvent ourselves. Evolution is hardcoded within our DNA and our products. Sony is seamlessly intertwined with the future of gaming. So while the competition attempts to close in, we branch out. That is the beauty of Sony Gaming: innovation beyond boundaries.</q>']],
-      after:[['The event: Run for your life with VR','<q>Come on and take fear to new heights! Will you survive? Take your chances with The Walking Dead: Saints &amp; Sinners VR. Rest in fear.</q> Sony sets up a VR gaming booth beside The Walking Dead maze at Universal Studios, so guests can play the soon-to-be-released <em>The Walking Dead: Saints &amp; Sinners</em> VR game before they walk into the maze.',[['previews/lg/ps-universal.jpg','Event: Universal Studios × The Walking Dead VR']]],
+      after:[['The event: Run for your life with VR','<q>Come on and take fear to new heights! Will you survive? Take your chances with The Walking Dead: Saints &amp; Sinners VR. Rest in fear.</q> Sony sets up a VR gaming booth beside The Walking Dead maze at Universal Studios, so guests can play the soon-to-be-released <em>The Walking Dead: Saints &amp; Sinners</em> VR game before they walk into the maze.',[['previews/lg/ps-universal.jpg','Universal Studios × The Walking Dead VR','Event']]],
              ['Behind it','What started as a simple homework presentation in class led to a great friendship and the project you see today. Aimee and I both have an affinity for PlayStation.']],
       l:'',img:true,spec:true,next:['tayst','Next campaign: Tayst'],b:[
-      ['','Billboard: "No changes. Just improvements."','','','previews/lg/ps-billboard.jpg'],['','Magazine: "An extension of mankind."','','','previews/lg/ps-magazine.png'],
-      ['','Poster: "Sound you can feel."','','','previews/lg/ps-sound.jpg'],['','Poster: "Outpace evolution."','','','previews/lg/ps-evolution.jpg'],
-      ['','Banner: "No changes. Just eye tracking."','','','previews/lg/ps-eye.jpg'],['','Banner: "No changes. Just haptic feedback."','','','previews/lg/ps-haptic.jpg']]},
+      ['','Billboard: "No changes. Just improvements."','Out of home','','previews/lg/ps-billboard.jpg'],['','Magazine: "An extension of mankind."','Print','','previews/lg/ps-magazine.png'],
+      ['','Poster: "Sound you can feel."','Print','','previews/lg/ps-sound.jpg'],['','Poster: "Outpace evolution."','Print','','previews/lg/ps-evolution.jpg'],
+      ['','Billboard: "No changes. Just eye tracking."','Out of home','','previews/lg/ps-eye.jpg'],['','Billboard: "No changes. Just haptic feedback."','Out of home','','previews/lg/ps-haptic.jpg']]},
     tayst:{t:'Tayst: Genuine flavor, genuine product.',facts:[['Client','Tayst Coffee Roaster'],['Project style','OOH + Social + Partnership + Rebrand'],['Year','2024'],['Credits','Copywriter: Kelvin Attabuatsi · Creative Director: Aimee Hernandez']],
       before:[['The context','Tayst\'s mission is clear: flavor for all to enjoy… sustainably. The company prides itself on delivering rich, ethically sourced coffee.'],
               ['The thinking','A bold coffee deserves a bold rebrand campaign. Working on this one reminded me why I love advertising: the campaign changed with every meeting. At first, we focused on how people weren\'t being sustainable enough and needed to take more action in their everyday lives. Over time, we realized most people already know. Most try to do the right thing. They just need to be reminded, and guided.'],
               ['The idea','<span class="litline">So how else would we do it than by respectfully calling them out?</span> The out-of-home ads, brought to life by Aimee Hernandez, tell people that if they have to make a choice, it should be Tayst. Every piece signs off the same way: <em>Fuel your fight.</em>']],
-      after:[['The partnerships','Exclusive partnerships with Patagonia and Ben &amp; Jerry\'s carry the message further, showing coffee lovers that Tayst is the ideal choice for drinking coffee ethically, while encouraging everyone to fuel their fight.',[['previews/lg/t-patagonia.jpg','Patagonia × Tayst'],['previews/lg/t-bj.jpg','Ben & Jerry\'s × Tayst: "Compost Cocoa"']]],
-             ['Compost Cocoa (Ben &amp; Jerry\'s × Tayst)','<q>From the mug to the pint… chocolate and coffee are reunited once again. With a twist. A twist so bold and brazen, we paired up with Tayst. For Mother Earth and the joy of your tayst buds. The mission is clear… save her!</q>',[['previews/lg/t-pint.jpg','Compost Cocoa pint']]]],
+      after:[['The partnerships','Exclusive partnerships with Patagonia and Ben &amp; Jerry\'s carry the message further, showing coffee lovers that Tayst is the ideal choice for drinking coffee ethically, while encouraging everyone to fuel their fight.',[['previews/lg/t-patagonia.jpg','Patagonia × Tayst','Partnership'],['previews/lg/t-bj.jpg','Ben & Jerry\'s × Tayst: "Compost Cocoa"','Partnership']]],
+             ['Compost Cocoa (Ben &amp; Jerry\'s × Tayst)','<q>From the mug to the pint… chocolate and coffee are reunited once again. With a twist. A twist so bold and brazen, we paired up with Tayst. For Mother Earth and the joy of your tayst buds. The mission is clear… save her!</q>',[['previews/lg/t-pint.jpg','Compost Cocoa pint','Packaging']]]],
       l:'',img:true,spec:true,next:['playstation','Next campaign: PlayStation'],b:[
-      ['','Bus shelter: "Don\'t give up your seat."','','','previews/lg/t-bus.jpg'],['','Subway: "Good people drink Tayst."','','','previews/lg/t-subway.jpg'],
-      ['','Sidewalk poster','','','previews/lg/t-sidewalk.jpg'],['','Shopping cart','','','previews/lg/t-cart.jpg'],['','Men\'s Health banner','','','previews/lg/t-menshealth.jpg']]},
+      ['','Bus shelter: "Don\'t give up your seat."','Out of home','','previews/lg/t-bus.jpg'],['','Subway: "Good people drink Tayst."','Out of home','','previews/lg/t-subway.jpg'],
+      ['','Sidewalk poster','Out of home','','previews/lg/t-sidewalk.jpg'],['','Shopping cart screen: "Bad people don’t return their carts."','Out of home','','previews/lg/t-cart.jpg'],['','Men\'s Health website banner','Digital','','previews/lg/t-menshealth.jpg']]},
     fun:{t:'The Fun',l:'Quick ideas that keep the creative juices flowing.',img:true,spec:'Spec work. Not affiliated with or produced for these brands.',b:[
       ['dove','Dove: "Yes, there\'s other flavors."','','','previews/lg/dove-animated.mp4',[['previews/lg/dove-1.png','Dove: "Yes, there\'s other flavors."'],['previews/lg/dove-3.png','Dove wrapper'],['previews/lg/dove-4.png','Dove wrapper']]],
 ['tacobell','Taco Bell: The Sauce Packets','A sauce packet is the smallest ad surface there is. A few words, a couple of seconds to make a statement, and it either lands or it doesn’t. So I wrote one voice across all four heat levels, with each packet doing a different job. Mild plays with your head. “It’s only spicy if you believe it.” Hot wants you to think twice. “Let’s keep things mild.” Fire sends you to quench the heat. “This calls for a Baja Blast.” And Diablo doesn’t explain anything. It just dares you. “Yearn for the burn.”<span class="credit">Copywriter: Kelvin Attabuatsi</span>','','previews/lg/tb-packets.jpg',[['previews/lg/tb-mild.jpg','Mild: “It’s only spicy if you believe it.”'],['previews/lg/tb-hot.jpg','Hot: “Let’s keep things mild.”'],['previews/lg/tb-fire.jpg','Fire: “This calls for a Baja Blast.”'],['previews/lg/tb-diablo.jpg','Diablo: “Yearn for the burn.”']]],
@@ -676,7 +679,7 @@
     if(P.custom==='services') return renderServices();
     const zoomBtn=(img,h)=>`<button class="img zoom" data-zoom="${img}" data-cap="${h.replace(/"/g,'&quot;')}" aria-label="Expand: ${h.replace(/"/g,'&quot;')}">${/\.mp4$/.test(img)?`<video src="${img}" autoplay muted loop playsinline aria-label="${h.replace(/"/g,'&quot;')}"></video>`:`<img src="${img}" alt="${h.replace(/"/g,'&quot;')}" loading="lazy">`}</button>`;
     if(P.before){ // case study: the work is a swipeable carousel
-      const slides=P.b.filter(b=>b[4]).map(([id,h,p,go,img])=>`<figure class="slide fl">${zoomBtn(img,h)}<figcaption>${h}</figcaption></figure>`).join('');
+      const slides=P.b.filter(b=>b[4]).map(([id,h,kind,go,img])=>`<figure class="slide fl">${zoomBtn(img,h)}<figcaption>${kind?`<span class="kind">${kind}</span>`:''}${h}</figcaption></figure>`).join(''); /* 3rd field = kind of work */
       var carousel=`<div class="carousel"><div class="track" tabindex="0" aria-label="The work: swipe or use the arrows">${slides}</div>
         <div class="car-nav"><button data-car="-1" aria-label="Previous piece">‹</button><span class="car-count">1 / ${P.b.filter(b=>b[4]).length}</span><button data-car="1" aria-label="Next piece">›</button></div></div>`;
     }
@@ -685,7 +688,7 @@
     const blocks=P.cards?cardsHtml:P.before?carousel:P.b.map(([id,h,p,go,img,x])=> P.img
       ? `<div class="block" ${id?`id="b-${id}"`:''}>${img?`<button class="img zoom" data-zoom="${img}" data-cap="${h.replace(/"/g,'&quot;')}" aria-label="Expand: ${h.replace(/"/g,'&quot;')}">${/\.mp4$/.test(img)?`<video src="${img}" autoplay muted loop playsinline aria-label="${h.replace(/"/g,'&quot;')}"></video>`:`<img src="${img}" alt="${h.replace(/"/g,'&quot;')}" loading="lazy">`}</button>`:`<div class="img">${h}</div>`}${more(x)}<div class="cap">${img?h:(p||'')}${x?` · ${x.length+1} pieces, click to see them all`:''}</div>${img&&p?`<p class="wu">${p}</p>`:''}</div>`
       : `<div class="block" ${id?`id="b-${id}"`:''}><h2>${go?`<button class="linkish" data-go="${go}">${h}</button>`:h}</h2><p>${p}</p>${id==='inquiry'?inquiryForm():''}</div>`).join('');
-    const story=arr=>(arr||[]).map(([h,p,art])=>art?`<section class="story fl with-art${art.length>1?' two':''}"><div class="story-text"><h2>${h}</h2><p>${p}</p></div><div class="story-art">${art.map(([im,c])=>`<figure>${zoomBtn(im,c)}<figcaption>${c}</figcaption></figure>`).join('')}</div></section>`:`<section class="story fl"><h2>${h}</h2><p>${p}</p></section>`).join('');
+    const story=arr=>(arr||[]).map(([h,p,art])=>art?`<section class="story fl with-art${art.length>1?' two':''}"><div class="story-text"><h2>${h}</h2><p>${p}</p></div><div class="story-art">${art.map(([im,c,kind])=>`<figure>${zoomBtn(im,c)}<figcaption>${kind?`<span class="kind">${kind}</span>`:''}${c}</figcaption></figure>`).join('')}</div></section>`:`<section class="story fl"><h2>${h}</h2><p>${p}</p></section>`).join('');
     const facts=P.facts?`<dl class="facts">${P.facts.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`:'';
     return `<button class="close" data-close aria-label="Close and go back to the nucleus">Close</button>
       <h1>${P.t}</h1>${P.st?`<p class="statement">${P.st}</p>`:''}${P.m?`<p class="meta">${P.m}</p>`:''}${facts}${P.l?`<p class="lede">${P.l}</p>`:''}${P.bio?`<div class="bio">${P.bio.map((x,i)=>(P.langs&&i===P.bio.length-1?`<p class="langs">${P.langs}</p>`:'')+`<p>${x}</p>`).join('')}</div>`:''}${story(P.before)}

@@ -21,7 +21,7 @@ Status: ⬜ Not started · 🟡 In progress · 🔒 Locked
 | 8 | **Imagery & Media Style**: photos, video, icons | 🔒 Locked | 92% | — (photo incoming) |
 | 9 | **Motion & Interaction** | 🔒 Locked | 90% | — (scroll float parked on the Register) |
 | 10 | **Functionality**: booking, inquiry form, filters, embeds, analytics | 🔒 Locked | 90% | — (email, phone, Calendly setup, form service on the Register) |
-| 11 | **Copy**: the words on every page | 🟡 In progress | ~92% | Kel's final read-through |
+| 11 | **Copy**: the words on every page | 🟡 In progress | ~92% | Read-through passed; awaiting Kel's confidence to lock |
 | 12 | **Mobile & Accessibility** | ⬜ | — | Section 5 |
 | 13 | **SEO & Social Sharing** | ⬜ | — | Section 1 |
 | 14 | **Tech, Hosting & Domain** | 🟡 | ~70% | Confirm host |
@@ -1029,7 +1029,7 @@ Legend: 🔒 Kel's approved words · ✅ Kel approved in review · ✍️ Claude
 ### ✅ Round 13 (2026-12-24): read-through + page size
 - **Kel's read-through: all wording and work looks good.**
 - **New question (Kel):** topic pages feel cut off. Why: they open in an 820 px floating card over Home (the Section 5 "topics open in place" idea), so the work scrolls inside a small window. Options in the sketch: **A** current card · **B** wide card (`?panel=B`, up to 1160 px) · **C** full page (`?panel=C`: no card edge, content centered at 1100 px, the carousel runs to the screen edge). Phones barely change (the card is already nearly full width there). **Kel picked B (wide card), with nothing cut off**; C stays on file to revisit later (Register). Carousels now show one whole piece at a time, centered and larger (no peeking piece cut by the card edge); arrows, the counter and swipe still move through them.
-- **Work-type labels (Kel: shows range and validity):** a small label before each caption. PlayStation: Out of home (billboard ×3, per Kel the two wide ads are billboards; captions now say "Billboard") · Print (magazine, 2 posters) · Event (Universal). Tayst: Out of home (bus shelter, subway, sidewalk poster, shopping cart screen) · Digital (Men's Health website banner) · Partnership (Patagonia, Ben & Jerry's) · Packaging (Compost Cocoa pint). _Kel to confirm each type._
+- **Work-type labels (Kel: shows range and validity):** a small label before each caption. PlayStation: Out of home (billboard ×3, per Kel the two wide ads are billboards; captions now say "Billboard") · Print (magazine, 2 posters) · Event (Universal). Tayst: Out of home (bus shelter, subway, sidewalk poster, shopping cart screen) · Digital (Men's Health website banner) · Partnership (Patagonia, Ben & Jerry's) · Packaging (Compost Cocoa pint). **Confirmed by Kel (2026-12-24).**
 - **Bug fixed:** scrolling with the mouse over a carousel didn't scroll the page (the carousel row grabbed the wheel). Fixed.
 - **Section 11: Kel's read-through passed** ("all wording and work looks good").
 

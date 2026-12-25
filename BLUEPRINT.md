@@ -1025,6 +1025,10 @@ Legend: 🔒 Kel's approved words · ✅ Kel approved in review · ✍️ Claude
 - **Dove Promises** (from Kel's new PDF): Kel's write-up added in full ("mid bite" → "mid-bite"); the three new full-foil wrappers (1290 px) replace the old cut-outs; **the animation stays first** (Kel: don't remove it). Captions use each wrapper's line. _Open: credit (solo or with Aimee)._
 - **Brand Voice:** install card shown again; not installed yet (installs happen on Kel's side).
 
+### 🟡 Round 13 (2026-12-24): read-through + page size
+- **Kel's read-through: all wording and work looks good.**
+- **New question (Kel):** topic pages feel cut off. Why: they open in an 820 px floating card over Home (the Section 5 "topics open in place" idea), so the work scrolls inside a small window. Options in the sketch: **A** current card · **B** wide card (`?panel=B`, up to 1160 px) · **C** full page (`?panel=C`: no card edge, content centered at 1100 px, the carousel runs to the screen edge). Phones barely change (the card is already nearly full width there). _Kel to pick; whichever wins becomes the default, logged as a Section 5 change._
+
 ### ✅ Round 12 (2026-12-24)
 - **Inquiry confirmation (Kel, from B):** "Message received! Talk soon (within one business day, to be exact)."
 - **How I work, last step (Kel picked B):** "Final copy, content, or the night itself, delivered and ready to use. Need a tweak later? I'm a message away."

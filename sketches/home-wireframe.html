@@ -55,6 +55,12 @@
   .panel{position:absolute;left:50%;transform:translate(-50%,16px);top:86px;bottom:74px;width:min(820px,calc(100% - 2rem));overflow:auto;z-index:5;
          background:#fff;border:1px solid var(--line);border-radius:26px;padding:2rem 2.2rem 2.5rem;opacity:0;pointer-events:none;transition:opacity .35s,transform .35s}
   .panel.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+  /* Panel size options (sketch): ?panel=B wide card · ?panel=C full page */
+  body.panel-B .panel{width:min(1160px,calc(100% - 2.5rem))}
+  body.panel-C .panel{width:100%;bottom:0!important;border-radius:0;border:0;border-top:1px solid var(--line);padding-left:max(2.2rem,calc((100% - 1100px)/2));padding-right:max(2.2rem,calc((100% - 1100px)/2))}
+  body.panel-C .panel::before{margin-left:calc(-1*max(2.2rem,calc((100% - 1100px)/2)));margin-right:calc(-1*max(2.2rem,calc((100% - 1100px)/2)))}
+  body.panel-B .slide,body.panel-C .slide{max-width:min(85%,760px)}
+  body.panel-C .carousel .track{margin-right:calc(-1*max(2.2rem,calc((100vw - 1100px)/2)));padding-right:2rem}
   .panel .back{position:sticky;top:0;float:left;z-index:2;font:inherit;font-weight:600;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:.3rem .85rem;cursor:pointer;color:var(--ink)}
   .panel .back:hover,.panel .close:hover{border-color:var(--ink)}
   .panel .back~h1{clear:both;padding-top:.6rem}
@@ -450,7 +456,7 @@
   (function(){ const q=new URLSearchParams(location.search); if((q.get('life')||'1')!=='1' || q.get('palette')==='0') return; // default on; ?life=0 turns it off
     document.body.classList.add('life'); if(!document.body.classList.contains('pal')) document.body.classList.add('pal','pal-1');
     document.querySelector('.note').textContent='Sketch: Glass violet with more life (Blend E fonts). Still placeholder photo and copy.';
-    window.__LIFE=true; })();
+    window.__LIFE=true; const PV=new URLSearchParams(location.search).get('panel'); if(PV==='B'||PV==='C') document.body.classList.add('panel-'+PV); })();
   // ---------- Content (each topic shows only itself) ----------
   const SPEC=b=>`Spec campaign. Not affiliated with or produced for ${b}.`; // credits already sit in the facts row
   // one soft line per page, in Kel's voice (placeholder wording until Section 11); the header button is the one Book a call
@@ -708,7 +714,7 @@
   const fontParam=new URLSearchParams(location.search).get('font');
   const palParam=new URLSearchParams(location.search).get('palette');
   const lifeParam=new URLSearchParams(location.search).get('life');
-  const keepFont=()=>(new URLSearchParams(location.search).get('nav')?'&nav='+new URLSearchParams(location.search).get('nav'):'')+(new URLSearchParams(location.search).get('fun')?'&fun='+new URLSearchParams(location.search).get('fun'):'')+(fontParam?'&font='+fontParam:'')+(palParam?'&palette='+palParam:'')+(lifeParam?'&life='+lifeParam:''); const keepFontQ=()=>{const k=keepFont(); return k?'?'+k.slice(1):'';};
+  const keepFont=()=>(new URLSearchParams(location.search).get('nav')?'&nav='+new URLSearchParams(location.search).get('nav'):'')+(new URLSearchParams(location.search).get('fun')?'&fun='+new URLSearchParams(location.search).get('fun'):'')+(new URLSearchParams(location.search).get('panel')?'&panel='+new URLSearchParams(location.search).get('panel'):'')+(fontParam?'&font='+fontParam:'')+(palParam?'&palette='+palParam:'')+(lifeParam?'&life='+lifeParam:''); const keepFontQ=()=>{const k=keepFont(); return k?'?'+k.slice(1):'';};
   panel.addEventListener('click',e=>{const g=e.target.closest('[data-go]'); if(g) openTopic(g.dataset.go); if(e.target.closest('[data-close]')) closeTopic();});
   center.addEventListener('click',e=>{e.preventDefault(); if(current!=='about') openTopic('about');}); // photo always means About (Kel, 2026-12-23); "Kel" and Close go home
   document.querySelectorAll('nav a,.bar>.btn').forEach(a=>a.addEventListener('click',e=>{e.preventDefault(); const u=new URL(a.href); openTopic(u.searchParams.get('p')+(u.hash||''));

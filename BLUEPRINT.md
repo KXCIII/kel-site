@@ -1028,7 +1028,8 @@ Facts from Kel; supporting text drafted by Claude (flagged for Kel to approve or
 - **Hosting / MC.** Kel wants music events/nightlife, brand launches & pop-ups, private events. _Who:_ Music events and nightlife · brand launches and pop-ups · private events and celebrations. _Get:_ Hosting / MC for your event · input on the run of show · a quick prep call beforehand.
 - **Writing.** Kel wants website copy, editing, speeches & scripts (not bios). _Who:_ Small businesses and individuals who need their words sharpened. _Get:_ Website copy · speeches and scripts · edits of what you already have.
 - **Writing "what it is" line (Kel, 2026-12-24):** _"Websites, speeches, scripts. If it has to land, I'll make sure it does."_ (Kel's wording, built from option C; bios dropped.) Kept short and direct on purpose: no fluff on Services.
-- _Open:_ Writing's "What you get" now repeats the opening list; possible swap offered to Kel.
+- **Writing "What you get" (Kel):** _Writing from scratch · edits of what you already have_ (so it doesn't repeat the opening list).
+- **Plugin check (2026-12-24):** on the account: frontend-design, Design, Brand Voice (now enabled), Meshy. Brand Voice isn't loaded in this session (enabled after it started), so it runs from a new session. Meshy stays unused (no 3D at launch).
 - _Answered:_ listing every copywriting skill is not too much. The proof sits right beside it, and four short items still scan fast.
 
 ### ✅ Round 7 (2026-12-24)

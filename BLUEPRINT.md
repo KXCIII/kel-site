@@ -1025,6 +1025,11 @@ Legend: 🔒 Kel's approved words · ✅ Kel approved in review · ✍️ Claude
 - **Dove Promises** (from Kel's new PDF): Kel's write-up added in full ("mid bite" → "mid-bite"); the three new full-foil wrappers (1290 px) replace the old cut-outs; **the animation stays first** (Kel: don't remove it). Captions use each wrapper's line. _Open: credit (solo or with Aimee)._
 - **Brand Voice:** install card shown again; not installed yet (installs happen on Kel's side).
 
+### ✅ Round 12 (2026-12-24)
+- **Inquiry confirmation (Kel, from B):** "Message received! Talk soon (within one business day, to be exact)."
+- **How I work, last step (Kel picked B):** "Final copy, content, or the night itself, delivered and ready to use. Need a tweak later? I'm a message away."
+- _Open:_ PlayStation caption casing. The ads themselves are set in all caps, so captions follow the site's own rule; example shown to Kel.
+
 ### ✅ Round 11 (2026-12-24)
 - **Let's Talk intro (Kel picked A):** "Pick a time to talk, or tell me about it in writing. Either way, I reply within one business day." (The one-business-day promise stays, as locked in Section 10.)
 - **Content Creation and Writing show no proof box** until there's real work (Kel: a written offer for now). The empty "Proof to add / Examples coming soon" boxes are gone; the offer stands on its own. Proof ideas offered to Kel (Register).

@@ -651,7 +651,7 @@
     <p class="inq-err" role="alert" hidden></p>
     <button class="send" type="submit">Send inquiry</button>
   </form>
-  <p class="inq-done" hidden tabindex="-1">Sent. I reply within one business day.</p>`;
+  <p class="inq-done" hidden tabindex="-1">Message received! Talk soon (within one business day, to be exact).</p>`;
   panel.addEventListener('submit',e=>{ const f=e.target.closest('.inq'); if(!f) return; e.preventDefault();
     const err=f.querySelector('.inq-err'), bad=[];
     const E=f.elements; if(!E['name'].value.trim()) bad.push('your name'); if(!/^\S+@\S+\.\S+$/.test(E['email'].value.trim())) bad.push('a valid email'); if(!E['details'].value.trim()) bad.push('a few lines about the project');
@@ -661,7 +661,7 @@
   new MutationObserver(()=>{ panel.querySelectorAll('.inq input[type=date]').forEach(i=>{ if(!i.min) i.min=today(); }); }).observe(panel,{childList:true,subtree:true});
   panel.addEventListener('input',e=>{ const f=e.target.closest('.inq'); if(f) f.querySelector('.inq-err').hidden=true; });
   // How I work: lives on Let's Talk (what happens after you reach out)
-  const STEPS=[['Talk','A quick intro call. You tell me what you need, I ask the questions that matter.'],['Ideas','I come back with directions, not one guess. We pick together and sharpen it.'],['Make it work','Final copy, content, or the night itself, delivered and ready to use. Then I stay in touch.']];
+  const STEPS=[['Talk','A quick intro call. You tell me what you need, I ask the questions that matter.'],['Ideas','I come back with directions, not one guess. We pick together and sharpen it.'],['Make it work','Final copy, content, or the night itself, delivered and ready to use. Need a tweak later? I’m a message away.']];
   const howWork=()=>`<h2 class="how-title" id="b-how">How I work</h2><ol class="flow">${STEPS.map(([h,p])=>`<li><b>${h}</b><span>${p}</span></li>`).join('')}</ol>`;
   function render(key){
     const P=PAGES[key]; if(!P) return '';

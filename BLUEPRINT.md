@@ -22,8 +22,8 @@ Status: ⬜ Not started · 🟡 In progress · 🔒 Locked
 | 9 | **Motion & Interaction** | 🔒 Locked | 90% | — (scroll float parked on the Register) |
 | 10 | **Functionality**: booking, inquiry form, filters, embeds, analytics | 🔒 Locked | 90% | — (email, phone, Calendly setup, form service on the Register) |
 | 11 | **Copy**: the words on every page | 🔒 Locked | 92% | — (proof pieces, The Fun soft line on the Register) |
-| 12 | **Mobile & Accessibility** | 🟡 In progress | ~90% | Kel's look at the new top bar |
-| 13 | **SEO & Social Sharing** | ⬜ | — | Section 1 |
+| 12 | **Mobile & Accessibility** | 🔒 Locked | 90% | — (VoiceOver test on the Register) |
+| 13 | **SEO & Social Sharing** | 🟡 In progress | — | Round 1 |
 | 14 | **Tech, Hosting & Domain** | 🟡 | ~70% | Confirm host |
 | 15 | **Updates & Maintenance** | 🟡 | ~75% | Confirm workflow |
 | 16 | **Launch Plan & Success Measures** | ⬜ | — | Everything above |
@@ -1292,7 +1292,7 @@ _Ideas that belong to a later section. We'll pick them up when we get there._
 
 ---
 
-## Section 12: Mobile & Accessibility 🟡 _(started 2026-12-24)_
+## Section 12: Mobile & Accessibility 🔒 _(locked 2026-12-24, both ≥90%)_
 
 What it covers: the site works for everyone, on every screen. Phones, tablets and desktops; keyboard-only visitors; screen readers; people who turn on reduce motion; readable contrast and text size (WCAG 2.1 AA, already a Color rule).
 
@@ -1316,7 +1316,16 @@ Automated scan of every page + real keyboard testing (Tab / Enter / Esc / arrows
 
 ---
 
+## Section 13: SEO & Social Sharing 🟡 _(started 2026-12-24)_
+
+What it covers: how the site shows up in Google (page titles, descriptions, local Orange County search) and how a link looks when someone shares it (the preview card on texts, iMessage, LinkedIn, etc.).
+
+**Already decided** (carried in): search wording "Content Creator" first, "Copywriter" second, visible title stays "Multicreative Artist" (S1) · title pattern `Kel | Multicreative Artist · Content Creator & Copywriter` (S1) · Orange County, CA, locally and remotely (S2) · Cloudflare Web Analytics at go-live (S10). Open from earlier: the search description still says "designer" (must go: Kel is never presented as a designer).
+
+---
+
 ## Change Log
+- 2026-12-24: **Section 12 Mobile & Accessibility locked** (both ≥90%). Audit fixes applied; Back/Close moved into one sticky top bar.
 - 2026-12-24: **Section 11 Copy locked** (Kel and Claude ≥90%). Kel's read-through passed; Brand Voice check applied; serial comma and "click" wording adopted site-wide.
 - 2026-12-24: **Section 5 (unlocked on purpose, Kel):** topic pages open in a wider card (up to 1160 px, was 820 px) and carousels show one whole piece at a time. Why: the work felt cut off. Full-page option C kept for later.
 

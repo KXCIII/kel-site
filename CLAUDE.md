@@ -154,6 +154,14 @@ MCP connectors link Claude to outside services (calendars, hosts, design tools).
 - **Style:** serial comma; "click", not "tap"; sentence case in captions; spec labels name the brand; every caption starts with a work-type label.
 - **No placeholder text in the final build** ("Proof to add" boxes are hidden, not shown).
 
+## 3f. Mobile & Accessibility Rules 🔒 (Section 12, locked 2026-12-24)
+- **WCAG 2.1 AA** on every page. All text ≥4.5:1 contrast (small grey text included); re-check any new color.
+- **Keyboard:** everything works with Tab / Enter / Esc / arrows; visible focus outline; opening a page focuses its title; closing returns focus to what opened it; expanded pictures keep focus inside until closed.
+- **Screen readers:** one h1 per page (Home's is hidden); every image has alt text; every button and field has a name; errors are announced.
+- **Motion:** reduce motion stills all decorative motion and starts looping videos paused; every looping video has a Pause button. Background drift stays (Kel).
+- **Phones:** no sideways scroll from 320 px up; buttons, tabs and chips ≥44 px tall; Back/Close live in one sticky top bar.
+- **Before launch:** real VoiceOver test on an iPhone (Register).
+
 ## 4. Design Rules — _TBD_
 - **Interface / layout 🔒 (Section 5, locked 2026-12-19; re-locked 2026-12-19 with v7.3):**
   - **Home = the nucleus only:** Kel's photo in the center (→ About; "Tap to meet me"), four nodes around it: Services · Campaigns · The Fun · Let's Talk. No scrolling sections on Home.

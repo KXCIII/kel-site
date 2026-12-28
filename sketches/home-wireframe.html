@@ -448,8 +448,9 @@
   (function(){
     const k=(new URLSearchParams(location.search).get('font')||'E').toUpperCase(); if(!'ABCDE'.includes(k)) return; // default: Blend E (Section 6)
     const G='https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..800,100,1&family=Instrument+Sans:wght@400..700&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&display=swap';
-    const F='https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&f[]=clash-display@500,600,700&f[]=satoshi@400,500,700&display=swap';
-    [G,F].forEach(h=>{const l=document.createElement('link');l.rel='stylesheet';l.href=h;document.head.appendChild(l);});
+    // one request per family: Fontshare drops families when they're combined
+    const F=['general-sans@400,500,600,700','clash-display@600','satoshi@400,500,700'].map(f=>'https://api.fontshare.com/v2/css?f[]='+f+'&display=swap');
+    [G,...F].forEach(h=>{const l=document.createElement('link');l.rel='stylesheet';l.href=h;document.head.appendChild(l);});
     const T={A:['"Fraunces",serif;font-variation-settings:"SOFT" 100,"WONK" 1;font-weight:650','"Instrument Sans",sans-serif'],B:['"Bricolage Grotesque",sans-serif;font-weight:750;font-stretch:80%','"Bricolage Grotesque",sans-serif'],
              C:['"General Sans",sans-serif;font-weight:600','"General Sans",sans-serif'],D:['"Clash Display",sans-serif;font-weight:600','"Satoshi",sans-serif'],E:['"General Sans",sans-serif;font-weight:600','"General Sans",sans-serif']}[k];
     const disp = (k==='E'||k==='D') ? '"Clash Display",sans-serif;font-weight:600' : T[0];

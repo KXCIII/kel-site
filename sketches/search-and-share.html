@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Section 13 sketch: search and share</title>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-display@600&display=swap">
+<style>
+  :root{--ink:#14151A;--mid:#565960}
+  *{box-sizing:border-box}
+  body{margin:0;font:400 1rem/1.5 "General Sans",sans-serif;color:var(--ink);background:#fff}
+  main{max-width:1040px;margin:auto;padding:2rem 1.25rem 4rem}
+  h1{font:600 2rem/1.1 "Clash Display",sans-serif;margin:0 0 .4rem}
+  h2{font-size:1.35rem;margin:2.6rem 0 .3rem}
+  p{margin:.2rem 0 1rem;max-width:68ch;color:var(--mid)}
+  h3{font-size:1rem;margin:0 0 .6rem}
+  .row{display:grid;gap:1.8rem 1.4rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+  .g{max-width:620px;margin:1rem 0 1.8rem}
+  .g small{color:#4d5156;font:400 .85rem Arial,sans-serif}
+  .g b{display:block;font:400 1.25rem/1.3 Arial,sans-serif;color:#1a0dab;margin:.15rem 0}
+  .g span{font:400 .9rem/1.55 Arial,sans-serif;color:#474747}
+  .msg{container-type:inline-size;border-radius:18px;overflow:hidden;background:#ececf0;max-width:420px}
+  .msg footer{padding:.6rem .9rem .7rem;font-size:.86rem;line-height:1.35}
+  .msg footer b{display:block;font-weight:600}
+  .msg footer span{color:var(--mid)}
+  .card{aspect-ratio:1200/630;position:relative;overflow:hidden;
+    background:radial-gradient(60% 90% at 8% 0,rgba(140,108,255,.55),transparent 70%),radial-gradient(60% 90% at 100% 100%,rgba(110,195,255,.6),transparent 70%),radial-gradient(50% 70% at 90% 0,rgba(255,160,214,.42),transparent 70%),#fff}
+  .card strong{font:600 23cqw/.9 "Clash Display",sans-serif;letter-spacing:-.01em}
+  .card em{font:500 5.4cqw/1.2 "General Sans",sans-serif;font-style:normal}
+  .c1{display:flex;flex-direction:column;justify-content:center;padding:0 8cqw;gap:3cqw}
+  .c2{display:grid;place-content:center;text-align:center;gap:2.4cqw}
+  .c2 em{font-size:6.6cqw;font-weight:600}
+  .c2 i{font:500 4.2cqw/1.3 "General Sans",sans-serif;font-style:normal}
+  .c3{display:grid;grid-template-columns:1fr 38cqw;align-items:center;padding:0 7cqw;gap:4cqw}
+  .c3 strong{font-size:17cqw}.c3 em{font-size:4.6cqw}
+  .c3 div{display:grid;gap:2.4cqw}
+  .orb{aspect-ratio:1;border-radius:50%;background:rgba(255,255,255,.6);border:1.2cqw solid rgba(255,255,255,.9);box-shadow:0 3cqw 8cqw -3cqw rgba(112,82,245,.6);display:grid;place-items:center;text-align:center;font-size:3.4cqw;color:var(--mid)}
+</style></head><body><main>
+<h1>Search and share</h1>
+<p>Sketch only. The web address is a stand-in, and Google can choose to show different text than what we write.</p>
+
+<h2>Your name in Google</h2>
+<p>Same description each time, so you're only comparing the name.</p>
+<div id="names"></div>
+
+<h2>The card people see when your link is shared</h2>
+<p>Shown the size it lands in a text message.</p>
+<div class="row">
+  <section><h3>A. Name and title</h3><div class="msg"><div class="card c1"><strong>Kel</strong><em>Multicreative Artist</em></div><footer><b>Kelvin “Kel” Attabuatsi</b><span>yourdomain.com</span></footer></div></section>
+  <section><h3>B. Tagline</h3><div class="msg"><div class="card c2"><em>Left brain. Right brain.<br>Both on your side.</em><i>Kel, Multicreative Artist</i></div><footer><b>Kelvin “Kel” Attabuatsi</b><span>yourdomain.com</span></footer></div></section>
+  <section><h3>C. With your headshot, later</h3><div class="msg"><div class="card c3"><div><strong>Kel</strong><em>Multicreative Artist</em></div><div class="orb">New photo here</div></div><footer><b>Kelvin “Kel” Attabuatsi</b><span>yourdomain.com</span></footer></div></section>
+</div>
+</main>
+<script>
+const D='Content creator, copywriter, and MC in Orange County, CA, working locally and remotely. Creativity with strategy behind it. Book a 20-minute intro call.';
+[['A. Full name with Kel inside','Kelvin “Kel” Attabuatsi | Content Creator & Copywriter'],
+ ['B. Full name only','Kelvin Attabuatsi | Content Creator & Copywriter'],
+ ['C. Kel first (the current plan)','Kel | Multicreative Artist · Content Creator & Copywriter']].forEach(([h,t])=>{
+  const s=document.createElement('section'); s.innerHTML='<h3></h3><div class="g"><small>yourdomain.com</small><b></b><span></span></div>';
+  s.querySelector('h3').textContent=h; s.querySelector('b').textContent=t; s.querySelector('span').textContent=D; document.getElementById('names').append(s); });
+</script></body></html>

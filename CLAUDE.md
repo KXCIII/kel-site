@@ -41,7 +41,7 @@ Rule: don't install everything. Plugins make Claude read more; add each one at t
 | Now | Design quality, avoiding a generic AI look (the **one lead design plugin**) | `frontend-design` | ✅ On |
 | Now | Design critique, accessibility, UX copy | **Design** plugin | ✅ On |
 | Now | Look at every page on phone + desktop, click through, fix, look again | Built-in browser (does Playwright's job) | ✅ Built in |
-| Copy (Section 11) | Keep all copy in Kel's voice | **Brand Voice** | Suggested, not installed |
+| Copy (Section 11) | Keep all copy in Kel's voice | **Brand Voice** | ✅ On (2026-12-24) |
 | Build start | Planning → plan → tests before code | **Superpowers** | Install at build start |
 | Build start | Current, version-correct code docs | **context7** | Install at build start |
 | Build start | Security warnings: secrets, unsafe code | **Security Guidance** (Anthropic) | Install at build start |

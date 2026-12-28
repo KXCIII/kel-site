@@ -23,7 +23,7 @@ Status: ⬜ Not started · 🟡 In progress · 🔒 Locked
 | 10 | **Functionality**: booking, inquiry form, filters, embeds, analytics | 🔒 Locked | 90% | — (email, phone, Calendly setup, form service on the Register) |
 | 11 | **Copy**: the words on every page | 🔒 Locked | 92% | — (proof pieces, The Fun soft line on the Register) |
 | 12 | **Mobile & Accessibility** | 🔒 Locked | 90% | — (VoiceOver test on the Register) |
-| 13 | **SEO & Social Sharing** | 🟡 In progress | — | Round 1 |
+| 13 | **SEO & Social Sharing** | 🟡 In progress | ~75% | Kel's picks: name, card, search text |
 | 14 | **Tech, Hosting & Domain** | 🟡 | ~70% | Confirm host |
 | 15 | **Updates & Maintenance** | 🟡 | ~75% | Confirm workflow |
 | 16 | **Launch Plan & Success Measures** | ⬜ | — | Everything above |
@@ -74,6 +74,8 @@ _Everything still to review, finish, or revisit, sorted by section. Checked at t
 | | **Before/after rewrites** (a real brand's post or a local About page, shown beside Kel's version, labeled spec) for future proof | Later | Content |
 | | Revisit page size C (full page, carousel to the screen edge): `?panel=C` | Later | Section 5 / polish |
 | | Real screen reader test (VoiceOver on iPhone) on the finished build | Before launch | Section 12 / 16 |
+| | Google Business Profile: set up at go-live (Kel's account; hide home address, list service areas) | Go-live | Section 13 / 16 |
+| | Link preview card C: swap in the new headshot | When the photo is in | Section 13 |
 | | Revisit The Fun soft line (kept "Got a wild idea? Let's talk." for now; D-style rewordings on file in round 7) · languages line cut for now (wording on file in round 6) | Revisit later | Section 11 / polish |
 | | Prices on Services: "starting at" or "let's talk" (still open from Section 4) | To decide | Section 10/11 |
 | **10. Functionality** | Calendly connector? · Fiverr link? · tap-to-call? · inquiry form fields | To decide | Section 10 |
@@ -1321,6 +1323,31 @@ Automated scan of every page + real keyboard testing (Tab / Enter / Esc / arrows
 What it covers: how the site shows up in Google (page titles, descriptions, local Orange County search) and how a link looks when someone shares it (the preview card on texts, iMessage, LinkedIn, etc.).
 
 **Already decided** (carried in): search wording "Content Creator" first, "Copywriter" second, visible title stays "Multicreative Artist" (S1) · title pattern `Kel | Multicreative Artist · Content Creator & Copywriter` (S1) · Orange County, CA, locally and remotely (S2) · Cloudflare Web Analytics at go-live (S10). Open from earlier: the search description still says "designer" (must go: Kel is never presented as a designer).
+
+### 🟡 Round 1 (2026-12-27)
+**Kel's answers**
+- **Google Business Profile:** none yet. Set up at go-live (Register). Check then that the business qualifies: Google requires meeting customers in person, and hosting should cover that. Hide the home address and list service areas instead.
+- **Link preview card:** likes "Kel · Multicreative Artist" on the violet glass. The headshot version waits for the new photo.
+- **MC for hire:** yes, as a **supporting** search term. It's the service Kel has done least, so content creator and copywriter still lead.
+- **Name in search:** full name with "Kel" worked in. Exact form open.
+
+**Mockup:** `sketches/search-and-share.html` (3 name forms, 3 cards).
+_Claude's picks: name **A**, `Kelvin “Kel” Attabuatsi | Content Creator & Copywriter` · card **A** now, **C** once the headshot is in. Picking name A or B replaces the Section 1 title pattern (Change Log)._
+
+**Hidden search text (Claude's drafts, for Kel to approve).** "Designer" is gone.
+| Page | Title | Description |
+|---|---|---|
+| Home | Kelvin “Kel” Attabuatsi \| Content Creator & Copywriter | Content creator, copywriter, and MC in Orange County, CA, working locally and remotely. Creativity with strategy behind it. Book a 20-minute intro call. |
+| Services | Copywriting, Content & MC Services in Orange County \| Kel | Taglines, campaign ideas, content plans, event hosting, and writing for small businesses, brands, and events in Orange County, CA, and remotely. |
+| Campaigns | Ad Campaigns \| Kelvin Attabuatsi, Copywriter | Ads, start to finish. Spec campaigns for PlayStation and Tayst Coffee Roaster, written by Kelvin Attabuatsi. |
+| PlayStation | PlayStation Spec Campaign \| Kelvin Attabuatsi, Copywriter | "No changes. Just improvements." A 2023 spec campaign across print, out of home, and a VR event. Copy by Kelvin Attabuatsi, creative direction by Aimee Hernandez. |
+| Tayst | Tayst Coffee Spec Campaign \| Kelvin Attabuatsi, Copywriter | "Don't give up your seat." A 2024 spec campaign for Tayst Coffee Roaster. Copy by Kelvin Attabuatsi, creative direction by Aimee Hernandez. |
+| The Fun | The Fun: Spec Ads \| Kelvin Attabuatsi, Copywriter | Quick ideas that keep the creative juices flowing: spec work for Dove, Taco Bell, and four movie posters. |
+| The Individual | About Kelvin “Kel” Attabuatsi \| Multicreative Artist | Who says you can't do it all? Meet Kel, a copywriter, content creator, and MC in Orange County, CA. |
+| Let's Talk | Book a Call or Send an Inquiry \| Kel | Book a 20-minute video call or tell me about your project in writing. Either way, I reply within one business day. |
+
+**For Section 14 (build):** each page needs its own real address (`/services`, `/campaigns/playstation`), not the sketch's `?p=` links, so Google and link previews can read each page separately.
+**Font bug found and fixed:** Fontshare drops Clash Display when fonts are requested together, so headlines sometimes showed in a plain fallback font, including in some 2026-12-24 checks. Sketches now request each font separately. The real site hosts its own fonts, so this can't happen there. _Kel to glance at the headlines in the real font._
 
 ---
 

@@ -1667,7 +1667,14 @@ _Open for Kel: 1, 2, 3, or a mix._
 - **Calculated contrast on the gradient colors:** page text at least 5.1:1 on all 12; the Let's Talk label at least 7.2:1.
 - **All together:** `sketches/color-board.html` (click one to open it full size).
 
+**✅ Kel's picks (2026-12-28)**
+- **Background: Ocean, a little lighter:** gradient `#0A5468 → #0C7486 → #14807E`, white text (lowest calculated contrast on the gradient 4.75:1; do not go lighter at the corner).
+- **Signature: Mr De Haviland.**
+- **Let's Talk: not pink.** White or another contrasting color. Options in the sketch: yellow `#FFDA3D` (default, Claude's pick), white, lime. With white, the open node turns yellow so the two never look alike. Kel to pick.
+- These replace violet and frosted glass (Section 7). Section 7 gets rewritten once the button color is picked.
+
 ## Change Log
+- 2026-12-28: Final Design round 10: Kel picked a lighter Ocean gradient and the Mr De Haviland signature. The Let's Talk button color is being chosen (no pink).
 - 2026-12-28: Final Design round 10, more options: three signatures Kel picked, eight more gradients, and a color board.
 - 2026-12-28: Final Design round 10: Kel rejected round 9 and went back to the original nucleus layout, with six updates (signature, half-body photo, no header button, clear current node, trimmed bio line, gradient color options).
 - 2026-12-28: Final Design round 9: mix of options 1 and 2 with a round window light and work previews on scroll. Home becomes a scrolling page, and work previews return to Home (both reopened by Kel's feedback).

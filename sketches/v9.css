@@ -35,7 +35,7 @@ body.v9{--talk:#5B34F2;--talk-ink:#fff;--on:#14151A;--on-ink:#fff;--type:var(--p
 
 /* solid gradients */
 .v9[data-c="1"],.sw[data-c="1"]{--g:linear-gradient(135deg,#2C1590,#6236DC 58%,#3F5BDD);--ground:#5B34D2;--talk:#FFDA3D}
-.v9[data-c="2"],.sw[data-c="2"]{--g:linear-gradient(135deg,#032F40,#0A6474 58%,#127A78);--ground:#0A6070;--talk:#FF86AE}
+.v9[data-c="2"],.sw[data-c="2"]{--g:linear-gradient(135deg,#0A5468,#0C7486 58%,#14807E);--ground:#0C7080;--talk:#FFDA3D}
 .v9[data-c="3"],.sw[data-c="3"]{--g:linear-gradient(135deg,#320B49,#8A1D78 58%,#BE2B69);--ground:#8A1D78;--talk:#7DF0DC}
 .v9[data-c="4"],.sw[data-c="4"]{--g:linear-gradient(135deg,#BFB0FF,#AFD2FF 58%,#FFBFE0);--ground:#B8C8FF;--talk:#4B22E0}
 .v9[data-c="5"],.sw[data-c="5"]{--g:linear-gradient(135deg,#060920,#17298A 58%,#3157D6);--ground:#17298A;--talk:#FF9BC2}
@@ -60,6 +60,11 @@ body.v9{--talk:#5B34F2;--talk-ink:#fff;--on:#14151A;--on-ink:#fff;--type:var(--p
 .v9.solid .panel .pill:hover{background:color-mix(in srgb,var(--ground) 22%,#fff)}
 .v9.dark :is(header,.center,.node,footer) :focus-visible,.v9.dark .center:focus-visible{outline-color:#fff}
 .v9.solid .web.docked .center small{background:#fff;color:#14151A}
+
+/* Let's Talk color options on Ocean (sketch only). White needs its own "you are here" color, so the two never look alike */
+.v9[data-c="2"][data-t="2"]{--talk:#fff}
+.v9[data-c="2"][data-t="2"]{--on:#FFDA3D}
+.v9[data-c="2"][data-t="3"]{--talk:#CFF56A}
 
 @media (max-width:700px){
  .v9 .photo{width:min(168px,23vh);height:min(212px,29vh);font-size:.85rem}

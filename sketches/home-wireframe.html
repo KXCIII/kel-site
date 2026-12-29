@@ -920,11 +920,11 @@
   (function(){
     window.LOOK={rx:470,ry:235,prx:.34,pry:236,pcy:62,pang:[-64,50,114,217]};
     const q=new URLSearchParams(location.search), B=document.body, note=document.querySelector('.note'); B.classList.add('v9');
-    const C=['Original','Violet','Ocean','Plum','Morning','Midnight','Orchid','Aurora','Emerald','Smoke','Lagoon','Blush','Golden','Sage','Deep sage','Forest','Ocean solid','Navy','Sky','Plum solid','Violet solid','Lilac','Charcoal','Sand','Rose','Money','Success','Collaboration','Creativity','All four blended'], LIGHT=[0,4,10,11,12,13,18,21,23,24,26], SIG=['First match','Allura','Arizonia','Yellowtail','Mr De Haviland'];
-    let c=Math.max(0,Math.min(C.length-1,+(q.get('color')??2)||0)), g=Math.max(1,Math.min(5,+q.get('sig')||5));
+    const C=['Original','Violet','Ocean','Plum','Morning','Midnight','Orchid','Aurora','Emerald','Smoke','Lagoon','Blush','Golden','Sage','Deep sage','Forest','Ocean solid','Navy','Sky','Plum solid','Violet solid','Lilac','Charcoal','Sand','Rose','Money','Success','Collaboration','Creativity','All four blended','Blue gradient','Blue to teal','Blue to violet'], LIGHT=[0,4,10,11,12,13,18,21,23,24,26], SIG=['First match','Allura','Arizonia','Yellowtail','Mr De Haviland'];
+    let c=Math.max(0,Math.min(C.length-1,+(q.get('color')??27)||0)), g=Math.max(1,Math.min(5,+q.get('sig')||5));
     const TALK=['Yellow','White','Lime']; let k=Math.max(1,Math.min(3,+q.get('talk')||1));
-    const SHOW=[2,13,25,26,27,28,29];
-    note.innerHTML='<div class="row"><span>Color:</span>'+SHOW.map(i=>`<button data-c="${i}"><span class="sw" data-c="${i}"></span>${i===2?'Ocean (your pick)':C[i].replace(' solid','')}</button>`).join('')+'</div><div class="row"><span class="tl">Let’s Talk button:</span>'+TALK.map((n,i)=>`<button data-t="${i+1}">${n}</button>`).join('')+'<a href="color-board.html">See them all at once</a></div>';
+    const SHOW=[27,30,31,32];
+    note.innerHTML='<div class="row"><span>Color:</span>'+SHOW.map(i=>`<button data-c="${i}"><span class="sw" data-c="${i}"></span>${i===27?'Collaboration (your pick)':C[i].replace(' solid','')}</button>`).join('')+'</div><div class="row"><span class="tl">Let’s Talk button:</span>'+TALK.map((n,i)=>`<button data-t="${i+1}">${n}</button>`).join('')+'<a href="color-board.html">See them all at once</a></div>';
     const set=()=>{ const dark=!LIGHT.includes(c); B.dataset.c=c; B.dataset.sig=g; B.dataset.t=k; B.classList.toggle('solid',c>0); B.classList.toggle('flat',c>12); B.classList.toggle('dark',dark);
       note.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c?+b.dataset.c===c:+b.dataset.t===k)); note.querySelectorAll('[data-t],.tl').forEach(b=>b.hidden=!dark); };
     note.addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; if(b.dataset.c) c=+b.dataset.c; else k=+b.dataset.t; set();

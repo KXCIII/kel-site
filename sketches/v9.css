@@ -100,3 +100,10 @@ body.v9{--talk:#5B34F2;--talk-ink:#fff;--on:#14151A;--on-ink:#fff;--type:var(--p
 /* signature sits near the left edge, in line with the photo and buttons on inner pages */
 .v9 header .bar{max-width:none;padding-left:1.5rem}
 @media (max-width:700px){.v9 header .bar{padding-left:.75rem}}
+
+/* Collaboration blue, as gradients */
+.v9[data-c="30"],.sw[data-c="30"]{--g:linear-gradient(135deg,#123A80,#1F5FBF 52%,#2C71D0);--ground:#1F5FBF;--talk:#FFC93C;--talk-ink:#14151A}
+.v9[data-c="31"],.sw[data-c="31"]{--g:linear-gradient(135deg,#1A4A9E,#1F5FBF 52%,#0E7A90);--ground:#1F5FBF;--talk:#FFC93C;--talk-ink:#14151A}
+.v9[data-c="32"],.sw[data-c="32"]{--g:linear-gradient(135deg,#174C9F,#1F5FBF 52%,#5C43C4);--ground:#1F5FBF;--talk:#FFC93C;--talk-ink:#14151A}
+.v9.v9.dark[data-t="2"]{--talk:#fff;--on:#FFDA3D}
+.v9.v9.dark[data-t="3"]{--talk:#CFF56A}

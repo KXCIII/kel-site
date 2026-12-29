@@ -1535,11 +1535,33 @@ _Set aside in round 2: still too plain (Kel)._
 **Would reopen on purpose if picked:** 1 and 3 replace the nucleus shape on Home (S5) and add color beyond violet (S7) · 2 brings pictures into the nodes (S7/S8).
 _These are Home only. The inner pages get designed to match the pick. Watch-outs: 1 echoes a well-known split-face site, so ours must stay clearly its own (paper vs. collage, Kel's tagline); movie-star art gets big in 3._
 
-_Open for Kel: 1, 2, 3, or a mix._
+**Kel's reaction:** the big font and split brain "isn't bad". Wants more inspiration (not a straight copy), helpful plugins, and Higgsfield.
+
+### 🟡 Round 3 (2026-12-28): more inspiration + tools
+| Site | What works | What we could take |
+|---|---|---|
+| **vonder.ai** | Giant name with a real person cut out in front of it | Kel standing in front of the type |
+| **daddyyankee.com** | One flat, confident color, one big shape, one great portrait | Color blocks instead of soft gradients |
+| **quynh.moe** | Two panels: a quiet dial on the left, full-color work on the right | Split brain without looking like Adham Dannaway: left thinks, right shows |
+| **garcy.studio** | Name fills the bottom of the screen over a dotted photo | Name as the design; a texture that ties photo to type |
+| **fineacts.co** | One huge sentence on one flat color | Words can carry a whole screen |
+| **kissbranding.co.uk** | The menu is a rolling list of big words | A more playful way to choose a page |
+
+_Links only: other people's screenshots stay out of this public repo._
+
+**Tools**
+- **Higgsfield** (AI images and video): not in Claude's directory; Kel adds it as a custom connector (`https://mcp.higgsfield.ai/mcp`, the address on Higgsfield's own site) and signs in. Paid credits that expire monthly; ask before every generation (§2d rule 3). Its terms (updated 2026-12-16) allow commercial use and don't claim ownership, but **uploads may be used to train its AI by default**, faces included.
+  - **Good for:** moving backgrounds and textures, a short loop from Kel's real headshot, clips for the launch video.
+  - **Not for:** a fake Kel, fake clients or events, or Aimee's art and brand logos without permission. Anything it makes gets labeled if it could pass as real work.
+  - **When:** after the headshot exists and a direction is picked, so credits aren't wasted.
+- **Mobbin** (in Claude's directory): searches real app and website designs. Useful now.
+
+_Open for Kel: which of these sites hit · connect Mobbin? · OK with Higgsfield after the headshot?_
 
 ---
 
 ## Change Log
+- 2026-12-28: Final Design round 3: six more reference sites; Higgsfield and Mobbin reviewed. Nothing connected or bought.
 - 2026-12-28: Final Design round 2: Kel found the looks too plain. Three new Home directions built from studying real sites.
 - 2026-12-28: Final Design stage added before the build (Kel: the sketch is raw, not final). Three looks ready to compare.
 - 2026-12-28: Build plan written (`BUILD-PLAN.md`), waiting for Kel's approval. Gap found: no privacy page; added to the plan for Kel's OK.

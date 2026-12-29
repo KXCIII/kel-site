@@ -75,6 +75,8 @@ MCP connectors link Claude to outside services (calendars, hosts, design tools).
 | Build start | **context7** (comes with its plugin) | Current, version-correct code docs | Connect at build start |
 | Section 10 (booking) | **Calendly** (optional) | Could set up the "intro call" event for Kel. The site only needs Calendly's embed code, which needs no connector | Decide in Section 10 |
 | Section 9 (motion) | **Meshy** (plugin already on) | Only if we choose a 3D piece. It spends paid credits | Decide in Section 9 |
+| Final design | **Mobbin** (directory) | Searches real site designs | Kel's call |
+| Final design, after the headshot | **Higgsfield** (custom connector, paid credits) | Motion and texture; never a fake Kel or fake work. Uploads may train its AI | Kel's call. Ask before each generation |
 | Go-live review only | **Cloudflare** or **Netlify** | Deploys and domains | 🚫 **Not connected until Kel approves go-live** (§2c) |
 | After launch (Section 16) | Search Console / analytics | Track visitors → calls → clients | Decide in Section 16 |
 | Not needed | Figma, Asana, Atlassian, Intercom, Linear, Notion, Slack (bundled with the Design plugin) · Claude Docs · Claude in Chrome · GitHub connector (the `gh` command covers it) | — | Leave unauthorized |

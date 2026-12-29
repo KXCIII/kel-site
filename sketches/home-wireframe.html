@@ -409,9 +409,10 @@
   @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 <link rel="stylesheet" href="looks.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mrs+Saint+Delafield&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Allura&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vujahday+Script&display=swap">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Birthstone&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arizonia&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yellowtail&display=swap">
 <link rel="stylesheet" href="v9.css">
 </head>
 <body>
@@ -911,9 +912,10 @@
   (function(){
     window.LOOK={rx:470,ry:235,prx:.34,pry:236,pcy:62,pang:[-64,50,114,217]};
     const q=new URLSearchParams(location.search), B=document.body, note=document.querySelector('.note'); B.classList.add('v9');
-    const C=['Original','Violet','Ocean','Plum','Morning']; let c=Math.min(4,+q.get('color')||0), g=Math.min(3,+q.get('sig')||1);
-    note.innerHTML='<span>Color:</span>'+C.map((n,i)=>`<button data-c="${i}">${n}</button>`).join('')+'<i></i><span>Signature:</span>'+[1,2,3].map(i=>`<button data-s="${i}">${i}</button>`).join('');
-    const set=()=>{ B.dataset.c=c; B.dataset.sig=g; B.classList.toggle('solid',c>0); B.classList.toggle('dark',c>0&&c<4);
+    const C=['Original','Violet','Ocean','Plum','Morning','Midnight','Orchid','Aurora','Emerald','Smoke','Lagoon','Blush','Golden'], LIGHT=[0,4,10,11,12], SIG=['First match','Allura','Arizonia','Yellowtail'];
+    let c=Math.max(0,Math.min(C.length-1,+q.get('color')||0)), g=Math.max(1,Math.min(4,+q.get('sig')||1));
+    note.innerHTML='<div class="row"><span>Color:</span>'+C.map((n,i)=>`<button data-c="${i}"><span class="sw" data-c="${i}"></span>${n}</button>`).join('')+'</div><div class="row"><span>Signature:</span>'+SIG.map((n,i)=>`<button data-s="${i+1}">${n}</button>`).join('')+'<a href="color-board.html">See them all at once</a></div>';
+    const set=()=>{ B.dataset.c=c; B.dataset.sig=g; B.classList.toggle('solid',c>0); B.classList.toggle('dark',!LIGHT.includes(c));
       note.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c?+b.dataset.c===c:+b.dataset.s===g)); };
     note.addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; if(b.dataset.c) c=+b.dataset.c; else g=+b.dataset.s; set();
       const u=new URL(location.href); u.searchParams.set('color',c); u.searchParams.set('sig',g); history.replaceState(history.state,'',u); });

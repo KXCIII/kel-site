@@ -1661,7 +1661,14 @@ _Open for Kel: 1, 2, 3, or a mix._
 
 **Checked:** 1440, 1280 x 680, 768, 375, and 320 wide; a node click; no sideways scroll at 320. Not checked: keyboard and measured contrast on the new gradients.
 
+**More options (Kel asked, 2026-12-28)**
+- **Signatures:** Kel likes Allura (16), Arizonia (19), and Yellowtail (6). They join the first match (Vujahday Script); the two earlier alternates are dropped.
+- **Gradients, now 12 plus the original.** Dark: Violet, Orchid, Plum, Midnight, Aurora, Ocean, Emerald, Smoke. Light: Morning, Lagoon, Blush, Golden.
+- **Calculated contrast on the gradient colors:** page text at least 5.1:1 on all 12; the Let's Talk label at least 7.2:1.
+- **All together:** `sketches/color-board.html` (click one to open it full size).
+
 ## Change Log
+- 2026-12-28: Final Design round 10, more options: three signatures Kel picked, eight more gradients, and a color board.
 - 2026-12-28: Final Design round 10: Kel rejected round 9 and went back to the original nucleus layout, with six updates (signature, half-body photo, no header button, clear current node, trimmed bio line, gradient color options).
 - 2026-12-28: Final Design round 9: mix of options 1 and 2 with a round window light and work previews on scroll. Home becomes a scrolling page, and work previews return to Home (both reopened by Kel's feedback).
 - 2026-12-28: Final Design round 8: three word-led Home options, ready for the photo later.

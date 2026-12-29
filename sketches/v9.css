@@ -3,14 +3,19 @@ body.v9{--talk:#5B34F2;--talk-ink:#fff;--on:#14151A;--on-ink:#fff;--type:var(--p
 .v9 .mark{display:block;color:var(--type);line-height:1;padding:.2rem .5rem .2rem 0}
 .v9 .mark .sig{display:block;white-space:nowrap}
 .v9[data-sig="1"] .sig{font:400 2.75rem/1.05 "Vujahday Script",cursive}
-.v9[data-sig="2"] .sig{font:400 3.1rem/1 "Mrs Saint Delafield",cursive;padding-top:.35rem}
-.v9[data-sig="3"] .sig{font:400 2.7rem/1.05 "Birthstone",cursive}
+.v9[data-sig="2"] .sig{font:400 2.9rem/1.05 "Allura",cursive}
+.v9[data-sig="3"] .sig{font:400 2.7rem/1.1 "Arizonia",cursive}
+.v9[data-sig="4"] .sig{font:400 2.4rem/1.2 "Yellowtail",cursive}
 .v9.pal header{background:none;border:0;backdrop-filter:none;-webkit-backdrop-filter:none}
 .v9.pal footer{border:0;color:var(--sub)}
 
 /* sketch-only switcher */
 .v9 .note{display:flex;gap:.3rem .35rem;align-items:center;justify-content:center;flex-wrap:wrap;background:#14151A!important;color:#fff!important;padding:.35rem .6rem;font-size:.82rem}
 .note button{font:inherit;font-weight:600;color:#fff;background:none;border:0;border-radius:7px;padding:.4rem .7rem;cursor:pointer}.note button:hover{background:#34353d}.note button[aria-pressed=true]{background:#fff;color:#14151A}
+.note .sw{display:inline-block;width:.95rem;height:.95rem;border-radius:50%;background:var(--g);vertical-align:-2px;margin-right:.35rem;box-shadow:0 0 0 1px rgba(255,255,255,.5)}
+.sw[data-c="0"]{--g:linear-gradient(135deg,#d8ccff,#fff,#cfe6ff)}
+.v9 .note a{color:#fff;font-weight:600;margin-left:.6rem}
+.v9 .note .row{display:flex;gap:.2rem;align-items:center;justify-content:center;flex-wrap:wrap}
 .note i{width:1px;height:1.2rem;background:#55565f;margin:0 .4rem}
 
 /* the half-body photo, with "Multicreative Artist" across its base */
@@ -28,10 +33,18 @@ body.v9{--talk:#5B34F2;--talk-ink:#fff;--on:#14151A;--on-ink:#fff;--type:var(--p
 .v9 .node>button:active{transform:scale(.96)}
 
 /* solid gradients */
-.v9[data-c="1"]{--g:linear-gradient(135deg,#2C1590,#6236DC 58%,#3F5BDD);--ground:#5B34D2;--talk:#FFDA3D}
-.v9[data-c="2"]{--g:linear-gradient(135deg,#032F40,#0A6474 60%,#127A78);--ground:#0A6070;--talk:#FF86AE}
-.v9[data-c="3"]{--g:linear-gradient(135deg,#320B49,#8A1D78 58%,#BE2B69);--ground:#8A1D78;--talk:#7DF0DC}
-.v9[data-c="4"]{--g:linear-gradient(135deg,#BFB0FF,#AFD2FF 55%,#FFBFE0);--ground:#B8C8FF;--talk:#4B22E0}
+.v9[data-c="1"],.sw[data-c="1"]{--g:linear-gradient(135deg,#2C1590,#6236DC 58%,#3F5BDD);--ground:#5B34D2;--talk:#FFDA3D}
+.v9[data-c="2"],.sw[data-c="2"]{--g:linear-gradient(135deg,#032F40,#0A6474 58%,#127A78);--ground:#0A6070;--talk:#FF86AE}
+.v9[data-c="3"],.sw[data-c="3"]{--g:linear-gradient(135deg,#320B49,#8A1D78 58%,#BE2B69);--ground:#8A1D78;--talk:#7DF0DC}
+.v9[data-c="4"],.sw[data-c="4"]{--g:linear-gradient(135deg,#BFB0FF,#AFD2FF 58%,#FFBFE0);--ground:#B8C8FF;--talk:#4B22E0}
+.v9[data-c="5"],.sw[data-c="5"]{--g:linear-gradient(135deg,#060920,#17298A 58%,#3157D6);--ground:#17298A;--talk:#FF9BC2}
+.v9[data-c="6"],.sw[data-c="6"]{--g:linear-gradient(135deg,#1B2BA0,#7A2CC2 58%,#C4298A);--ground:#7A2CC2;--talk:#FFE14D}
+.v9[data-c="7"],.sw[data-c="7"]{--g:linear-gradient(135deg,#1B1464,#1D5AA6 58%,#0B7A6A);--ground:#1D5AA6;--talk:#C6F76A}
+.v9[data-c="8"],.sw[data-c="8"]{--g:linear-gradient(135deg,#03241C,#0A5F47 58%,#2B7A45);--ground:#0A5F47;--talk:#FFD65C}
+.v9[data-c="9"],.sw[data-c="9"]{--g:linear-gradient(135deg,#101117,#3A3B4C 58%,#6A5F7D);--ground:#3A3B4C;--talk:#B9A5FF}
+.v9[data-c="10"],.sw[data-c="10"]{--g:linear-gradient(135deg,#9BEBD8,#A6D3FF 58%,#C6B8FF);--ground:#A6D9F0;--talk:#0B4FC4}
+.v9[data-c="11"],.sw[data-c="11"]{--g:linear-gradient(135deg,#FFC2D4,#E3C2FF 58%,#B9CFFF);--ground:#E3C2FF;--talk:#A8125F}
+.v9[data-c="12"],.sw[data-c="12"]{--g:linear-gradient(135deg,#FFE58F,#FFC3CE 58%,#CDB6FF);--ground:#FFD0C0;--talk:#5A1FC7}
 .v9.solid{background:var(--g) fixed!important}
 .v9.solid::before{display:none}
 .v9.solid{--sub:var(--p-ink)}
@@ -53,5 +66,5 @@ body.v9{--talk:#5B34F2;--talk-ink:#fff;--on:#14151A;--on-ink:#fff;--type:var(--p
  .v9 .center .role{font-size:1.55rem}
  .v9[data-sig] .mark .sig{font-size:2.4rem}
  .v9 .node>button{min-height:44px}.v9 .web.docked .node>button{min-height:0}
- .v9 .note{font-size:.76rem}.note button{padding:.35rem .5rem}
+ .v9 .note{font-size:.76rem;gap:0}.v9 .note .row{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;max-width:100%;scrollbar-width:none}.note button,.note .row>*{flex:none;white-space:nowrap}.note button{padding:.35rem .5rem}
 }

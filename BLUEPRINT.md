@@ -23,8 +23,8 @@ Status: ⬜ Not started · 🟡 In progress · 🔒 Locked
 | 10 | **Functionality**: booking, inquiry form, filters, embeds, analytics | 🔒 Locked | 90% | — (email, phone, Calendly setup, form service on the Register) |
 | 11 | **Copy**: the words on every page | 🔒 Locked | 92% | — (proof pieces, The Fun soft line on the Register) |
 | 12 | **Mobile & Accessibility** | 🔒 Locked | 90% | — (VoiceOver test on the Register) |
-| 13 | **SEO & Social Sharing** | 🟡 In progress | ~90% | Kel's OK on the other pages' search text |
-| 14 | **Tech, Hosting & Domain** | 🟡 | ~70% | Confirm host |
+| 13 | **SEO & Social Sharing** | 🔒 Locked | 90% | — (Google Business Profile, headshot for the card on the Register) |
+| 14 | **Tech, Hosting & Domain** | 🟡 In progress | ~75% | Round 1 answers |
 | 15 | **Updates & Maintenance** | 🟡 | ~75% | Confirm workflow |
 | 16 | **Launch Plan & Success Measures** | ⬜ | — | Everything above |
 
@@ -75,7 +75,7 @@ _Everything still to review, finish, or revisit, sorted by section. Checked at t
 | | Revisit page size C (full page, carousel to the screen edge): `?panel=C` | Later | Section 5 / polish |
 | | Real screen reader test (VoiceOver on iPhone) on the finished build | Before launch | Section 12 / 16 |
 | | Google Business Profile: set up at go-live (Kel's account; hide home address, list service areas) | Go-live | Section 13 / 16 |
-| | Link preview card C: swap in the new headshot | When the photo is in | Section 13 |
+| | Link preview card D: add the new headshot (card B stands in until then) | When the photo is in | Section 13 |
 | | Revisit The Fun soft line (kept "Got a wild idea? Let's talk." for now; D-style rewordings on file in round 7) · languages line cut for now (wording on file in round 6) | Revisit later | Section 11 / polish |
 | | Prices on Services: "starting at" or "let's talk" (still open from Section 4) | To decide | Section 10/11 |
 | **10. Functionality** | Calendly connector? · Fiverr link? · tap-to-call? · inquiry form fields | To decide | Section 10 |
@@ -1320,7 +1320,7 @@ Automated scan of every page + real keyboard testing (Tab / Enter / Esc / arrows
 
 ---
 
-## Section 13: SEO & Social Sharing 🟡 _(started 2026-12-24)_
+## Section 13: SEO & Social Sharing 🔒 _(locked 2026-12-28, both ≥90%)_
 
 What it covers: how the site shows up in Google (page titles, descriptions, local Orange County search) and how a link looks when someone shares it (the preview card on texts, iMessage, LinkedIn, etc.).
 
@@ -1336,7 +1336,7 @@ What it covers: how the site shows up in Google (page titles, descriptions, loca
 **Mockup:** `sketches/search-and-share.html` (3 name forms, 3 cards).
 _Claude's picks: name **A**, `Kelvin “Kel” Attabuatsi | Content Creator & Copywriter` · card **A** now, **C** once the headshot is in. Picking name A or B replaces the Section 1 title pattern (Change Log)._
 
-**Hidden search text (Claude's drafts, for Kel to approve).** "Designer" is gone.
+**Hidden search text (drafted by Claude, approved by Kel 2026-12-28).** "Designer" is gone.
 | Page | Title | Description |
 |---|---|---|
 | Home ✅ | Kelvin “Kel” Attabuatsi \| Copywriter & Creative Strategist | Copywriter, creative strategist, and MC in Orange County, CA. Ideas, campaigns, and content for small businesses, brands, and events. Book a 20-minute intro call. |
@@ -1363,11 +1363,32 @@ _Claude's picks: name **A**, `Kelvin “Kel” Attabuatsi | Content Creator & Co
 - **Search title (B):** `Kelvin “Kel” Attabuatsi | Copywriter & Creative Strategist`. Replaces "Content Creator first, Copywriter second" from Section 1. "Content" stays in the descriptions, and Content Creation is still a service. Kel will build out the strategy side over time.
 - **Share card (D):** tagline + headshot. Card B stands in if the site is ready before the photo.
 - **Headline font (Section 6, reopened on purpose):** Kel prefers the plain backup. That was Helvetica, which only exists on Apple devices, so headlines use **Arimo Bold**, a free font with the same line widths that can be hosted with the site. Comparison: `sketches/headline-compare.html`. Applied to the "Kel" wordmark, page titles, and statement headlines; General Sans is unchanged.
-- _Left to lock: Kel's look at the other seven pages' search text (table in round 1)._
+- All eight pages' search text approved (Kel, 2026-12-28; table in round 1).
+
+---
+
+## Section 14: Tech, Hosting & Domain 🟡 _(started 2026-12-28)_
+
+What it covers: what the real site is built with, where it will live, and which web address it uses. **Deciding only. Going live stays on hold** (CLAUDE.md §2c): no host account, no domain changes, nothing published.
+
+**Already decided** (carried in): custom-coded · host candidates Cloudflare Pages, then Netlify · domain stays on Squarespace · self-hosted fonts · Cloudflare Web Analytics · every page gets its own real address (S13) · the current domain shows an older ReadyMag site today.
+
+### 🟡 Round 1 (2026-12-28): proposal
+| Piece | Proposal | Why |
+|---|---|---|
+| **Built with** | **Astro**, a free tool that turns the project into plain, fast web pages | Each page has its own address for Google and link previews; content sits in simple files, so adding work is quick; no server to run or patch |
+| **Feel** | Pages still open in place over the nucleus, as in the sketch, while the address changes underneath | Keeps Section 5 exactly; falls back to normal pages if scripts fail |
+| **Host** | **Cloudflare Pages** (Netlify as backup). Re-check both free plans at the go-live review | Free, commercial use allowed, same account as the analytics |
+| **Domain** | The name .com Kel already owns | Already paid for; matches the search title |
+| **Old site** | ReadyMag stays up until the new site is live and checked, then Kel decides when to cancel | No gap where the address shows nothing |
+| **References on the form** | "Share a link" field at launch instead of uploads | Works on free form plans; nothing to store |
+
+_Open for Kel: domain, ReadyMag plan, share-a-link, OK on Astro + Cloudflare as the plan._
 
 ---
 
 ## Change Log
+- 2026-12-28: 🔒 **Section 13 SEO & Social Sharing locked** (both ≥90%). Section 14 opened.
 - 2026-12-28: **Section 6 (changed on purpose, Kel):** headline font is Arimo Bold instead of Clash Display. Kel preferred the plain look the font bug had been showing.
 - 2026-12-28: **Section 1 (changed on purpose, Kel):** search wording is Copywriter & Creative Strategist (was Content Creator first, Copywriter second).
 - 2026-12-28: **Section 12 (changed on purpose, Kel):** the Pause/Play button on looping videos is removed. Known exception to WCAG 2.2.2; reduce motion and the expanded view's controls remain.

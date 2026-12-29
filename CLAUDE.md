@@ -163,6 +163,13 @@ MCP connectors link Claude to outside services (calendars, hosts, design tools).
 - **Phones:** no sideways scroll from 320 px up; buttons, tabs and chips ≥44 px tall; Back/Close live in one sticky top bar.
 - **Before launch:** real VoiceOver test on an iPhone (Register).
 
+## 3g. SEO & Sharing Rules 🔒 (Section 13, locked 2026-12-28)
+- **Every page has its own real address, title, and description.** Approved text: BLUEPRINT Section 13, round 1 table. New pages follow the same style.
+- **Lead words:** Copywriter & Creative Strategist. Supporting: content, MC, Orange County, CA. Never "designer".
+- **Spec work says "spec"** in its search text too; Aimee is credited on the campaigns she worked on.
+- **Share card:** D (tagline + headshot, 1200 × 630). Card B stands in until the photo is ready.
+- **Google Business Profile:** at go-live, Kel's account, home address hidden.
+
 ## 4. Design Rules — _TBD_
 - **Interface / layout 🔒 (Section 5, locked 2026-12-19; re-locked 2026-12-19 with v7.3):**
   - **Home = the nucleus only:** Kel's photo in the center (→ About; "Tap to meet me"), four nodes around it: Services · Campaigns · The Fun · Let's Talk. No scrolling sections on Home.

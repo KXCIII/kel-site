@@ -163,3 +163,10 @@ body.v9{--talk:#5B34F2;--talk-ink:#fff;--on:#14151A;--on-ink:#fff;--type:var(--p
 @media (max-width:760px){.draft .d-open,.draft .d-story{grid-template-columns:1fr}.draft .d-open{margin-bottom:2.2rem}.draft .d-open>div{display:contents}.draft .d-open h1{order:1;margin:0}.draft .d-open figure{order:2}.draft .d-open .facts{order:3}}
 .draft .panel .slide img[src$=".png"]{box-shadow:none;border-radius:0}
 @media (max-width:700px){.v9.pal.dark[data-c="27"][data-o="3"] .node.current:not(.action)>button{box-shadow:0 0 0 1px #fff}}
+
+/* Full-width white area for every topic page (Kel, 2026-12-28): edge to edge, down to the bottom; signature and buttons stay on the blue strip */
+body.v9.panel-C .panel{--px:max(2.2rem,calc((100vw - 1240px)/2));padding-left:var(--px);padding-right:var(--px);border:0;box-shadow:none;overflow-x:hidden}
+body.v9.panel-C:has(.web.docked) footer{display:none}
+body.v9.panel-C .carousel .track{margin-right:0;padding-right:0}
+body.v9.panel-C .slide img,body.v9.panel-C .slide video{height:min(640px,64vh)}
+@media (max-width:700px){body.v9.panel-C .panel{--px:1.2rem}body.v9.panel-C .slide img,body.v9.panel-C .slide video{height:auto;max-height:420px}}

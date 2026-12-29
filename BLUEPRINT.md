@@ -24,8 +24,8 @@ Status: ⬜ Not started · 🟡 In progress · 🔒 Locked
 | 11 | **Copy**: the words on every page | 🔒 Locked | 92% | — (proof pieces, The Fun soft line on the Register) |
 | 12 | **Mobile & Accessibility** | 🔒 Locked | 90% | — (VoiceOver test on the Register) |
 | 13 | **SEO & Social Sharing** | 🔒 Locked | 90% | — (Google Business Profile, headshot for the card on the Register) |
-| 14 | **Tech, Hosting & Domain** | 🟡 In progress | ~88% | Domain pick |
-| 15 | **Updates & Maintenance** | 🟡 | ~75% | Confirm workflow |
+| 14 | **Tech, Hosting & Domain** | 🔒 Locked | 92% | — (domain purchase, Node.js, form service, go-live on the Register) |
+| 15 | **Updates & Maintenance** | 🟡 In progress | ~80% | Round 1 answers |
 | 16 | **Launch Plan & Success Measures** | ⬜ | — | Everything above |
 
 ---
@@ -83,6 +83,7 @@ _Everything still to review, finish, or revisit, sorted by section. Checked at t
 | **13. SEO** | Install SearchFit SEO · local SEO for Orange County | To complete | Section 13 |
 | **Build start** | Install Superpowers, context7, Security Guidance · start the weekly plugin check · ~~set up git + GitHub~~ ✅ 2026-12-23 (private repo `KXCIII/kel-site`); keep a commit at every milestone | To complete | Build start |
 | **14. Tech** | Install Node.js on Kel's Mac (Astro needs it; not installed as of 2026-12-28). Ask Kel first | To do | Build start |
+| **14. Domain** | Buy kelatta.com (Kel does this; unregistered as of 2026-12-28, re-check first), then forward the full-name .com to it | To do | Go-live |
 | **14. Hosting** | Go-live decision (Cloudflare Pages / Netlify). ON HOLD | To review | Completion review |
 | **16. Launch** | Analytics / Search Console connector | To decide | Section 16 |
 | **7. Color** | Revisit the final color and overall look once the real photo and imagery are in (Kel is still a little unsure) | To revisit | End review |
@@ -1368,34 +1369,63 @@ _Claude's picks: name **A**, `Kelvin “Kel” Attabuatsi | Content Creator & Co
 
 ---
 
-## Section 14: Tech, Hosting & Domain 🟡 _(started 2026-12-28)_
+## Section 14: Tech, Hosting & Domain 🔒 _(locked 2026-12-28, both ≥90%)_
 
 What it covers: what the real site is built with, where it will live, and which web address it uses. **Deciding only. Going live stays on hold** (CLAUDE.md §2c): no host account, no domain changes, nothing published.
 
 **Already decided** (carried in): custom-coded · host candidates Cloudflare Pages, then Netlify · domain stays on Squarespace · self-hosted fonts · Cloudflare Web Analytics · every page gets its own real address (S13) · the current domain shows an older ReadyMag site today.
 
-### 🟡 Round 1 (2026-12-28): proposal
+### ✅ Round 1 (2026-12-28): proposal, agreed
 | Piece | Proposal | Why |
 |---|---|---|
 | **Built with** | **Astro**, a free tool that turns the project into plain, fast web pages | Each page has its own address for Google and link previews; content sits in simple files, so adding work is quick; no server to run or patch |
 | **Feel** | Pages still open in place over the nucleus, as in the sketch, while the address changes underneath | Keeps Section 5 exactly; falls back to normal pages if scripts fail |
 | **Host** | **Cloudflare Pages** (Netlify as backup). Re-check both free plans at the go-live review | Free, commercial use allowed, same account as the analytics |
-| **Domain** | The name .com Kel already owns | Already paid for; matches the search title |
+| **Domain** | ~~The name .com Kel already owns~~ → **kelatta.com** (round 2) | Short, easy to say |
 | **Old site** | ReadyMag stays up until the new site is live and checked, then Kel decides when to cancel | No gap where the address shows nothing |
 | **References on the form** | "Share a link" field at launch instead of uploads | Works on free form plans; nothing to store |
 
 _Answered in round 2._
 
-### 🟡 Round 2 (2026-12-28)
+### ✅ Round 2 (2026-12-28)
 - **Astro + Cloudflare Pages:** yes (Kel).
 - **ReadyMag:** free and never finished, so nothing to save or cancel. It simply gets replaced at go-live.
 - **References field:** decide when the form is set up (Register). "Share a link" stays the suggestion.
 - **GitHub's part:** GitHub stores the code and its history. Cloudflare reads from GitHub and serves the site, so a saved change to the main version can update the live site by itself. GitHub's own hosting (Pages) stays off.
-- **Domain:** Kel feels the full-name .com may be too long and likes a short form, **kelatta.com**. Checked 2026-12-28 in the official .com registry: kelatta.com has no registration. _Claude's pick: kelatta.com as the main address, with the full-name .com forwarding to it. Kel to confirm. Buying waits for Kel's go-ahead (§2c)._
+- **Domain:** Kel feels the full-name .com may be too long and likes a short form, **kelatta.com**. Checked 2026-12-28 in the official .com registry: kelatta.com has no registration. _Claude's pick: kelatta.com as the main address, with the full-name .com forwarding to it._
+- **Domain decided (Kel): kelatta.com.** The full-name .com forwards to it. Not bought yet: Kel is fine waiting, so it's on the Register for go-live. Kel makes the purchase.
+
+---
+
+## Section 15: Updates & Maintenance 🟡 _(started 2026-12-28)_
+
+What it covers: how new work gets onto the site, who checks it, and how the site stays healthy.
+
+**Already decided** (carried in): Kel sends the work, Claude adds it · every change saved to GitHub · weekly plugin check starts at build, report only (CLAUDE.md §2b) · goal of new work monthly and a testimonial from every project (S2).
+
+### 🟡 Round 1 (2026-12-28): proposal
+**Adding new work**
+1. Kel sends the files plus a few facts: what it is, client or spec, year, who else worked on it, and Kel's own words about it.
+2. Claude adds it in the site's format, copy-edits only, and flags any line it wrote.
+3. Claude shows a private preview on phone and desktop.
+4. Kel says yes. Only then does it go live.
+
+**Keeping it healthy**
+| When | What |
+|---|---|
+| Every update | Review Checklist (CLAUDE.md §6) |
+| Monthly | Test the form, booking, links, and videos; look at visits → calls → inquiries; add new work or a testimonial |
+| Every 3 months | Update the site's tools; re-read Services so offers stay true |
+| Yearly | Domain renewal, footer and search text, headshot |
+
+**If something breaks:** go back to the last good version saved on GitHub, then fix it.
+
+_Open for Kel: approve every change or only big ones · monthly reminder · small-text edits._
 
 ---
 
 ## Change Log
+- 2026-12-28: 🔒 **Section 14 Tech, Hosting & Domain locked** (both ≥90%): Astro, Cloudflare Pages, kelatta.com. Nothing bought or connected. Section 15 opened.
 - 2026-12-28: 🔒 **Section 13 SEO & Social Sharing locked** (both ≥90%). Section 14 opened.
 - 2026-12-28: **Section 6 (changed on purpose, Kel):** headline font is Arimo Bold instead of Clash Display. Kel preferred the plain look the font bug had been showing.
 - 2026-12-28: **Section 1 (changed on purpose, Kel):** search wording is Copywriter & Creative Strategist (was Content Creator first, Copywriter second).

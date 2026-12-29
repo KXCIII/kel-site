@@ -247,6 +247,12 @@ MCP connectors link Claude to outside services (calendars, hosts, design tools).
 16. **Analytics: Cloudflare Web Analytics** (no cookies, no banner), switched on at go-live.
 17. **Spam protection** on the form; visitor data goes only to the form and booking services (§2d rule 7).
 
+### Tech rules 🔒 (Section 14, locked 2026-12-28)
+18. **Built with Astro** as plain, fast pages. Each page has its own real address; pages still open in place over the nucleus, and work as normal pages if scripts fail.
+19. **Host plan: Cloudflare Pages** (Netlify as backup), deployed from GitHub. Re-check free plans at the go-live review. The hold in §2c still applies.
+20. **Domain: kelatta.com**, with Kel's full-name .com forwarding to it. Kel buys it at go-live.
+21. **Node.js** is needed on Kel's Mac for the build. Ask before installing.
+
 ## 6. Review Checklist (run on every update)
 
 - [ ] Matches the locked decisions in BLUEPRINT.md

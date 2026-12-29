@@ -670,6 +670,8 @@ Clicking a service option on the nucleus opens Services **with that service alre
 
 ## Section 6: Typeface 🔒 _(locked 2026-12-19, both ≥90%)_
 
+> **Updated 2026-12-28 (Kel):** wherever this section says Clash Display, the site now uses **Arimo Bold**. Sizes and uses stay the same. General Sans is unchanged. Details: Section 13, round 3.
+
 _Typography carries the personality now that the name is out of the center (it stays small, top-left). It has to feel **undeniable · effortless · curious**, and **fluid, not loud or try-hard** (the Brief)._
 
 ### 🎨 Three directions to compare (all free, web-ready fonts)

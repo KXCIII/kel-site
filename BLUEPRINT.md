@@ -25,7 +25,7 @@ Status: ⬜ Not started · 🟡 In progress · 🔒 Locked
 | 12 | **Mobile & Accessibility** | 🔒 Locked | 90% | — (VoiceOver test on the Register) |
 | 13 | **SEO & Social Sharing** | 🔒 Locked | 90% | — (Google Business Profile, headshot for the card on the Register) |
 | 14 | **Tech, Hosting & Domain** | 🔒 Locked | 92% | — (domain purchase, Node.js, form service, go-live on the Register) |
-| 15 | **Updates & Maintenance** | 🟡 In progress | ~80% | Round 1 answers |
+| 15 | **Updates & Maintenance** | 🟡 In progress | ~90% | Kel's pick on editing small text |
 | 16 | **Launch Plan & Success Measures** | ⬜ | — | Everything above |
 
 ---
@@ -83,6 +83,7 @@ _Everything still to review, finish, or revisit, sorted by section. Checked at t
 | **13. SEO** | Install SearchFit SEO · local SEO for Orange County | To complete | Section 13 |
 | **Build start** | Install Superpowers, context7, Security Guidance · start the weekly plugin check · ~~set up git + GitHub~~ ✅ 2026-12-23 (private repo `KXCIII/kel-site`); keep a commit at every milestone | To complete | Build start |
 | **14. Tech** | Install Node.js on Kel's Mac (Astro needs it; not installed as of 2026-12-28). Ask Kel first | To do | Build start |
+| **15. Updates** | Set up the overseer: weekly quick check + monthly report (Section 15, round 2) | To do | After launch |
 | **14. Domain** | Buy kelatta.com (Kel does this; unregistered as of 2026-12-28, re-check first), then forward the full-name .com to it | To do | Go-live |
 | **14. Hosting** | Go-live decision (Cloudflare Pages / Netlify). ON HOLD | To review | Completion review |
 | **16. Launch** | Analytics / Search Console connector | To decide | Section 16 |
@@ -1420,7 +1421,27 @@ What it covers: how new work gets onto the site, who checks it, and how the site
 
 **If something breaks:** go back to the last good version saved on GitHub, then fix it.
 
-_Open for Kel: approve every change or only big ones · monthly reminder · small-text edits._
+_Answered in round 2._
+
+### 🟡 Round 2 (2026-12-28)
+**Who decides what, once the site is live (Kel):** minor fixes happen right away, and Kel gets a before/after picture. Anything bigger is reviewed together first.
+| Fix now, then show Kel | Review together first |
+|---|---|
+| Typos and punctuation | Any line in Kel's voice, beyond a typo |
+| Broken links, pictures or videos that don't load | New or removed pages, work, or services |
+| Spacing or sizing that breaks on a screen | Colors, fonts, layout, motion |
+| Alt text and hidden labels | Prices, contact details, credits, spec labels |
+| Safe tool updates that pass every check | Accounts, domain, hosting, anything that costs money |
+
+_If it's unclear which side something falls on, it goes to Kel._
+
+**The overseer (Kel wants this).** An agent that checks the live site on a schedule, set up after launch:
+- **Weekly, quick:** the site loads, links and videos work, the form and booking open. Kel only hears about it if something's wrong.
+- **Monthly, full report:** what was checked, before/after pictures of what was fixed, visits → calls → inquiries, what to review together, and a nudge for new work and testimonials.
+- It follows the table above. It never touches accounts, money, or visitors' messages.
+- Start with reports plus minor fixes; give it more room once Kel trusts it.
+
+_Open for Kel: does Kel want to edit small text on GitHub (Claude's suggestion: send changes to Claude, keep a one-page guide as a backup)?_
 
 ---
 

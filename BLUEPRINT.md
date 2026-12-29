@@ -1633,7 +1633,22 @@ _Open for Kel: 1, 2, 3, or a mix._
 
 ---
 
+### Final Design round 9: Home, the round window (2026-12-28)
+
+**Kel:** "I really love the mix of 1 and 2 seems clean", wants preview images while scrolling, and misses the circular aspect.
+
+- **Sketch:** `sketches/home-light.html`. One design, not a batch.
+- **The circle is the light:** a round window's light on the red wall. It stays with the visitor and glides behind each piece. No rings, and no work cropped into a circle.
+- **Home scrolls now** (reopens the locked no-scroll Home, on purpose): Kel → "Who says you can't do it all?" → Services → Campaigns → The Fun → The Individual → Let's Talk. The wall turns from deep red to blush for the big line and for Let's Talk.
+- **Previews, whole:** Tayst carts (Services), PlayStation billboard (Campaigns), Taco Bell packets (The Fun). Each has a spec caption.
+- **Menu words** on the first screen glide to their stop; each stop's link opens the page.
+- **Light is rose, not orange.** Lowest measured contrast for cream text on the light: 4.9:1.
+- **Checked:** 1440, 1280 x 680, 768, 375, and 320 wide; no sideways scroll at 768, 375, or 320; menu click and "See campaigns" click work. Not checked yet: keyboard, reduce motion, a real phone.
+- **For Kel:** the tagline "Left brain. Right brain. Both on your side." is on The Individual's stop on Home. Kel took it off the About page on 2026-12-24, so it needs a yes or a no here.
+- **Next:** Kel's photo goes in front of the giant name; then the inside pages in this look, Campaigns first.
+
 ## Change Log
+- 2026-12-28: Final Design round 9: mix of options 1 and 2 with a round window light and work previews on scroll. Home becomes a scrolling page, and work previews return to Home (both reopened by Kel's feedback).
 - 2026-12-28: Final Design round 8: three word-led Home options, ready for the photo later.
 - 2026-12-28: Final Design: direction set from Kel's picks (Vonder feel, Kel and words only on Home, no orbit layout, not orange). Waiting on a photo.
 - 2026-12-28: Final Design: On set rejected. Back to refining the original Home, bold and warm, one screen at a time.

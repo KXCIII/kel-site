@@ -153,7 +153,7 @@ MCP connectors link Claude to outside services (calendars, hosts, design tools).
 
 ## 3e. Copy Rules 🔒 (Section 11, locked 2026-12-24)
 - **Kel writes the voice lines**; Claude drafts supporting text and offers options only (§3). Every line that's on the site is recorded in BLUEPRINT Section 11, rounds 1–13.
-- **Soft lines:** campaigns "From idea to campaign. / Let's make yours." · case studies "Let's talk." · The Fun "Got a wild idea? / Let's talk." · The Individual "Let's talk… and create." Clickable part = a glass pill.
+- **Soft lines:** campaigns "From idea to campaign. / Let's create yours." · case studies "Let's talk." · The Fun "Got a wild idea? / Let's talk." · The Individual "Let's talk… and create." Clickable part = a glass pill.
 - **Let's Talk:** intro "Pick a time to talk, or tell me about it in writing. Either way, I reply within one business day." · confirmation "Message received! Talk soon (within one business day, to be exact)."
 - **Services:** each service = what it is (Kel) · proof (only when real) · who it's for · what you get. No prices; no fixed counts promised.
 - **Style:** serial comma; "click", not "tap"; sentence case in captions; spec labels name the brand; every caption starts with a work-type label.

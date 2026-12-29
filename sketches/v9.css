@@ -168,7 +168,7 @@ body.v9.panel-C .carousel .track{margin-right:0;padding-right:0}
 body.v9.panel-C .slide img,body.v9.panel-C .slide video{height:min(640px,64vh)}
 @media (max-width:700px){body.v9.panel-C .panel{--px:1.2rem}body.v9.panel-C .slide img,body.v9.panel-C .slide video{height:auto;max-height:420px}}
 
-/* The navy moment: one paragraph; words light up, then two lines get a white highlight */
+/* The navy moment: one paragraph; words light up, then the tagline is highlighted and bold */
 .cs .d-say{line-height:1.65;max-width:62ch}
 .cs .panel .d-say q{margin-bottom:.9rem}
 .cs .d-say:has(.m2){max-width:none}
@@ -178,7 +178,8 @@ body.v9.panel-C .slide img,body.v9.panel-C .slide video{height:min(640px,64vh)}
 .cs .d-say .play{color:rgba(255,255,255,.55)!important}
 .cs .d-say .play .w{transition:color .5s}
 .cs .d-say .play .w.on{color:#fff}
-.cs .d-say .play .w.hl{color:#10295C;transition:color .1s}
+.cs .d-say .play .w.hl{color:#10295C;-webkit-text-stroke:.03em currentColor;transition:color .1s} /* stroke = bolder without the line shifting */
+.cs .d-say .done mark{-webkit-text-stroke:.03em currentColor}
 
 /* Work carousel: arrows at the middle of the picture, one on each side (Kel, 2026-12-28) */
 .v9 .carousel{--ch:min(440px,52vh);position:relative}
@@ -191,3 +192,21 @@ body.v9.panel-C .slide img,body.v9.panel-C .slide video{height:min(640px,64vh)}
 .v9 .carousel [data-car="1"]{right:max(0px,calc(50% - 520px))}
 .v9 .carousel .car-count{font-size:.95rem;font-weight:600;color:var(--ink)}
 @media (max-width:700px){.v9 .carousel{--ch:260px}.v9 .carousel .slide .zoom{height:260px;display:grid;place-items:center;width:100%}.v9.v9 .carousel .slide :is(img,video){max-height:260px}.v9 .panel .carousel .car-nav button{width:2.9rem;height:2.9rem}.v9 .carousel [data-car="-1"]{left:-.55rem}.v9 .carousel [data-car="1"]{right:-.55rem}}
+
+/* Proposed Services layout (?draft=1, waiting for Kel's yes) */
+.sv .svc-split{grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:2.6rem;margin-top:1.4rem}
+.sv .panel .svc-list{border:0;gap:.35rem}
+.sv .panel .svc-tab{border:0;border-radius:14px;padding:.95rem 1.1rem;font-size:1.22rem;line-height:1.25;color:#14151A;background:transparent;box-shadow:none}
+.sv .panel .svc-tab:hover{background:color-mix(in srgb,#1F5FBF 10%,#fff)}
+.sv .panel .svc-tab[aria-selected="true"]{background:#1F5FBF;color:#fff;box-shadow:none;padding-left:1.1rem}
+.sv .sv-say{background:#10295C;color:#fff;border-radius:18px;padding:clamp(1.5rem,3vw,2.3rem)}
+.sv .sv-say p{margin:0;font-weight:600;font-size:clamp(1.25rem,2.1vw,1.62rem);line-height:1.36;letter-spacing:-.01em;text-wrap:pretty}
+.sv .sv-two{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem 2.2rem;margin:1.7rem 0 2rem}
+.sv .sv-two h3{margin:0 0 .5rem;font-size:1.08rem}
+.sv .sv-two ul{margin:0;padding:0;list-style:none}
+.sv .sv-two li{display:block;padding:.5rem 0;color:var(--mid);border-top:1px solid var(--line);line-height:1.45}
+.sv .sv-two li::first-letter{text-transform:uppercase}
+.sv .panel .svc-detail .svc-proof img{aspect-ratio:auto;max-height:none;height:auto}
+.sv .svc-detail .clips img{aspect-ratio:16/9!important}
+@media (max-width:700px){.sv .svc-split{grid-template-columns:1fr;gap:1.2rem}.sv .panel .svc-list{flex-wrap:wrap;overflow:visible;gap:.5rem}.sv .panel .svc-tab{border:1.5px solid var(--line);border-radius:999px;font-size:.95rem;padding:.5rem .95rem}.sv .panel .svc-tab[aria-selected="true"]{border-color:#1F5FBF;padding-left:.95rem}}
+@media (max-width:480px){.sv .sv-two{grid-template-columns:1fr}}

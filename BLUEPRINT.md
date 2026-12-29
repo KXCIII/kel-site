@@ -1688,6 +1688,7 @@ _Open for Kel: 1, 2, 3, or a mix._
 - **✅ Manifesto animation** (Kel, final 2026-12-29): one paragraph, plays once when it comes into view, at a reading pace. Words light up one by one; when it reaches "innovation beyond boundaries." each word is highlighted in white and goes bold. Nothing else is highlighted. Reduce motion shows the finished version.
 - **✅ The Campaigns soft line** (Kel, final 2026-12-29): "From idea to campaign. / Let's bring it to life." The Fun's button uses the same words.
 - **✅ The Fun soft line** (Kel, 2026-12-29): "Got a wild idea? / Let's bring it to life."
+  - **Reopened by Kel, 2026-12-29** (The Campaigns now uses the same words). Options after "Got a wild idea?": A "Let's make it wilder." (Claude's pick) · B "I'm all ears." · C "Tell me everything." · D "Let's run with it." · E "I've heard wilder." Kel picks or writes their own.
 - **✅ The Individual soft line** (Kel, 2026-12-29): "Let's create!" (was "Let's talk… and create."). Kel marked the same button twice, once "remove" and once "switch to Let's create!"; the later note was followed, to confirm.
 - **✅ Manifesto speed** (Kel, 2026-12-29: "slow down the speed a little more"): 250 ms a word (was 190).
 - **✅ The Individual's last line** (Kel, 2026-12-29): "But for now, I'll let my work do the talking." (was "my words").

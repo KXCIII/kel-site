@@ -1618,11 +1618,23 @@ Colors: `#FF6A2B`, `#FF8A3D`, `#FFB257`, ink `#1D0B07` (contrast 6.7–10.7). Ch
 **Photo brief:** waist up · camera at eye level, a few steps back, zoomed in slightly rather than close · daylight from one side · plain wall, mid-tone if possible · dark or textured layer (jacket, overshirt) · lots of space above and on both sides · some looking at the camera, some just off it · original files, no filters, no portrait blur.
 _Test photos stay out of the public repo until Kel approves one._
 
-_Open for Kel: a test photo, or the real one._
+_Kel: the real photo comes after the haircut. Wants to see more options now, then work on everything else._
+
+### 🟡 Round 8 (2026-12-28): Home in words, three options
+`sketches/home-words.html?o=1|2|3` · No drawn art, no circles, no orange, no work on Home. Approved words only.
+| Option | Look | Where Kel's photo goes |
+|---|---|---|
+| **1. Window light** _(Claude's pick)_ | Deep red wall, slow-moving window light, a giant elegant "Kel" | In front of the name, in the same light |
+| **2. One line** | Blush and dark red, "Who says you can't do it all?" filling the screen | Beside or behind the line |
+| **3. The menu** | Forest green and butter yellow, the page names as the design, tagline in the corner | The empty right side |
+Fonts tried: Boska and Gambarino (both Fontshare) for 1 and 3; Arimo for 2. **If 1 or 3 wins, the headline font changes from Arimo (S6).** "Who says you can't do it all?" is also The Individual's headline, so option 2 would need a new one there.
+Checked at 1440 and 375 wide; menu links work.
+_Open for Kel: 1, 2, 3, or a mix._
 
 ---
 
 ## Change Log
+- 2026-12-28: Final Design round 8: three word-led Home options, ready for the photo later.
 - 2026-12-28: Final Design: direction set from Kel's picks (Vonder feel, Kel and words only on Home, no orbit layout, not orange). Waiting on a photo.
 - 2026-12-28: Final Design: On set rejected. Back to refining the original Home, bold and warm, one screen at a time.
 - 2026-12-28: Final Design: Kel picked "On set". Three versions and one inside page designed.

@@ -1687,6 +1687,10 @@ _Open for Kel: 1, 2, 3, or a mix._
 - **✅ Case study layout approved** (Kel, 2026-12-29: "I love the proposed work. Let's go with that"): lead picture beside the title · first two story sections side by side · a navy `#10295C` moment · old violet becomes blue · the lead picture opens the page, so it's not repeated in the carousel. Kel's words are unchanged. Before and after: `sketches/playstation-before-after.html`.
 - **✅ Manifesto animation** (Kel, final 2026-12-29): one paragraph, plays once when it comes into view, at a reading pace. Words light up one by one; when it reaches "innovation beyond boundaries." each word is highlighted in white and goes bold. Nothing else is highlighted. Reduce motion shows the finished version.
 - **✅ The Campaigns soft line** (Kel, 2026-12-29): "From idea to campaign. / Let's create yours." (was "Let's make yours.")
+- **✅ The Fun soft line** (Kel, 2026-12-29): "Got a wild idea? / Let's bring it to life."
+- **✅ The Individual soft line** (Kel, 2026-12-29): "Let's create!" (was "Let's talk… and create."). Kel marked the same button twice, once "remove" and once "switch to Let's create!"; the later note was followed, to confirm.
+- **✅ Manifesto speed** (Kel, 2026-12-29: "slow down the speed a little more"): 250 ms a word (was 190).
+- **Open:** The Individual's last line, "my words" or "my work" do the talking (Kel's pick) · Hosting video below or on top of the lists (`?p=services&draft=2`) · Copywriting with or without the billboard picture (draft=2 shows it without).
 - **✅ Tayst layout:** Kel said "everything else looks good" (2026-12-29).
 - **Proposed Services layout (waiting for Kel's yes),** `?p=services&draft=1`, compared in `sketches/services-before-after.html`: wording and the services list keep the original style (Kel, 2026-12-29: "I don't like how the wording is being highlighted"; the navy box and solid blue service were removed) · who it's for and what you get sit side by side above the proof · proof is uncropped · all four services show at once on phones. Words unchanged.
 - **✅ Work arrows** (Kel): solid blue, at the middle of the picture, one on each side; the count sits below; they loop. Used on the case studies and The Fun's Dove and Taco Bell pages.
@@ -1697,6 +1701,7 @@ _Open for Kel: 1, 2, 3, or a mix._
  Section 7 gets rewritten when Kel approves the full look.
 
 ## Change Log
+- 2026-12-29: New soft lines for The Fun and The Individual; manifesto slower; Hosting video-on-top option mocked up.
 - 2026-12-29: Services proposal: navy box and solid blue service removed; wording back to the original style.
 - 2026-12-29: Final Design round 10: only the tagline is highlighted (and bold); "Let's create yours."; Services layout mocked up for review.
 - 2026-12-29: Final Design round 10: manifesto back in one paragraph, slower, with two highlights.

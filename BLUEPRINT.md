@@ -26,7 +26,7 @@ Status: ⬜ Not started · 🟡 In progress · 🔒 Locked
 | 13 | **SEO & Social Sharing** | 🔒 Locked | 90% | — (Google Business Profile, headshot for the card on the Register) |
 | 14 | **Tech, Hosting & Domain** | 🔒 Locked | 92% | — (domain purchase, Node.js, form service, go-live on the Register) |
 | 15 | **Updates & Maintenance** | 🔒 Locked | 92% | — (overseer and editing guide on the Register) |
-| 16 | **Launch Plan & Success Measures** | 🟡 In progress | ~92% | Kel's confidence to lock |
+| 16 | **Launch Plan & Success Measures** | 🔒 Locked | 92% | — (launch items on the Register) |
 
 ---
 
@@ -71,6 +71,8 @@ _Everything still to review, finish, or revisit, sorted by section. Checked at t
 | | Proof for Content Creation and Writing: add one real piece each when ready (ideas in Section 11, round 11) | When ready | Content |
 | | **Donut shop (friend), January 2027:** real content work, so it's NOT labeled spec. Ask the owner's OK to show it, ask for a testimonial, and save before/after numbers if any (Section 2 targets) | January | Content |
 | | **Intro video on Kel's own channel:** Kel on camera, introducing himself and explaining what he does. Could also become About/Services proof (that would add "on camera" to Content Creation) | When ready | Content |
+| **16. Launch** | 30-second launch video (Kel writes and films; Claude can help with structure) | Incoming from Kel | Before public launch |
+| **16. Launch** | Put the tester survey into a form (`launch/tester-survey.md`) and send it to 3–5 people | To do | Quiet week |
 | | **Before/after rewrites** (a real brand's post or a local About page, shown beside Kel's version, labeled spec) for future proof | Later | Content |
 | | Revisit page size C (full page, carousel to the screen edge): `?panel=C` | Later | Section 5 / polish |
 | | Real screen reader test (VoiceOver on iPhone) on the finished build | Before launch | Section 12 / 16 |
@@ -1446,11 +1448,11 @@ _If it's unclear which side something falls on, it goes to Kel._
 
 ---
 
-## Section 16: Launch Plan & Success Measures 🟡 _(started 2026-12-28)_
+## Section 16: Launch Plan & Success Measures 🔒 _(locked 2026-12-28, both ≥90%)_
 
 What it covers: the order of everything from here to launch, who does what, and how we know it's working. **Planning only; going live still needs Kel's separate yes** (CLAUDE.md §2c).
 
-### 🟡 Round 1 (2026-12-28): proposal
+### ✅ Round 1 (2026-12-28): proposal, agreed
 **The path**
 | Stage | Kel | Claude |
 |---|---|---|
@@ -1476,7 +1478,7 @@ _Cloudflare's counter shows page visits, not button clicks, so calls and inquiri
 
 _Answered in round 2._
 
-### 🟡 Round 2 (2026-12-28)
+### ✅ Round 2 (2026-12-28)
 - **Two-step launch:** yes (Kel).
 - **Target:** public launch by the end of January 2027, earlier if ready. A target, not permission: going live still needs Kel's yes (§2c).
 - **First eyes:** Kel's friends and family, 3–5 of them. At least one should be someone who has never heard of the project.
@@ -1493,9 +1495,14 @@ _Answered in round 2._
 
 _The donut shop work joins the site once it's done and the owner says yes; the launch doesn't wait for it._
 
+### ✅ Round 3 (2026-12-28)
+- **Tester survey (Kel's idea):** 7 short questions, ready to paste into a form: `launch/tester-survey.md`. People try to book Kel first, then answer.
+- **Launch video (Kel's idea):** a simple 30-second edited pitch for LinkedIn, TikTok, and Instagram. Kel writes and films it. It joins up with the intro video on the Register. Two rules carry over: never re-cut Boiler Room's footage (S3), and brand work shown on screen is labeled spec.
+
 ---
 
 ## Change Log
+- 2026-12-28: 🔒 **Section 16 Launch Plan & Success Measures locked** (both ≥90%). **All 16 sections are locked: the blueprint is complete.** Next: the build plan, for Kel's approval before any code.
 - 2026-12-28: 🔒 **Section 15 Updates & Maintenance locked** (both ≥90%). Section 16 opened. Settled items ticked off the Register.
 - 2026-12-28: 🔒 **Section 14 Tech, Hosting & Domain locked** (both ≥90%): Astro, Cloudflare Pages, kelatta.com. Nothing bought or connected. Section 15 opened.
 - 2026-12-28: 🔒 **Section 13 SEO & Social Sharing locked** (both ≥90%). Section 14 opened.

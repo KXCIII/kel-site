@@ -260,6 +260,11 @@ MCP connectors link Claude to outside services (calendars, hosts, design tools).
 25. **Overseer** (after launch): weekly quick check, monthly report. Never touches accounts, money, or visitors' messages.
 26. **If something breaks,** go back to the last good version on GitHub first, then fix.
 
+### Launch rules 🔒 (Section 16, locked 2026-12-28)
+27. **Order:** build → final review → stop and report → Kel's yes → go-live → quiet week with 3–5 testers → fixes → public launch. Target: end of January 2027. A target is not permission.
+28. **Testers** try to book Kel first, then fill in `launch/tester-survey.md`. A problem two or more people hit gets fixed before the public launch.
+29. **Success** is measured by the Section 2 targets. Calls and inquiries are counted in Calendly and the inbox; visits in Cloudflare Web Analytics and Google Search Console.
+
 ## 6. Review Checklist (run on every update)
 
 - [ ] Matches the locked decisions in BLUEPRINT.md

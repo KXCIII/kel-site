@@ -1683,12 +1683,14 @@ _Open for Kel: 1, 2, 3, or a mix._
 - **✅ Title in white** (Kel): "Multicreative Artist" and "Click to meet me". To keep white readable, the richer blue now holds until just under them (`#1F5FBF → #2C71D0`), then fades to `#BFDCFF` at the bottom of the screen. White text there is 4.8:1. Captions are white, and black only over the light strip (4.5:1 at the switch).
 - **✅ Let's Talk: black `#14151A` with white text**, the one standout (Kel's final call, after gold and clear glass). The other nodes stay clear glass. On its own page it gets a white ring.
 - **✅ FINAL PICK, replaces the light blue fade, glass nodes, and black Let's Talk above (Kel, 2026-12-28: "do the one of the last link i showed you", `?color=27`):** solid Collaboration blue `#1F5FBF`; all text on it white (6.1:1); darker see-through blue buttons with a thin white edge and white labels; **Let's Talk white with dark text**; the open page's button turns yellow `#FFDA3D` so it never looks like Let's Talk (on its own page, Let's Talk gets a yellow ring).
-- **Open: the "page you're on" color** (Kel asked for options besides yellow). In the sketch: light blue `#BFDCFF` (shown first, Claude's pick), black, white outline, mint `#B8F2D6`, yellow.
-- **Proposed for The Campaigns (waiting for Kel's yes):** open each story with its lead picture; use the empty right side beside the story text; give the manifesto a big moment; replace leftover violet with the new blue; check on phone. Kel's words stay as they are.
+- **✅ The page you're on: white outline** (Kel, 2026-12-28). The button stays blue with a thick white edge. Replaces yellow. Let's Talk stays white, with a white ring on its own page.
+- **Proposed PlayStation layout (waiting for Kel's yes),** mocked up at `?p=playstation&draft=1`, compared in `sketches/playstation-before-after.html`: billboard beside the title · context and idea side by side · manifesto full width, white on navy `#10295C` · old violet lines become blue · billboard leads on phones. The billboard moves out of the carousel (now 5 pieces) because it opens the page. Kel's words are unchanged. Tayst follows once this is approved.
+- **Standing rule (Kel, 2026-12-28):** every change or example shown to Kel comes with a picture.
 - **Replaced by this:** the violet base, violet accent, and violet buttons from Section 7. Frosted glass goes too.
  Section 7 gets rewritten when Kel approves the full look.
 
 ## Change Log
+- 2026-12-28: Final Design round 10: white outline picked for the open page; proposed PlayStation layout mocked up for review.
 - 2026-12-28: Final Design round 10: Kel went back to solid Collaboration blue with darker blue buttons and a white Let's Talk. Replaces the fade, glass, and black Let's Talk.
 - 2026-12-28: Final Design round 10: white title, black Let's Talk with white text, and the fade moved lower so white text reads.
 - 2026-12-28: Final Design round 10: Kel picked the Blue to light blue background; all nodes are now glass.

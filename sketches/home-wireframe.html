@@ -690,16 +690,17 @@
   // How I work: lives on Let's Talk (what happens after you reach out)
   const STEPS=[['Talk','A quick intro call. You tell me what you need, I ask the questions that matter.'],['Ideas','I come back with directions, not one guess. We pick together and sharpen it.'],['Make it work','Final copy, content, or the night itself, delivered and ready to use. Need a tweak later? I’m a message away.']];
   const howWork=()=>`<h2 class="how-title" id="b-how">How I work</h2><ol class="flow">${STEPS.map(([h,p])=>`<li><b>${h}</b><span>${p}</span></li>`).join('')}</ol>`;
+  const DRAFT=new URLSearchParams(location.search).get('draft')==='1'; if(DRAFT) document.body.classList.add('draft'); // proposed case study layout, waiting for Kel's yes
   function render(key){
-    const P=PAGES[key]; if(!P) return '';
+    const P=PAGES[key]; if(!P) return ''; const D=DRAFT&&key==='playstation';
     if(key==='fun') return renderFun();
     if(key==='talk') return renderTalk();
     if(P.custom==='services') return renderServices();
     const zoomBtn=(img,h)=>`<button class="img zoom" data-zoom="${img}" data-cap="${h.replace(/"/g,'&quot;')}" aria-label="Expand: ${h.replace(/"/g,'&quot;')}">${/\.mp4$/.test(img)?`<video src="${img}" autoplay muted loop playsinline aria-label="${h.replace(/"/g,'&quot;')}"></video>`:`<img src="${img}" alt="${h.replace(/"/g,'&quot;')}" loading="lazy">`}</button>`;
     if(P.before){ // case study: the work is a swipeable carousel
-      const slides=P.b.filter(b=>b[4]).map(([id,h,kind,go,img])=>`<figure class="slide fl">${zoomBtn(img,h)}<figcaption>${kind?`<span class="kind">${kind}</span>`:''}${h}</figcaption></figure>`).join(''); /* 3rd field = kind of work */
+      const shown=P.b.filter(b=>b[4]).slice(D?1:0); const slides=shown.map(([id,h,kind,go,img])=>`<figure class="slide fl">${zoomBtn(img,h)}<figcaption>${kind?`<span class="kind">${kind}</span>`:''}${h}</figcaption></figure>`).join(''); /* 3rd field = kind of work */
       var carousel=`<div class="carousel"><div class="track" tabindex="0" aria-label="The work: swipe or use the arrows">${slides}</div>
-        <div class="car-nav"><button data-car="-1" aria-label="Previous piece">‹</button><span class="car-count">1 / ${P.b.filter(b=>b[4]).length}</span><button data-car="1" aria-label="Next piece">›</button></div></div>`;
+        <div class="car-nav"><button data-car="-1" aria-label="Previous piece">‹</button><span class="car-count">1 / ${shown.length}</span><button data-car="1" aria-label="Next piece">›</button></div></div>`;
     }
     if(P.cards){ var cardsHtml=`<div class="cards">${P.cards.map(([go,t,m,line,img])=>`<button class="card fl" data-go="${go}"><img src="${img}" alt="${t} key visual"><span class="card-t">${t}</span><span class="card-m">${m}</span><span class="card-l">${line}</span></button>`).join('')}</div>`; }
     const more=x=>x?x.map(([im,c])=>`<button class="zoom" hidden data-zoom="${im}" data-cap="${c.replace(/"/g,'&quot;')}" aria-label="Expand: ${c.replace(/"/g,'&quot;')}"></button>`).join(''):'';
@@ -708,6 +709,15 @@
       : `<div class="block" ${id?`id="b-${id}"`:''}><h2>${go?`<button class="linkish" data-go="${go}">${h}</button>`:h}</h2><p>${p}</p>${id==='inquiry'?inquiryForm():''}</div>`).join('');
     const story=arr=>(arr||[]).map(([h,p,art])=>art?`<section class="story fl with-art${art.length>1?' two':''}"><div class="story-text"><h2>${h}</h2><p>${p}</p></div><div class="story-art">${art.map(([im,c,kind])=>`<figure>${zoomBtn(im,c)}<figcaption>${kind?`<span class="kind">${kind}</span>`:''}${c}</figcaption></figure>`).join('')}</div></section>`:`<section class="story fl"><h2>${h}</h2><p>${p}</p></section>`).join('');
     const facts=P.facts?`<dl class="facts">${P.facts.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`:'';
+    if(D){ const L=P.b.find(b=>b[4]), [ctx,idea,man]=P.before; // same words, new layout: lead picture beside the title, story in two columns, manifesto as a blue moment
+      return `<button class="close" data-close aria-label="Close and go back to the nucleus">Close</button>
+      <div class="d-open"><div><h1>${P.t}</h1>${facts}</div><figure>${zoomBtn(L[4],L[1])}<figcaption>${L[2]?`<span class="kind">${L[2]}</span>`:''}${L[1]}</figcaption></figure></div>
+      <div class="d-story">${story([ctx,idea])}</div>
+      <section class="d-man"><h2>${man[0]}</h2><p>${man[1]}</p></section>
+      <h2 class="work-title">The work</h2>${blocks}${story(P.after)}
+      <p class="cap" style="margin-top:1.6rem">${P.spec===true?SPEC(P.facts[0][1]):P.spec}</p>
+      <div class="end"><button class="pill" data-go="${P.next[0]}">${P.next[1]}</button></div>
+      <p class="soft">${SOFT[key][0]?SOFT[key][0]+' ':''}<button class="pill" data-go="talk#book">${SOFT[key][1]}</button></p>`; }
     return `<button class="close" data-close aria-label="Close and go back to the nucleus">Close</button>
       <h1>${P.t}</h1>${P.st?`<p class="statement">${P.st}</p>`:''}${P.m?`<p class="meta">${P.m}</p>`:''}${facts}${P.l?`<p class="lede">${P.l}</p>`:''}${P.bio?`<div class="bio">${P.bio.map((x,i)=>(P.langs&&i===P.bio.length-1?`<p class="langs">${P.langs}</p>`:'')+`<p>${x}</p>`).join('')}</div>`:''}${story(P.before)}
       ${P.before?'<h2 class="work-title">The work</h2>':''}${blocks}${key==='talk'?howWork():''}${story(P.after)}
@@ -922,9 +932,9 @@
     const q=new URLSearchParams(location.search), B=document.body, note=document.querySelector('.note'); B.classList.add('v9');
     const C=['Original','Violet','Ocean','Plum','Morning','Midnight','Orchid','Aurora','Emerald','Smoke','Lagoon','Blush','Golden','Sage','Deep sage','Forest','Ocean solid','Navy','Sky','Plum solid','Violet solid','Lilac','Charcoal','Sand','Rose','Money','Success','Collaboration','Creativity','All four blended','Blue gradient','Blue to teal','Blue to violet','Blue to light blue','Blue to white'], LIGHT=[0,4,10,11,12,13,18,21,23,24,26], SIG=['First match','Allura','Arizonia','Yellowtail','Mr De Haviland'];
     let c=Math.max(0,Math.min(C.length-1,+(q.get('color')??27)||0)), g=Math.max(1,Math.min(5,+q.get('sig')||5));
-    const TALK=[], ON=['Light blue','Black','White outline','Mint','Yellow']; let o=Math.max(1,Math.min(5,+q.get('on')||1)); let k=Math.max(1,Math.min(2,+q.get('talk')||2));
+    const TALK=[], ON=['Light blue','Black','White outline','Mint','Yellow']; let o=Math.max(1,Math.min(5,+q.get('on')||3)); let k=Math.max(1,Math.min(2,+q.get('talk')||2));
     const SHOW=[27];
-    note.innerHTML='<div class="row"><span>Background:</span>'+SHOW.map(i=>`<button data-c="${i}"><span class="sw" data-c="${i}"></span>${i===27?'Solid blue (your pick)':C[i].replace(' solid','')}</button>`).join('')+'</div><div class="row">'+TALK.map((n,i)=>`<button data-t="${i+1}">${n}</button>`).join('')+'<span>Page you’re on:</span>'+ON.map((n,i)=>`<button data-o="${i+1}">${n}</button>`).join('')+'<a href="color-board.html">All colors</a></div>';
+    note.innerHTML='<div class="row"><span>Background:</span>'+SHOW.map(i=>`<button data-c="${i}"><span class="sw" data-c="${i}"></span>${i===27?'Solid blue (your pick)':C[i].replace(' solid','')}</button>`).join('')+'</div><div class="row">'+TALK.map((n,i)=>`<button data-t="${i+1}">${n}</button>`).join('')+'<span>PlayStation page:</span><a href="?p=playstation">Today</a><a href="?p=playstation&draft=1">Proposed</a><a href="playstation-before-after.html">Side by side</a></div>';
     const set=()=>{ const dark=!LIGHT.includes(c); B.dataset.c=c; B.dataset.sig=g; B.dataset.t=k; B.dataset.o=o; B.classList.toggle('solid',c>0); B.classList.toggle('flat',c>12); B.classList.toggle('fade',c>32); B.classList.toggle('dark',dark);
       note.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c?+b.dataset.c===c:b.dataset.o?+b.dataset.o===o:+b.dataset.t===k)); note.querySelectorAll('[data-t],.tl').forEach(b=>b.hidden=!dark); };
     note.addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; if(b.dataset.c) c=+b.dataset.c; else if(b.dataset.o) o=+b.dataset.o; else k=+b.dataset.t; set();

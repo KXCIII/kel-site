@@ -140,3 +140,26 @@ body.v9{--talk:#5B34F2;--talk-ink:#fff;--on:#14151A;--on-ink:#fff;--type:var(--p
 .v9.v9.dark[data-c="27"][data-o="3"]{--on:#fff;--on-ink:#fff}
 .v9.v9.dark[data-c="27"][data-o="4"]{--on:#B8F2D6;--on-ink:#14151A}
 .v9.pal.dark[data-c="27"][data-o="3"] .node.current:not(.action)>button{background:transparent;color:#fff;border-color:#fff;box-shadow:0 0 0 2px #fff}
+
+/* Proposed case study layout (?draft=1, waiting for Kel's yes) */
+.draft.pal{--p-accent:#1F5FBF}
+.draft .d-open{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:1.6rem 2.6rem;align-items:center;margin:.4rem 0 2.8rem}
+.draft .d-open h1{text-wrap:balance;margin:0 0 1.6rem}
+.draft .d-open .facts{grid-template-columns:1fr 1fr;margin:0;border:0;padding:0;gap:1.1rem 1.4rem}
+.draft .d-open figure{margin:0}
+.draft .panel .d-open .img{aspect-ratio:auto;min-height:0;margin:0;display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:14px;overflow:hidden;box-shadow:0 22px 44px -24px rgba(10,30,80,.6)}
+.draft .panel .d-open .img img{display:block;width:100%;height:auto;max-height:none}
+.draft .d-open figcaption{font-size:.84rem;color:var(--mid);margin-top:.6rem}
+.draft .d-story{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem 3rem;margin:0 0 2.8rem}
+.draft .d-story .story{margin:0}
+.draft .d-man{background:#10295C;color:#fff;margin:0 calc(-1*var(--px)) 2.8rem;padding:clamp(2.2rem,5vw,4rem) var(--px)}
+.draft .d-man h2{font-size:1.15rem;margin:0 0 1rem;color:#fff}
+.draft .d-man p{margin:0}
+.draft .panel .d-man q{display:block;quotes:none;border:0;padding:0;margin:0;color:#fff;font-weight:600;font-size:clamp(1.35rem,2.7vw,2.05rem);line-height:1.34;letter-spacing:-.012em;max-width:34em;text-wrap:pretty}
+.draft .d-man .litline .w{color:rgba(255,255,255,.62)}
+.draft .d-man .litline .w.on{color:#fff}
+.draft .panel :focus-visible{outline-color:#1F5FBF}
+.draft .d-man :focus-visible{outline-color:#fff}
+@media (max-width:760px){.draft .d-open,.draft .d-story{grid-template-columns:1fr}.draft .d-open{margin-bottom:2.2rem}.draft .d-open>div{display:contents}.draft .d-open h1{order:1;margin:0}.draft .d-open figure{order:2}.draft .d-open .facts{order:3}}
+.draft .panel .slide img[src$=".png"]{box-shadow:none;border-radius:0}
+@media (max-width:700px){.v9.pal.dark[data-c="27"][data-o="3"] .node.current:not(.action)>button{box-shadow:0 0 0 1px #fff}}

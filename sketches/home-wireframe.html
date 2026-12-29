@@ -409,16 +409,19 @@
   @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 <link rel="stylesheet" href="looks.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mrs+Saint+Delafield&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vujahday+Script&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Birthstone&display=swap">
+<link rel="stylesheet" href="v9.css">
 </head>
 <body>
 <div class="note">Wireframe v8 (Section 9): invisible threads, the wake-up moment, lit lines, gentle float, a carousel for the work. Earlier:  click an option to open it here, click any picture to expand it. Services is now a full offer page. Greys only for now.</div>
 
 <header>
   <div class="bar">
-    <a class="mark" href="home-wireframe.html" data-home>Kel <small>Multicreative Artist</small></a>
+    <a class="mark" href="home-wireframe.html" data-home aria-label="Kel Attabuatsi, home"><span class="sig" aria-hidden="true">Kel Attabuatsi</span></a>
     <button class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
     <nav id="menu"><a href="?p=services">Services</a><a href="?p=campaigns">Campaigns</a><a href="?p=fun">The Fun</a><a href="?p=about">About</a><a href="?p=talk">Let's Talk</a></nav>
-    <a class="btn" href="?p=talk#book">Book a call</a>
   </div>
 </header>
 
@@ -427,7 +430,8 @@
   <div class="web" id="web">
     <svg id="lines" aria-hidden="true"></svg>
     <a class="center" id="center" href="?p=about" aria-label="The Individual: about Kel">
-      <div class="photo">New photo here</div>
+      <div class="photo">Your half-body photo goes here</div>
+      <span class="role">Multicreative Artist</span>
       <small>Click to meet me</small>
     </a>
     <section class="panel" id="panel" aria-live="polite"></section>
@@ -503,7 +507,7 @@
 ['tacobell','Taco Bell: The Sauce Packets','A sauce packet is the smallest ad surface there is. A few words, a couple of seconds to make a statement, and it either lands or it doesn’t. So I wrote one voice across all four heat levels, with each packet doing a different job. Mild plays with your head. “It’s only spicy if you believe it.” Hot wants you to think twice. “Let’s keep things mild.” Fire sends you to quench the heat. “This calls for a Baja Blast.” And Diablo doesn’t explain anything. It just dares you. “Yearn for the burn.”<span class="credit">Copywriter: Kelvin Attabuatsi</span>','','previews/lg/tb-packets.jpg',[['previews/lg/tb-mild.jpg','Mild: “It’s only spicy if you believe it.”'],['previews/lg/tb-hot.jpg','Hot: “Let’s keep things mild.”'],['previews/lg/tb-fire.jpg','Fire: “This calls for a Baja Blast.”'],['previews/lg/tb-diablo.jpg','Diablo: “Yearn for the burn.”']]],
       ['ideas','Quick ideas: short spec lines and product copy (more incoming)'],['mic','On the Mic: Boiler Room LA: heds, starting at Kel\'s intro','','',YT]]},
     about:{t:'Who says you can’t do it all?',b:[],
-      bio:['I’m Kelvin (Kel) Attabuatsi, and I believe the best ideas are born when both sides of the brain collide… right and left. Creative and analytical. Each enhancing one another, making for stronger, smarter work.','This balance shapes my approach to every project, combining creativity with strategy to deliver results. So if you’re looking for innovative, thoughtful, and results-driven work, or a voice that can carry a room, I’m your person.','But for now, I’ll let my words do the talking.']},
+      bio:['I’m Kelvin (Kel) Attabuatsi, and I believe the best ideas are born when both sides of the brain collide. Creative and analytical. Each enhancing one another, making for stronger, smarter work.','This balance shapes my approach to every project, combining creativity with strategy to deliver results. So if you’re looking for innovative, thoughtful, and results-driven work, or a voice that can carry a room, I’m your person.','But for now, I’ll let my words do the talking.']},
     talk:{t:'Let\'s Talk',l:'Pick a time to talk, or tell me about it in writing. Either way, I reply within one business day.',b:[['book','Book a call','A 20-minute video call. Pick a time that works (Calendly goes here).'],['inquiry','Send an inquiry','Sketch: nothing is sent yet. The form service gets picked with the host (Section 14).'],['email','Email or call','Email and phone go here (Kel to provide).']]},
   };
   // Nodes, their options, and what each option previews on hover
@@ -719,22 +723,23 @@
     if(key==='fun'){ funItem=FUNIDS.includes(anchor)?anchor:null; }
     current=key; document.body.classList.toggle('on-talk',key==='talk'); web.classList.add('docked'); panel.innerHTML=`<button class="back" data-back aria-label="Go back">‹ Back</button>`+render(key); addBar(); panel.classList.add('show'); panel.scrollTop=0;
     if(!fromHistory) navStack.push(href);
-    NODES.forEach(n=>n.el.classList.toggle('current',n.id===topicNode[key])); indiv.classList.toggle('current',key==='about');
+    NODES.forEach(n=>n.el.classList.toggle('current',n.id===topicNode[key])); indiv.classList.toggle('current',key==='about'); markHere();
     setupMotion();
     if(anchor&&!(key==='fun'&&funItem)){const t=panel.querySelector('#b-'+anchor); if(t){ if(t.classList.contains('svc-tab')) selectSvc(+t.dataset.svc); else if(t.classList.contains('talk-tab')) selectTalk(anchor); else setTimeout(()=>t.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'}),380);}}
     if(!fromHistory) history.pushState({p:href},'','?p='+key+keepFont()+(anchor?'#'+anchor:''));
     const h=panel.querySelector('h1'); if(h){ h.tabIndex=-1; h.focus({preventScroll:true}); } else panel.querySelector('[data-close]').focus({preventScroll:true});
   }
+  function markHere(){ document.querySelectorAll('.node').forEach(n=>{ const b=n.querySelector('button'); n.classList.contains('current')?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'); }); }
   function closeTopic(fromHistory){
     if(!current) return; current=null; if(!fromHistory) navStack=[]; panel.style.top=''; document.body.classList.remove('on-talk'); web.classList.remove('docked'); panel.classList.remove('show');
-    NODES.forEach(n=>n.el.classList.remove('current')); indiv.classList.remove('current');
+    NODES.forEach(n=>n.el.classList.remove('current')); indiv.classList.remove('current'); markHere();
     const back=(topicFrom&&topicFrom.isConnected&&topicFrom.offsetParent)?topicFrom:(NODES[0].el.querySelector('button')||document.getElementById('center')); setTimeout(()=>back&&back.focus({preventScroll:true}),60); topicFrom=null;
     if(!fromHistory) history.pushState({},'',location.pathname+keepFontQ());
   }
   const fontParam=new URLSearchParams(location.search).get('font');
   const palParam=new URLSearchParams(location.search).get('palette');
   const lifeParam=new URLSearchParams(location.search).get('life');
-  const keepFont=()=>(new URLSearchParams(location.search).get('nav')?'&nav='+new URLSearchParams(location.search).get('nav'):'')+(new URLSearchParams(location.search).get('fun')?'&fun='+new URLSearchParams(location.search).get('fun'):'')+(new URLSearchParams(location.search).get('look')?'&look='+new URLSearchParams(location.search).get('look'):'')+(new URLSearchParams(location.search).get('panel')?'&panel='+new URLSearchParams(location.search).get('panel'):'')+(fontParam?'&font='+fontParam:'')+(palParam?'&palette='+palParam:'')+(lifeParam?'&life='+lifeParam:''); const keepFontQ=()=>{const k=keepFont(); return k?'?'+k.slice(1):'';};
+  const keepFont=()=>(new URLSearchParams(location.search).get('nav')?'&nav='+new URLSearchParams(location.search).get('nav'):'')+(new URLSearchParams(location.search).get('fun')?'&fun='+new URLSearchParams(location.search).get('fun'):'')+(new URLSearchParams(location.search).get('look')?'&look='+new URLSearchParams(location.search).get('look'):'')+(new URLSearchParams(location.search).get('panel')?'&panel='+new URLSearchParams(location.search).get('panel'):'')+(fontParam?'&font='+fontParam:'')+(palParam?'&palette='+palParam:'')+(lifeParam?'&life='+lifeParam:'')+['color','sig'].map(k=>{const v=new URLSearchParams(location.search).get(k);return v?'&'+k+'='+v:'';}).join(''); const keepFontQ=()=>{const k=keepFont(); return k?'?'+k.slice(1):'';};
   panel.addEventListener('click',e=>{const g=e.target.closest('[data-go]'); if(g) openTopic(g.dataset.go); if(e.target.closest('[data-close]')) closeTopic();});
   center.addEventListener('click',e=>{e.preventDefault(); if(current!=='about') openTopic('about');}); // photo always means About (Kel, 2026-12-23); "Kel" and Close go home
   document.querySelectorAll('nav a,.bar>.btn').forEach(a=>a.addEventListener('click',e=>{e.preventDefault(); const u=new URL(a.href); openTopic(u.searchParams.get('p')+(u.hash||''));
@@ -824,7 +829,7 @@
       const open=NODES.find(n=>n.id===openId);
       const topOpen=stack&&open&&Math.sin(open.angle*Math.PI/180)<0, listH=open?open.optEls.length*46+10:0;
       shift+=((topOpen?listH:0)-shift)*(reduce?1:0.15);
-      const cx=w/2, cy=(phone?r+120:(stack?Math.min(h/2,r+150):h/2))+shift;
+      const cx=w/2, cy=(phone?r+(LK.pcy||120):(stack?Math.min(h/2,r+150):h/2))+shift;
       web.style.minHeight=stack?Math.max(560,cy+r+80+(open&&!topOpen?listH+30:0))+'px':'';
       const turn=Math.sin(s*0.18)*6*Math.PI/180;
       const ccx=ease(P0,'cx',cx), ccy=ease(P0,'cy',cy+(phone?0:12)); center.style.left=ccx+'px'; center.style.top=ccy+'px';
@@ -900,6 +905,19 @@
       const f=document.createElement('figure'); f.className='hero'; f.innerHTML=`<img src="${h[0]}" alt="${h[1]}">`; t.after(f);
       const st=[...panel.querySelectorAll('.story:not(.with-art)')].slice(0,2); if(st.length===2&&st[0].nextElementSibling===st[1]){ const d=document.createElement('div'); d.className='pair'; st[0].before(d); d.append(...st); } };
     new MutationObserver(lead).observe(panel,{childList:true}); lead();
+  })();
+
+  // ---------- v9: color and signature options (sketch only): ?color=0-4&sig=1-3 ----------
+  (function(){
+    window.LOOK={rx:470,ry:235,prx:.34,pry:236,pcy:62,pang:[-64,50,114,217]};
+    const q=new URLSearchParams(location.search), B=document.body, note=document.querySelector('.note'); B.classList.add('v9');
+    const C=['Original','Violet','Ocean','Plum','Morning']; let c=Math.min(4,+q.get('color')||0), g=Math.min(3,+q.get('sig')||1);
+    note.innerHTML='<span>Color:</span>'+C.map((n,i)=>`<button data-c="${i}">${n}</button>`).join('')+'<i></i><span>Signature:</span>'+[1,2,3].map(i=>`<button data-s="${i}">${i}</button>`).join('');
+    const set=()=>{ B.dataset.c=c; B.dataset.sig=g; B.classList.toggle('solid',c>0); B.classList.toggle('dark',c>0&&c<4);
+      note.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c?+b.dataset.c===c:+b.dataset.s===g)); };
+    note.addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; if(b.dataset.c) c=+b.dataset.c; else g=+b.dataset.s; set();
+      const u=new URL(location.href); u.searchParams.set('color',c); u.searchParams.set('sig',g); history.replaceState(history.state,'',u); });
+    set();
   })();
 </script>
 </body>

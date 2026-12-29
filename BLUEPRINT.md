@@ -1648,7 +1648,21 @@ _Open for Kel: 1, 2, 3, or a mix._
 - **Next:** Kel's photo goes in front of the giant name; then the inside pages in this look, Campaigns first.
 - **Two openings to compare** (Kel asked to see the line as the Home page too): `home-light.html` opens on the giant Kel; `home-light.html?open=line` opens on "Who says you can't do it all?" with the menu under it, then goes straight to Services. Everything after is the same. Kel to pick. Both in one click-through page: `sketches/home-compare.html`.
 
+### 🟡 Round 10 (2026-12-28): Back to the original, with Kel's six updates
+
+**Kel rejected round 9** (both openings, the red wall, the scrolling Home): "Honestly i hate them and want to stick to the original one". The nucleus layout stays, and Home goes back to no scrolling. Sketch: `home-wireframe.html`; the version before these edits is `home-wireframe-v8-original.html`.
+
+1. **Signature, top left:** "Kel Attabuatsi" and nothing else, in a brush-pen script matched to Kel's reference (Vujahday Script; two alternates in the switcher). Kel's own handwritten signature could replace the font later.
+2. **Half-body photo in the center**, with "Multicreative Artist" across its base. A plain shape holds the spot until the photo arrives.
+3. **Header Book a call button removed.** Let's Talk is the way in. (Reopens Section 4's "the header button is the one visible Book a call".)
+4. **You are here:** the open node fills in solid. **Let's Talk is always a bold color**, with a ring when it's open.
+5. **The Individual:** "... right and left" removed: "when both sides of the brain collide. Creative and analytical." Everything else kept.
+6. **Color options** (switcher at the top of the sketch): Original, Violet, Ocean, Plum, Morning. Kel to pick.
+
+**Checked:** 1440, 1280 x 680, 768, 375, and 320 wide; a node click; no sideways scroll at 320. Not checked: keyboard and measured contrast on the new gradients.
+
 ## Change Log
+- 2026-12-28: Final Design round 10: Kel rejected round 9 and went back to the original nucleus layout, with six updates (signature, half-body photo, no header button, clear current node, trimmed bio line, gradient color options).
 - 2026-12-28: Final Design round 9: mix of options 1 and 2 with a round window light and work previews on scroll. Home becomes a scrolling page, and work previews return to Home (both reopened by Kel's feedback).
 - 2026-12-28: Final Design round 8: three word-led Home options, ready for the photo later.
 - 2026-12-28: Final Design: direction set from Kel's picks (Vonder feel, Kel and words only on Home, no orbit layout, not orange). Waiting on a photo.

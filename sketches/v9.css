@@ -1,0 +1,57 @@
+/* v9 (Kel, 2026-12-28): the original layout with a signature, a half-body photo, clear "you are here" nodes, and solid gradient options */
+body.v9{--talk:#5B34F2;--talk-ink:#fff;--on:#14151A;--on-ink:#fff;--type:var(--p-ink);--sub:var(--mid)}
+.v9 .mark{display:block;color:var(--type);line-height:1;padding:.2rem .5rem .2rem 0}
+.v9 .mark .sig{display:block;white-space:nowrap}
+.v9[data-sig="1"] .sig{font:400 2.75rem/1.05 "Vujahday Script",cursive}
+.v9[data-sig="2"] .sig{font:400 3.1rem/1 "Mrs Saint Delafield",cursive;padding-top:.35rem}
+.v9[data-sig="3"] .sig{font:400 2.7rem/1.05 "Birthstone",cursive}
+.v9.pal header{background:none;border:0;backdrop-filter:none;-webkit-backdrop-filter:none}
+.v9.pal footer{border:0;color:var(--sub)}
+
+/* sketch-only switcher */
+.v9 .note{display:flex;gap:.3rem .35rem;align-items:center;justify-content:center;flex-wrap:wrap;background:#14151A!important;color:#fff!important;padding:.35rem .6rem;font-size:.82rem}
+.note button{font:inherit;font-weight:600;color:#fff;background:none;border:0;border-radius:7px;padding:.4rem .7rem;cursor:pointer}.note button:hover{background:#34353d}.note button[aria-pressed=true]{background:#fff;color:#14151A}
+.note i{width:1px;height:1.2rem;background:#55565f;margin:0 .4rem}
+
+/* the half-body photo, with "Multicreative Artist" across its base */
+.v9 .photo{width:min(270px,34vh);height:min(345px,43vh);border-radius:999px 999px 26px 26px;padding:0 1.4rem;font-size:.92rem;animation:none}
+.v9 .center .role{display:block;position:relative;margin:-1.05em auto 0;font:700 clamp(1.7rem,2.7vw,2.35rem)/1.1 Arimo,Arial,sans-serif;letter-spacing:-.035em;color:var(--type);white-space:nowrap;transition:opacity .25s}
+.v9 .center small{font-size:.92rem;margin-top:.35rem;color:var(--sub)}
+.v9 .web.docked .photo{width:56px;height:56px;border-radius:50%;padding:0;font-size:0}
+.v9 .web.docked .role{display:none}
+.v9.pal .node .hint{font-size:.88rem;color:var(--sub)}
+
+/* you are here: the open node fills in solid; Let's Talk is always the bold one */
+.v9.pal .node.current>button{background:var(--on);color:var(--on-ink);border-color:var(--on);box-shadow:0 0 0 4px color-mix(in srgb,var(--on) 26%,transparent)}
+.v9.pal .node.action>button{background:var(--talk);color:var(--talk-ink);border-color:var(--talk);box-shadow:0 12px 26px -12px rgba(0,0,0,.5)}
+.v9.pal .node.action.current>button{background:var(--talk);color:var(--talk-ink);box-shadow:0 0 0 3px var(--ground,#fff),0 0 0 6px var(--on)}
+.v9 .node>button:active{transform:scale(.96)}
+
+/* solid gradients */
+.v9[data-c="1"]{--g:linear-gradient(135deg,#2C1590,#6236DC 58%,#3F5BDD);--ground:#5B34D2;--talk:#FFDA3D}
+.v9[data-c="2"]{--g:linear-gradient(135deg,#032F40,#0A6474 60%,#127A78);--ground:#0A6070;--talk:#FF86AE}
+.v9[data-c="3"]{--g:linear-gradient(135deg,#320B49,#8A1D78 58%,#BE2B69);--ground:#8A1D78;--talk:#7DF0DC}
+.v9[data-c="4"]{--g:linear-gradient(135deg,#BFB0FF,#AFD2FF 55%,#FFBFE0);--ground:#B8C8FF;--talk:#4B22E0}
+.v9.solid{background:var(--g) fixed!important}
+.v9.solid::before{display:none}
+.v9.solid{--sub:var(--p-ink)}
+.v9.dark{--type:#fff;--sub:#fff;--on:#fff;--on-ink:#14151A;--talk-ink:#14151A}
+.v9.solid .web::after{background:radial-gradient(circle,rgba(255,255,255,.30),rgba(255,255,255,.08) 42%,transparent 66%)}
+.v9.solid .photo{border:0;background:linear-gradient(rgba(255,255,255,.34),rgba(255,255,255,.08));color:var(--type);box-shadow:none}
+.v9.dark .node>button{background:rgba(12,4,40,.28);color:#fff;border:1.5px solid rgba(255,255,255,.62);box-shadow:none}
+.v9.dark .node>button:hover{background:rgba(12,4,40,.5);box-shadow:none}
+.v9.solid .panel{background:#fff;border:0;backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:0 40px 70px -40px rgba(10,0,30,.7)}
+.v9.solid .pbar{background:#fff}
+.v9.solid .panel .pill{background:color-mix(in srgb,var(--ground) 12%,#fff);border-color:transparent;box-shadow:none}
+.v9.solid .panel .pill:hover{background:color-mix(in srgb,var(--ground) 22%,#fff)}
+.v9.dark :is(header,.center,.node,footer) :focus-visible,.v9.dark .center:focus-visible{outline-color:#fff}
+.v9.solid .web.docked .center small{background:#fff;color:#14151A}
+
+@media (max-width:700px){
+ .v9 .photo{width:min(168px,23vh);height:min(212px,29vh);font-size:.85rem}
+ .v9 .web.docked .photo{width:40px;height:40px}
+ .v9 .center .role{font-size:1.55rem}
+ .v9[data-sig] .mark .sig{font-size:2.4rem}
+ .v9 .node>button{min-height:44px}.v9 .web.docked .node>button{min-height:0}
+ .v9 .note{font-size:.76rem}.note button{padding:.35rem .5rem}
+}

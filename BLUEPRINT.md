@@ -1680,10 +1680,13 @@ _Open for Kel: 1, 2, 3, or a mix._
 - **Two fading blues added (Kel asked):** Blue to light blue (`#1F5FBF → #BFDCFF`) and Blue to white (`#1F5FBF → #FFFFFF`), top to bottom, solid blue for the top 30%. White signature; dark title and footer; navy `#123A80` buttons; captions switch between white and black as they circle. Measured on Blue to white over a full turn at 1440×900: title 9:1, captions as low as 4.43:1 for a moment at the switch. **If Kel picks one, fix that dip before the build** (WCAG AA needs 4.5:1).
 - **✅ Background picked: Blue to light blue** (Kel, 2026-12-28: "That works"). `#1F5FBF` for the top 30%, fading to `#BFDCFF` at the bottom.
 - **✅ All nodes are glass** (Kel): see-through white (42% to 23%), blurred, bright top edge, dark labels (about 5:1 at the thinnest). The open node is nearly solid white. Let's Talk is gold glass by default; a clear version is in the sketch to compare. Captions stay at 4.5:1 or better through a full turn at 1440×900, so the earlier dip is resolved on this background.
+- **✅ Title in white** (Kel): "Multicreative Artist" and "Click to meet me". To keep white readable, the richer blue now holds until just under them (`#1F5FBF → #2C71D0`), then fades to `#BFDCFF` at the bottom of the screen. White text there is 4.8:1. Captions are white, and black only over the light strip (4.5:1 at the switch).
+- **✅ Let's Talk: black `#14151A` with white text**, the one standout (Kel's final call, after gold and clear glass). The other nodes stay clear glass. On its own page it gets a white ring.
 - **Replaced by this:** the violet base, violet accent, and violet buttons from Section 7. Frosted glass stays, now on blue.
- Section 7 gets rewritten once the Let's Talk glass is picked.
+ Section 7 gets rewritten when Kel approves the full look.
 
 ## Change Log
+- 2026-12-28: Final Design round 10: white title, black Let's Talk with white text, and the fade moved lower so white text reads.
 - 2026-12-28: Final Design round 10: Kel picked the Blue to light blue background; all nodes are now glass.
 - 2026-12-28: Final Design round 10: added Blue to light blue and Blue to white backgrounds to compare.
 - 2026-12-28: Final Design round 10: Kel picked Collaboration blue for the background; three gradient versions added to compare with the solid.

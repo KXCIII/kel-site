@@ -922,9 +922,9 @@
     const q=new URLSearchParams(location.search), B=document.body, note=document.querySelector('.note'); B.classList.add('v9');
     const C=['Original','Violet','Ocean','Plum','Morning','Midnight','Orchid','Aurora','Emerald','Smoke','Lagoon','Blush','Golden','Sage','Deep sage','Forest','Ocean solid','Navy','Sky','Plum solid','Violet solid','Lilac','Charcoal','Sand','Rose','Money','Success','Collaboration','Creativity','All four blended','Blue gradient','Blue to teal','Blue to violet','Blue to light blue','Blue to white'], LIGHT=[0,4,10,11,12,13,18,21,23,24,26], SIG=['First match','Allura','Arizonia','Yellowtail','Mr De Haviland'];
     let c=Math.max(0,Math.min(C.length-1,+(q.get('color')??33)||0)), g=Math.max(1,Math.min(5,+q.get('sig')||5));
-    const TALK=['Gold glass','Clear glass']; let k=Math.max(1,Math.min(2,+q.get('talk')||1));
+    const TALK=[]; let k=Math.max(1,Math.min(2,+q.get('talk')||2));
     const SHOW=[33];
-    note.innerHTML='<div class="row"><span>Color:</span>'+SHOW.map(i=>`<button data-c="${i}"><span class="sw" data-c="${i}"></span>${i===33?'Blue to light blue (your pick)':C[i].replace(' solid','')}</button>`).join('')+'</div><div class="row"><span class="tl">Let’s Talk button:</span>'+TALK.map((n,i)=>`<button data-t="${i+1}">${n}</button>`).join('')+'<a href="color-board.html">See them all at once</a></div>';
+    note.innerHTML='<div class="row"><span>Background:</span>'+SHOW.map(i=>`<button data-c="${i}"><span class="sw" data-c="${i}"></span>${i===33?'Blue to light blue (your pick)':C[i].replace(' solid','')}</button>`).join('')+'</div><div class="row">'+TALK.map((n,i)=>`<button data-t="${i+1}">${n}</button>`).join('')+'<a href="color-board.html">See them all at once</a></div>';
     const set=()=>{ const dark=!LIGHT.includes(c); B.dataset.c=c; B.dataset.sig=g; B.dataset.t=k; B.classList.toggle('solid',c>0); B.classList.toggle('flat',c>12); B.classList.toggle('fade',c>32); B.classList.toggle('dark',dark);
       note.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c?+b.dataset.c===c:+b.dataset.t===k)); note.querySelectorAll('[data-t],.tl').forEach(b=>b.hidden=!dark); };
     note.addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; if(b.dataset.c) c=+b.dataset.c; else k=+b.dataset.t; set();
@@ -932,8 +932,11 @@
     set();
     // On the backgrounds that fade to light, each caption is white over the blue and black over the light part, whichever reads better where it is
     const lin=v=>(v/=255)<=.03928?v/12.92:((v+.055)/1.055)**2.4;
-    const lum=y=>{ const f=Math.max(0,Math.min(1,(y/innerHeight-.3)/.7)), e=c===33?[191,220,255]:[255,255,255], m=[31,95,191].map((v,i)=>lin(v+(e[i]-v)*f)); return .2126*m[0]+.7152*m[1]+.0722*m[2]; };
-    (function captions(){ document.querySelectorAll('.node .hint').forEach(h=>{ if(c<33){ h.style.color=''; return; } const r=h.getBoundingClientRect(), L=lum(r.top+r.height/2); h.style.color=L>.179?'#000':'#fff'; }); requestAnimationFrame(captions); })();
+    let hold=.78;
+    const lum=window.lumAt=y=>{ if(c===33){ const p=Math.max(0,Math.min(1,y/innerHeight)), S=[[0,31,95,191],[hold,44,113,208],[hold*.66+.34,53,120,212],[hold*.38+.62,107,159,230],[1,191,220,255]], k=Math.max(1,S.findIndex(x=>x[0]>=p)), f=(p-S[k-1][0])/(S[k][0]-S[k-1][0]), m=[1,2,3].map(v=>lin(S[k-1][v]+(S[k][v]-S[k-1][v])*f)); return .2126*m[0]+.7152*m[1]+.0722*m[2]; }
+      const f=Math.max(0,Math.min(1,(y/innerHeight-.3)/.7)), e=c===33?[191,220,255]:[255,255,255], m=[31,95,191].map((v,i)=>lin(v+(e[i]-v)*f)); return .2126*m[0]+.7152*m[1]+.0722*m[2]; };
+    (function captions(){ if(c===33&&!current&&!center.style.transform){ const n=Math.min(.9,(center.getBoundingClientRect().bottom+6)/innerHeight); if(Math.abs(n-hold)>.004){ hold=n; B.style.setProperty('--hold',(n*100).toFixed(1)+'%'); } }
+      document.querySelectorAll('.node .hint').forEach(h=>{ if(c<33){ h.style.color=''; return; } const r=h.getBoundingClientRect(), L=lum(r.top+r.height/2); h.style.color=L>.179?'#000':'#fff'; }); requestAnimationFrame(captions); })();
   })();
 </script>
 </body>

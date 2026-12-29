@@ -109,7 +109,7 @@ body.v9{--talk:#5B34F2;--talk-ink:#fff;--on:#14151A;--on-ink:#fff;--type:var(--p
 .v9.v9.dark[data-t="3"]{--talk:#CFF56A}
 
 /* Blue fading to light: white signature on the blue, dark text where it gets light, navy buttons that show up on both */
-.v9[data-c="33"],.sw[data-c="33"]{--g:linear-gradient(180deg,#1F5FBF 30%,#BFDCFF);--ground:#1F5FBF;--talk:#FFC93C;--talk-ink:#14151A}
+.v9[data-c="33"],.sw[data-c="33"]{--g:linear-gradient(180deg,#1F5FBF,#2C71D0 var(--hold,78%),#3578D4 calc(var(--hold,78%)*.66 + 34%),#6B9FE6 calc(var(--hold,78%)*.38 + 62%),#BFDCFF);--ground:#1F5FBF;--talk:#FFC93C;--talk-ink:#14151A}
 .v9[data-c="34"],.sw[data-c="34"]{--g:linear-gradient(180deg,#1F5FBF 30%,#FFFFFF);--ground:#1F5FBF;--talk:#FFC93C;--talk-ink:#14151A}
 .v9.fade .center,.v9.fade footer{--type:#14151A;--sub:#14151A}
 .v9.fade .center{color:#14151A}
@@ -124,3 +124,12 @@ body.v9{--talk:#5B34F2;--talk-ink:#fff;--on:#14151A;--on-ink:#fff;--type:var(--p
 .v9.pal.fade[data-t="2"] .node.action>button{background:linear-gradient(160deg,rgba(255,255,255,.42),rgba(255,255,255,.23))}
 .v9.pal.fade .node.current>button{background:rgba(255,255,255,.94);box-shadow:0 0 0 4px rgba(255,255,255,.35)}
 .v9.pal.fade .node.action.current>button{background:rgba(255,205,70,.96)}
+
+/* White title (Kel, 2026-12-28): the richer blue holds until just under "Click to meet me" (--hold, set by the script), then fades to light blue */
+.v9.fade[data-c="33"] .center{--type:#fff;--sub:#fff;color:#fff}
+.v9.fade[data-c="33"] .center:focus-visible{outline-color:#fff!important}
+
+/* Let's Talk is the one standout: black with white text (Kel, 2026-12-28) */
+.v9.pal.fade[data-c="33"] .node.action>button{background:#14151A;border-color:#14151A;color:#fff;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:0 14px 26px -14px rgba(5,15,45,.8)}
+.v9.pal.fade[data-c="33"] .node.action>button:hover{background:#000;border-color:#000}
+.v9.pal.fade[data-c="33"] .node.action.current>button{box-shadow:0 0 0 3px #1F5FBF,0 0 0 6px #fff}

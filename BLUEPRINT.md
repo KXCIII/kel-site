@@ -1581,11 +1581,27 @@ About 35 sites opened live across rounds 2–4 (Awwwards winners, Siteinspire, c
 
 **Higgsfield cost, checked again:** its free plan includes no monthly credits, so in practice it's paid.
 
-_Open for Kel: which 1–2 directions to design._
+**Kel picked A, On set** (2026-12-28): "nothing crazy", an interface that's beautiful and clean.
+
+### 🟡 Round 5 (2026-12-28): On set, three versions
+`sketches/on-set.html?s=1|2|3|in` · Kel in the middle, props are the menu: billboard → Campaigns, notebook → Services, mic → Hosting, sauce packets → The Fun, phone → Let's Talk, Kel → The Individual.
+| Version | Look |
+|---|---|
+| **1. The desk** _(Claude's pick)_ | Soft sky blue, giant white "Kel" behind the photo, props on a clean white desk |
+| **2. Around you** | White, Kel in a warm orange circle, props floating around. Closest to the original nucleus |
+| **3. On display** | Deep violet, Kel under an arch, props on white stands |
+| **Inside page** (`?s=in`) | Campaigns sample: the props shrink into the top row, big title, large clean cards |
+
+Checked on desktop and phone; clicking the billboard opens the inside page. The other props still open the old sketch pages.
+**To settle once picked:** Hosting becomes its own door (it's inside Services now) · home needs a small "Brand work shown is spec" line, since the PlayStation and Taco Bell art is up front · which color carries the whole site (S7) · the nucleus layout, glass, and one-accent rules (S5, S7) get replaced on purpose · keyboard, contrast, and reduce-motion pass.
+**Photo needed:** waist up behind a table, plain light wall, facing the camera, hands free, plus one holding a mic and one writing.
+
+_Open for Kel: version 1, 2, or 3, and the color._
 
 ---
 
 ## Change Log
+- 2026-12-28: Final Design: Kel picked "On set". Three versions and one inside page designed.
 - 2026-12-28: Final Design round 4: about 35 sites studied; split screen no longer assumed; four directions proposed.
 - 2026-12-28: Final Design round 3: six more reference sites; Higgsfield and Mobbin reviewed. Nothing connected or bought.
 - 2026-12-28: Final Design round 2: Kel found the looks too plain. Three new Home directions built from studying real sites.

@@ -1684,13 +1684,17 @@ _Open for Kel: 1, 2, 3, or a mix._
 - **✅ Let's Talk: black `#14151A` with white text**, the one standout (Kel's final call, after gold and clear glass). The other nodes stay clear glass. On its own page it gets a white ring.
 - **✅ FINAL PICK, replaces the light blue fade, glass nodes, and black Let's Talk above (Kel, 2026-12-28: "do the one of the last link i showed you", `?color=27`):** solid Collaboration blue `#1F5FBF`; all text on it white (6.1:1); darker see-through blue buttons with a thin white edge and white labels; **Let's Talk white with dark text**; the open page's button turns yellow `#FFDA3D` so it never looks like Let's Talk (on its own page, Let's Talk gets a yellow ring).
 - **✅ The page you're on: white outline** (Kel, 2026-12-28). The button stays blue with a thick white edge. Replaces yellow. Let's Talk stays white, with a white ring on its own page.
-- **Proposed PlayStation layout (waiting for Kel's yes),** mocked up at `?p=playstation&draft=1`, compared in `sketches/playstation-before-after.html`: billboard beside the title · context and idea side by side · manifesto full width, white on navy `#10295C` · old violet lines become blue · billboard leads on phones. The billboard moves out of the carousel (now 5 pieces) because it opens the page. Kel's words are unchanged. Tayst follows once this is approved.
-- **White area goes full screen on every topic page** (Kel asked, 2026-12-28; Kel is reviewing it): edge to edge and down to the bottom, with the signature and buttons on the blue strip above. Replaces the wide card (up to 1160 px). Content is up to 1240 px wide, work pictures are bigger, and the footer line shows on Home only. The side-by-side page still shows the older card.
+- **✅ Case study layout approved** (Kel, 2026-12-29: "I love the proposed work. Let's go with that"): lead picture beside the title · first two story sections side by side · a navy `#10295C` moment · old violet becomes blue · the lead picture opens the page, so it's not repeated in the carousel. Kel's words are unchanged. Before and after: `sketches/playstation-before-after.html`.
+- **✅ Manifesto animation** (Kel's idea): plays once when it comes into view. Light passes through the words, then "So while the competition attempts to close in, we branch out." pops forward on its own line, then "innovation beyond boundaries." gets a white highlight. Reduce motion shows the finished version. Replaces the scroll-tied lit line.
+- **✅ Work arrows** (Kel): solid blue, at the middle of the picture, one on each side; the count sits below; they loop. Used on the case studies and The Fun's Dove and Taco Bell pages.
+- **Tayst has the same layout, waiting for Kel's review:** the navy moment is The idea, led by "So how else would we do it than by respectfully calling them out?"
+- **Page size stays the wide card** (up to 1160 px). Kel tried a full-screen white area and went back to the card, 2026-12-29 (`?panel=C` still shows it).
 - **Standing rule (Kel, 2026-12-28):** every change or example shown to Kel comes with a picture.
 - **Replaced by this:** the violet base, violet accent, and violet buttons from Section 7. Frosted glass goes too.
  Section 7 gets rewritten when Kel approves the full look.
 
 ## Change Log
+- 2026-12-29: Final Design round 10: case study layout approved; manifesto animation; arrows beside the work; back to the wide card; Tayst matched for review.
 - 2026-12-28: Final Design round 10: topic pages switched from the wide card to a full-screen white area.
 - 2026-12-28: Final Design round 10: white outline picked for the open page; proposed PlayStation layout mocked up for review.
 - 2026-12-28: Final Design round 10: Kel went back to solid Collaboration blue with darker blue buttons and a white Let's Talk. Replaces the fade, glass, and black Let's Talk.

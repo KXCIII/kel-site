@@ -475,7 +475,7 @@
   (function(){ const q=new URLSearchParams(location.search); if((q.get('life')||'1')!=='1' || q.get('palette')==='0') return; // default on; ?life=0 turns it off
     document.body.classList.add('life'); if(!document.body.classList.contains('pal')) document.body.classList.add('pal','pal-1');
     document.querySelector('.note').textContent='Sketch: Glass violet with more life (Blend E fonts). Still placeholder photo and copy.';
-    window.__LIFE=true; const PV=(new URLSearchParams(location.search).get('panel')||'C').toUpperCase(); document.body.classList.add('panel-'+(['A','B','C'].includes(PV)?PV:'C')); /* Kel asked for the full-width white area (2026-12-28; was B); ?panel=A|B for the others */ })();
+    window.__LIFE=true; const PV=(new URLSearchParams(location.search).get('panel')||'B').toUpperCase(); document.body.classList.add('panel-'+(['A','B','C'].includes(PV)?PV:'B')); /* Kel tried the full-width white area and went back to the card (2026-12-28); ?panel=A|C for the others */ })();
   // ---------- Content (each topic shows only itself) ----------
   const SPEC=b=>`Spec campaign. Not affiliated with or produced for ${b}.`; // credits already sit in the facts row
   // one soft line per page, in Kel's voice (placeholder wording until Section 11); the header button is the one Book a call
@@ -488,7 +488,7 @@
     playstation:{t:'PlayStation: Timelessly ahead.',facts:[['Client','PlayStation'],['Project style','OOH + Social + Print + Rebrand'],['Year','2023'],['Credits','Copywriter: Kelvin Attabuatsi · Creative Director: Aimee Hernandez']],
       before:[['The context','Since the early \'90s, Sony has commanded the gaming industry. With fresh classics like Crash Bandicoot and Final Fantasy, PlayStation has entertained millions of people worldwide. With its fifth console, PlayStation showed us once again that innovation never goes out of style.'],
               ['The idea','This is what innovation is about. Aimee and I wanted to show how we see innovation, and we built the whole campaign on one motto: <strong>Innovation Beyond Boundaries.</strong> We brought it to life across print, OOH, and social, with one line that stretches across every product: <em>No changes. Just improvements.</em>'],
-              ['The manifesto','<q class="litline">History has shown us that in order to survive, we must continue to reinvent ourselves. Evolution is hardcoded within our DNA and our products. Sony is seamlessly intertwined with the future of gaming. So while the competition attempts to close in, we branch out. That is the beauty of Sony Gaming: innovation beyond boundaries.</q>']],
+              ['The manifesto','<q><span class="m1">History has shown us that in order to survive, we must continue to reinvent ourselves. Evolution is hardcoded within our DNA and our products. Sony is seamlessly intertwined with the future of gaming.</span> <span class="m2">So while the competition attempts to close in, we branch out.</span> <span class="m3">That is the beauty of Sony Gaming: <mark>innovation beyond boundaries.</mark></span></q>']],
       after:[['The event: Run for your life with VR','<q>Come on and take fear to new heights! Will you survive? Take your chances with The Walking Dead: Saints &amp; Sinners VR. Rest in fear.</q> Sony sets up a VR gaming booth beside The Walking Dead maze at Universal Studios, so guests can play the soon-to-be-released <em>The Walking Dead: Saints &amp; Sinners</em> VR game before they walk into the maze.',[['previews/lg/ps-universal.jpg','Universal Studios × The Walking Dead VR','Event']]],
              ['Behind it','What started as a simple homework presentation in class led to a great friendship and the project you see today. Aimee and I both have an affinity for PlayStation.']],
       l:'',img:true,spec:true,next:['tayst','Next campaign: Tayst'],b:[
@@ -498,7 +498,7 @@
     tayst:{t:'Tayst: Genuine flavor, genuine product.',facts:[['Client','Tayst Coffee Roaster'],['Project style','OOH + Social + Partnership + Rebrand'],['Year','2024'],['Credits','Copywriter: Kelvin Attabuatsi · Creative Director: Aimee Hernandez']],
       before:[['The context','Tayst\'s mission is clear: flavor for all to enjoy… sustainably. The company prides itself on delivering rich, ethically sourced coffee.'],
               ['The thinking','A bold coffee deserves a bold rebrand campaign. Working on this one reminded me why I love advertising: the campaign changed with every meeting. At first, we focused on how people weren\'t being sustainable enough and needed to take more action in their everyday lives. Over time, we realized most people already know. Most try to do the right thing. They just need to be reminded, and guided.'],
-              ['The idea','<span class="litline">So how else would we do it than by respectfully calling them out?</span> The out-of-home ads, brought to life by Aimee Hernandez, tell people that if they have to make a choice, it should be Tayst. Every piece signs off the same way: <em>Fuel your fight.</em>']],
+              ['The idea','<q><span class="m1">So how else would we do it than by respectfully calling them out?</span></q> The out-of-home ads, brought to life by Aimee Hernandez, tell people that if they have to make a choice, it should be Tayst. Every piece signs off the same way: <em>Fuel your fight.</em>']],
       after:[['The partnerships','Exclusive partnerships with Patagonia and Ben &amp; Jerry\'s carry the message further, showing coffee lovers that Tayst is the ideal choice for drinking coffee ethically, while encouraging everyone to fuel their fight.',[['previews/lg/t-patagonia.jpg','Patagonia × Tayst','Partnership'],['previews/lg/t-bj.jpg','Ben & Jerry\'s × Tayst: "Compost Cocoa"','Partnership']]],
              ['Compost Cocoa (Ben &amp; Jerry\'s × Tayst)','<q>From the mug to the pint… chocolate and coffee are reunited once again. With a twist. A twist so bold and brazen, we paired up with Tayst. For Mother Earth and the joy of your tayst buds. The mission is clear… save her!</q>',[['previews/lg/t-pint.jpg','Compost Cocoa pint','Packaging']]]],
       l:'',img:true,spec:true,next:['playstation','Next campaign: PlayStation'],b:[
@@ -690,9 +690,9 @@
   // How I work: lives on Let's Talk (what happens after you reach out)
   const STEPS=[['Talk','A quick intro call. You tell me what you need, I ask the questions that matter.'],['Ideas','I come back with directions, not one guess. We pick together and sharpen it.'],['Make it work','Final copy, content, or the night itself, delivered and ready to use. Need a tweak later? I’m a message away.']];
   const howWork=()=>`<h2 class="how-title" id="b-how">How I work</h2><ol class="flow">${STEPS.map(([h,p])=>`<li><b>${h}</b><span>${p}</span></li>`).join('')}</ol>`;
-  const DRAFT=new URLSearchParams(location.search).get('draft')==='1'; if(DRAFT) document.body.classList.add('draft'); // proposed case study layout, waiting for Kel's yes
+  document.body.classList.add('cs'); // approved case study layout (Kel, 2026-12-28)
   function render(key){
-    const P=PAGES[key]; if(!P) return ''; const D=DRAFT&&key==='playstation';
+    const P=PAGES[key]; if(!P) return ''; const D=!!P.before;
     if(key==='fun') return renderFun();
     if(key==='talk') return renderTalk();
     if(P.custom==='services') return renderServices();
@@ -711,9 +711,9 @@
     const facts=P.facts?`<dl class="facts">${P.facts.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`:'';
     if(D){ const L=P.b.find(b=>b[4]), [ctx,idea,man]=P.before; // same words, new layout: lead picture beside the title, story in two columns, manifesto as a blue moment
       return `<button class="close" data-close aria-label="Close and go back to the nucleus">Close</button>
-      <div class="d-open"><div><h1>${P.t}</h1>${facts}</div><figure>${zoomBtn(L[4],L[1])}<figcaption>${L[2]?`<span class="kind">${L[2]}</span>`:''}${L[1]}</figcaption></figure></div>
+      <div class="d-open"><div><h1>${P.t.replace(": ",": <br>").replace("flavor, ","flavor, <br>")}</h1>${facts}</div><figure>${zoomBtn(L[4],L[1])}<figcaption>${L[2]?`<span class="kind">${L[2]}</span>`:''}${L[1]}</figcaption></figure></div>
       <div class="d-story">${story([ctx,idea])}</div>
-      <section class="d-man"><h2>${man[0]}</h2><p>${man[1]}</p></section>
+      <section class="d-man"><h2>${man[0]}</h2><div class="d-say">${man[1]}</div></section>
       <h2 class="work-title">The work</h2>${blocks}${story(P.after)}
       <p class="cap" style="margin-top:1.6rem">${P.spec===true?SPEC(P.facts[0][1]):P.spec}</p>
       <div class="end"><button class="pill" data-go="${P.next[0]}">${P.next[1]}</button></div>
@@ -782,7 +782,7 @@
     const tr=panel.querySelector('.track'); if(tr){ const cnt=panel.querySelector('.car-count'), n=tr.children.length;
       const idx=()=>{ let best=0,bd=1e9; [...tr.children].forEach((c,i)=>{ const d=Math.abs(c.offsetLeft-tr.scrollLeft); if(d<bd){bd=d;best=i;} }); return best; };
       tr.addEventListener('scroll',()=>{ cnt.textContent=(idx()+1)+' / '+n; },{passive:true});
-      panel.querySelectorAll('[data-car]').forEach(b=>b.addEventListener('click',()=>{ const i=Math.max(0,Math.min(n-1,idx()+(+b.dataset.car))); tr.scrollTo({left:tr.children[i].offsetLeft-tr.offsetLeft,behavior:reduce?'auto':'smooth'}); }));
+      panel.querySelectorAll('[data-car]').forEach(b=>b.addEventListener('click',()=>{ const i=(idx()+(+b.dataset.car)+n)%n; tr.scrollTo({left:tr.children[i].offsetLeft-tr.offsetLeft,behavior:reduce?'auto':'smooth'}); }));
       tr.addEventListener('keydown',e=>{ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){ e.preventDefault(); panel.querySelector(`[data-car="${e.key==='ArrowRight'?1:-1}"]`).click(); } });
     }
   }
@@ -888,6 +888,16 @@
     bar.innerHTML='Sketch only, compare: '+[['A','Straight to the page'],['B','Peek on hover, click goes in'],['C','Click shows options (now)']].map(([k,l])=>{const u=new URL(location.href); u.searchParams.set('nav',k); u.searchParams.delete('p'); u.hash=''; return `<a href="${u.pathname+u.search}" aria-current="${k===NAV}">${k}. ${l}</a>`;}).join('');
     document.body.appendChild(bar);
   }
+  // The navy moment plays once when it comes into view: light passes through the words, the pop line steps forward, the tagline gets highlighted
+  function playMoment(){ const q=panel.querySelector('.d-man q'); if(!q||q.dataset.on) return; q.dataset.on=1;
+    const [m1,m2,m3]=['.m1','.m2','.m3'].map(x=>q.querySelector(x));
+    const wait=ms=>new Promise(r=>setTimeout(r,ms)), seen=el=>new Promise(r=>{ const o=new IntersectionObserver(e=>{ if(e.some(x=>x.isIntersecting)){ o.disconnect(); r(); } },{root:panel,threshold:.55}); o.observe(el); });
+    const words=el=>{ const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT), ts=[]; while(w.nextNode()) ts.push(w.currentNode); ts.forEach(t=>{ const f=document.createDocumentFragment(); t.data.split(/(\s+)/).forEach(x=>{ if(!x.trim()){ f.append(x); return; } const s=document.createElement('span'); s.className='w'; s.textContent=x; f.append(s); }); t.replaceWith(f); }); return [...el.querySelectorAll('.w')]; };
+    if(reduce){ q.classList.add('done'); return; }
+    const sweep=async el=>{ for(const w of words(el)){ w.classList.add('on'); await wait(62); } };
+    const parts=[m1,m2,m3].filter(Boolean); q.classList.add('play');
+    (async()=>{ await seen(m1); await wait(250); await sweep(m1); if(!m2) return; await seen(m2); await wait(200); m2.classList.add('pop'); await wait(1150); await seen(m3); await sweep(m3); await wait(150); m3.querySelector('mark').classList.add('hit'); })(); }
+  new MutationObserver(playMoment).observe(panel,{childList:true});
   // Arriving on a shared link (?p=tayst) opens that topic straight away
   (function(){const p=new URLSearchParams(location.search).get('p'); if(p) openTopic(p+(location.hash||''),true);})();
 
@@ -934,7 +944,7 @@
     let c=Math.max(0,Math.min(C.length-1,+(q.get('color')??27)||0)), g=Math.max(1,Math.min(5,+q.get('sig')||5));
     const TALK=[], ON=['Light blue','Black','White outline','Mint','Yellow']; let o=Math.max(1,Math.min(5,+q.get('on')||3)); let k=Math.max(1,Math.min(2,+q.get('talk')||2));
     const SHOW=[27];
-    note.innerHTML='<div class="row"><span>Background:</span>'+SHOW.map(i=>`<button data-c="${i}"><span class="sw" data-c="${i}"></span>${i===27?'Solid blue (your pick)':C[i].replace(' solid','')}</button>`).join('')+'</div><div class="row">'+TALK.map((n,i)=>`<button data-t="${i+1}">${n}</button>`).join('')+'<span>PlayStation page:</span><a href="?p=playstation">Today</a><a href="?p=playstation&draft=1">Proposed</a></div>';
+    note.innerHTML='<div class="row"><span>Background:</span>'+SHOW.map(i=>`<button data-c="${i}"><span class="sw" data-c="${i}"></span>${i===27?'Solid blue (your pick)':C[i].replace(' solid','')}</button>`).join('')+'</div><div class="row">'+TALK.map((n,i)=>`<button data-t="${i+1}">${n}</button>`).join('')+'</div>';
     const set=()=>{ const dark=!LIGHT.includes(c); B.dataset.c=c; B.dataset.sig=g; B.dataset.t=k; B.dataset.o=o; B.classList.toggle('solid',c>0); B.classList.toggle('flat',c>12); B.classList.toggle('fade',c>32); B.classList.toggle('dark',dark);
       note.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c?+b.dataset.c===c:b.dataset.o?+b.dataset.o===o:+b.dataset.t===k)); note.querySelectorAll('[data-t],.tl').forEach(b=>b.hidden=!dark); };
     note.addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; if(b.dataset.c) c=+b.dataset.c; else if(b.dataset.o) o=+b.dataset.o; else k=+b.dataset.t; set();

@@ -107,7 +107,7 @@ MCP connectors link Claude to outside services (calendars, hosts, design tools).
 
 **Search wording** (hidden page titles and descriptions)
 - Primary: **Content Creator**. Secondary: **Copywriter**. The visible title stays "Multicreative Artist".
-- Page title pattern: `Kel | Multicreative Artist · Content Creator & Copywriter`
+- Name in page titles: `Kelvin “Kel” Attabuatsi | …` (Kel, 2026-12-28). The words after it are being picked in Section 13; until then `Content Creator & Copywriter`.
 
 **Approved bio:** About uses **Kel's original write-up** (Kel, 2026-12-23; text in BLUEPRINT.md Section 11, round 3). The Section 1 "Version B" bio stays on file.
 
@@ -155,10 +155,10 @@ MCP connectors link Claude to outside services (calendars, hosts, design tools).
 - **No placeholder text in the final build** ("Proof to add" boxes are hidden, not shown).
 
 ## 3f. Mobile & Accessibility Rules 🔒 (Section 12, locked 2026-12-24)
-- **WCAG 2.1 AA** on every page. All text ≥4.5:1 contrast (small grey text included); re-check any new color.
+- **WCAG 2.1 AA** on every page (one known exception: looping videos, below). All text ≥4.5:1 contrast (small grey text included); re-check any new color.
 - **Keyboard:** everything works with Tab / Enter / Esc / arrows; visible focus outline; opening a page focuses its title; closing returns focus to what opened it; expanded pictures keep focus inside until closed.
 - **Screen readers:** one h1 per page (Home's is hidden); every image has alt text; every button and field has a name; errors are announced.
-- **Motion:** reduce motion stills all decorative motion and starts looping videos paused; every looping video has a Pause button. Background drift stays (Kel).
+- **Motion:** reduce motion stills all decorative motion and keeps looping videos still. **No Pause button on looping videos** (Kel, 2026-12-28; a known exception to WCAG 2.2.2); the expanded view keeps full video controls. Background drift stays (Kel).
 - **Phones:** no sideways scroll from 320 px up; buttons, tabs and chips ≥44 px tall; Back/Close live in one sticky top bar.
 - **Before launch:** real VoiceOver test on an iPhone (Register).
 

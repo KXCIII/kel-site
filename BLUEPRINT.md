@@ -23,7 +23,7 @@ Status: ⬜ Not started · 🟡 In progress · 🔒 Locked
 | 10 | **Functionality**: booking, inquiry form, filters, embeds, analytics | 🔒 Locked | 90% | — (email, phone, Calendly setup, form service on the Register) |
 | 11 | **Copy**: the words on every page | 🔒 Locked | 92% | — (proof pieces, The Fun soft line on the Register) |
 | 12 | **Mobile & Accessibility** | 🔒 Locked | 90% | — (VoiceOver test on the Register) |
-| 13 | **SEO & Social Sharing** | 🟡 In progress | ~75% | Kel's picks: name, card, search text |
+| 13 | **SEO & Social Sharing** | 🟡 In progress | ~82% | Kel's picks: search words, card, headline font OK |
 | 14 | **Tech, Hosting & Domain** | 🟡 | ~70% | Confirm host |
 | 15 | **Updates & Maintenance** | 🟡 | ~75% | Confirm workflow |
 | 16 | **Launch Plan & Success Measures** | ⬜ | — | Everything above |
@@ -1349,9 +1349,19 @@ _Claude's picks: name **A**, `Kelvin “Kel” Attabuatsi | Content Creator & Co
 **For Section 14 (build):** each page needs its own real address (`/services`, `/campaigns/playstation`), not the sketch's `?p=` links, so Google and link previews can read each page separately.
 **Font bug found and fixed:** Fontshare drops Clash Display when fonts are requested together, so headlines sometimes showed in a plain fallback font, including in some 2026-12-24 checks. Sketches now request each font separately. The real site hosts its own fonts, so this can't happen there. _Kel to glance at the headlines in the real font._
 
+### 🟡 Round 2 (2026-12-28)
+- **Name in search (Kel): `Kelvin “Kel” Attabuatsi`.** Replaces "Kel" in the Section 1 title pattern (Change Log).
+- **Google Business Profile:** look into it at go-live (Kel).
+- **Share card:** Kel leans **C** (name + headshot) and also likes **B** (tagline). Added **D**, which joins them (tagline + headshot). B can stand in until the photo is ready.
+- **Another word for "content creator":** Kel enjoys coming up with ideas for a business, not just content. Options mocked up: A Content Creator & Copywriter · **B Copywriter & Creative Strategist** (Claude's pick) · C Copywriter & Idea Person ("idea person" is already Kel's own bio wording). _Changing it touches the locked Section 1 search wording, so it waits for Kel's pick; the other pages' search text follows._
+- **Headline font:** side-by-side of Clash Display and the plain backup added to the mockup so Kel can see what the bug changed. _Awaiting Kel's OK on the real font._
+- **Pause/Play button removed from The Fun (Kel).** The Dove animation loops on its own. Trade-off: this steps back from one WCAG AA rule (2.2.2: motion longer than 5 seconds needs a way to pause it). What still covers it: reduce motion keeps it still, and the expanded view has full video controls.
+
 ---
 
 ## Change Log
+- 2026-12-28: **Section 12 (changed on purpose, Kel):** the Pause/Play button on looping videos is removed. Known exception to WCAG 2.2.2; reduce motion and the expanded view's controls remain.
+- 2026-12-28: **Section 1 (changed on purpose, Kel):** search titles use "Kelvin “Kel” Attabuatsi" instead of "Kel".
 - 2026-12-24: **Section 12 Mobile & Accessibility locked** (both ≥90%). Audit fixes applied; Back/Close moved into one sticky top bar.
 - 2026-12-24: **Section 11 Copy locked** (Kel and Claude ≥90%). Kel's read-through passed; Brand Voice check applied; serial comma and "click" wording adopted site-wide.
 - 2026-12-24: **Section 5 (unlocked on purpose, Kel):** topic pages open in a wider card (up to 1160 px, was 820 px) and carousels show one whole piece at a time. Why: the work felt cut off. Full-page option C kept for later.

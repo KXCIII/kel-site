@@ -1671,9 +1671,11 @@ _Open for Kel: 1, 2, 3, or a mix._
 - **Background: Ocean, a little lighter:** gradient `#0A5468 → #0C7486 → #14807E`, white text (lowest calculated contrast on the gradient 4.75:1; do not go lighter at the corner).
 - **Signature: Mr De Haviland.**
 - **Let's Talk: not pink.** White or another contrasting color. Options in the sketch: yellow `#FFDA3D` (default, Claude's pick), white, lime. With white, the open node turns yellow so the two never look alike. Kel to pick.
+- **Reopened the same day: solid colors.** Kel asked to see flat backgrounds too, sage green included. Twelve added to the sketch and board: Sage `#A9BAA1`, Deep sage `#566C59`, Forest `#1F4A38`, Ocean `#0C7486`, Navy `#15294D`, Sky `#B4D2EA`, Plum `#5E2453`, Violet `#5B34D2`, Lilac `#CEC2EE`, Charcoal `#2B2D33`, Sand `#E2D7C3`, Rose `#EDC8CF`. Calculated text contrast is 5.4:1 or better on all twelve. Light ones use dark text and a dark Let's Talk; dark ones use white text and yellow. The Ocean gradient stays Kel's pick until Kel changes it.
 - These replace violet and frosted glass (Section 7). Section 7 gets rewritten once the button color is picked.
 
 ## Change Log
+- 2026-12-28: Final Design round 10: twelve solid background colors added at Kel's request, including two sage greens. Background color open again until Kel picks.
 - 2026-12-28: Final Design round 10: Kel picked a lighter Ocean gradient and the Mr De Haviland signature. The Let's Talk button color is being chosen (no pink).
 - 2026-12-28: Final Design round 10, more options: three signatures Kel picked, eight more gradients, and a color board.
 - 2026-12-28: Final Design round 10: Kel rejected round 9 and went back to the original nucleus layout, with six updates (signature, half-body photo, no header button, clear current node, trimmed bio line, gradient color options).

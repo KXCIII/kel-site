@@ -61,10 +61,25 @@ body.v9{--talk:#5B34F2;--talk-ink:#fff;--on:#14151A;--on-ink:#fff;--type:var(--p
 .v9.dark :is(header,.center,.node,footer) :focus-visible,.v9.dark .center:focus-visible{outline-color:#fff}
 .v9.solid .web.docked .center small{background:#fff;color:#14151A}
 
-/* Let's Talk color options on Ocean (sketch only). White needs its own "you are here" color, so the two never look alike */
-.v9[data-c="2"][data-t="2"]{--talk:#fff}
-.v9[data-c="2"][data-t="2"]{--on:#FFDA3D}
-.v9[data-c="2"][data-t="3"]{--talk:#CFF56A}
+/* flat colors */
+.v9[data-c="13"],.sw[data-c="13"]{--g:linear-gradient(#A9BAA1,#A9BAA1);--ground:#A9BAA1;--talk:#1E4636}
+.v9[data-c="14"],.sw[data-c="14"]{--g:linear-gradient(#566C59,#566C59);--ground:#566C59;--talk:#FFDA3D}
+.v9[data-c="15"],.sw[data-c="15"]{--g:linear-gradient(#1F4A38,#1F4A38);--ground:#1F4A38;--talk:#FFDA3D}
+.v9[data-c="16"],.sw[data-c="16"]{--g:linear-gradient(#0C7486,#0C7486);--ground:#0C7486;--talk:#FFDA3D}
+.v9[data-c="17"],.sw[data-c="17"]{--g:linear-gradient(#15294D,#15294D);--ground:#15294D;--talk:#FFDA3D}
+.v9[data-c="18"],.sw[data-c="18"]{--g:linear-gradient(#B4D2EA,#B4D2EA);--ground:#B4D2EA;--talk:#123A6B}
+.v9[data-c="19"],.sw[data-c="19"]{--g:linear-gradient(#5E2453,#5E2453);--ground:#5E2453;--talk:#FFDA3D}
+.v9[data-c="20"],.sw[data-c="20"]{--g:linear-gradient(#5B34D2,#5B34D2);--ground:#5B34D2;--talk:#FFDA3D}
+.v9[data-c="21"],.sw[data-c="21"]{--g:linear-gradient(#CEC2EE,#CEC2EE);--ground:#CEC2EE;--talk:#4B22E0}
+.v9[data-c="22"],.sw[data-c="22"]{--g:linear-gradient(#2B2D33,#2B2D33);--ground:#2B2D33;--talk:#FFDA3D}
+.v9[data-c="23"],.sw[data-c="23"]{--g:linear-gradient(#E2D7C3,#E2D7C3);--ground:#E2D7C3;--talk:#1E4636}
+.v9[data-c="24"],.sw[data-c="24"]{--g:linear-gradient(#EDC8CF,#EDC8CF);--ground:#EDC8CF;--talk:#861748}
+.v9.flat .web::after{display:none}
+.v9.pal.flat:not(.dark) .node:not(.action):not(.current)>button{background:#fff;border-color:#fff}
+
+/* Let's Talk color options on dark backgrounds (sketch only). White needs its own "you are here" color, so the two never look alike */
+.v9.dark[data-t="2"]{--talk:#fff;--on:#FFDA3D}
+.v9.dark[data-t="3"]{--talk:#CFF56A}
 
 @media (max-width:700px){
  .v9 .photo{width:min(168px,23vh);height:min(212px,29vh);font-size:.85rem}

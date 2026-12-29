@@ -113,7 +113,14 @@ body.v9{--talk:#5B34F2;--talk-ink:#fff;--on:#14151A;--on-ink:#fff;--type:var(--p
 .v9[data-c="34"],.sw[data-c="34"]{--g:linear-gradient(180deg,#1F5FBF 30%,#FFFFFF);--ground:#1F5FBF;--talk:#FFC93C;--talk-ink:#14151A}
 .v9.fade .center,.v9.fade footer{--type:#14151A;--sub:#14151A}
 .v9.fade .center{color:#14151A}
-.v9.pal.fade .node:not(.action):not(.current)>button{background:#123A80;border-color:rgba(255,255,255,.7);color:#fff}
-.v9.pal.fade .node:not(.action):not(.current)>button:hover{background:#0D2C63}
-.v9.pal.fade .node.action>button{border:2px solid #123A80}
 .v9.fade :is(.center,footer) :focus-visible,.v9.fade .center:focus-visible{outline-color:#14151A!important}
+
+/* Glass nodes (Kel, 2026-12-28): see-through, frosted, a bright top edge, dark labels that read on the blue and the light part */
+.v9.pal.fade .node>button{color:#14151A;border:1px solid rgba(255,255,255,.75);background:linear-gradient(160deg,rgba(255,255,255,.42),rgba(255,255,255,.23));
+  -webkit-backdrop-filter:blur(10px) saturate(150%);backdrop-filter:blur(10px) saturate(150%);box-shadow:inset 0 1px 0 rgba(255,255,255,.85),inset 0 -8px 14px -10px rgba(255,255,255,.55),0 12px 24px -14px rgba(10,30,80,.55)}
+.v9.pal.fade .node:not(.action):not(.current)>button:hover{background:linear-gradient(160deg,rgba(255,255,255,.66),rgba(255,255,255,.46))}
+.v9.pal.fade .node.action>button{background:linear-gradient(160deg,rgba(255,217,102,.97),rgba(255,201,60,.88))}
+.v9.pal.fade .node.action>button:hover{background:linear-gradient(160deg,rgba(255,222,120,1),rgba(255,201,60,.9))}
+.v9.pal.fade[data-t="2"] .node.action>button{background:linear-gradient(160deg,rgba(255,255,255,.42),rgba(255,255,255,.23))}
+.v9.pal.fade .node.current>button{background:rgba(255,255,255,.94);box-shadow:0 0 0 4px rgba(255,255,255,.35)}
+.v9.pal.fade .node.action.current>button{background:rgba(255,205,70,.96)}

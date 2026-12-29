@@ -1646,7 +1646,7 @@ _Open for Kel: 1, 2, 3, or a mix._
 - **Checked:** 1440, 1280 x 680, 768, 375, and 320 wide; no sideways scroll at 768, 375, or 320; menu click and "See campaigns" click work. Not checked yet: keyboard, reduce motion, a real phone.
 - **For Kel:** the tagline "Left brain. Right brain. Both on your side." is on The Individual's stop on Home. Kel took it off the About page on 2026-12-24, so it needs a yes or a no here.
 - **Next:** Kel's photo goes in front of the giant name; then the inside pages in this look, Campaigns first.
-- **Two openings to compare** (Kel asked to see the line as the Home page too): `home-light.html` opens on the giant Kel; `home-light.html?open=line` opens on "Who says you can't do it all?" with the menu under it, then goes straight to Services. Everything after is the same. Kel to pick.
+- **Two openings to compare** (Kel asked to see the line as the Home page too): `home-light.html` opens on the giant Kel; `home-light.html?open=line` opens on "Who says you can't do it all?" with the menu under it, then goes straight to Services. Everything after is the same. Kel to pick. Both in one click-through page: `sketches/home-compare.html`.
 
 ## Change Log
 - 2026-12-28: Final Design round 9: mix of options 1 and 2 with a round window light and work previews on scroll. Home becomes a scrolling page, and work previews return to Home (both reopened by Kel's feedback).

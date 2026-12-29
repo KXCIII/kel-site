@@ -1556,11 +1556,37 @@ _Links only: other people's screenshots stay out of this public repo._
   - **When:** after the headshot exists and a direction is picked, so credits aren't wasted.
 - **Mobbin** (in Claude's directory): searches real app and website designs. Useful now.
 
-_Open for Kel: which of these sites hit · connect Mobbin? · OK with Higgsfield after the headshot?_
+_Kel: don't get stuck on the split screen; more sites and deeper research first._
+
+### 🟡 Round 4 (2026-12-28): deep research
+About 35 sites opened live across rounds 2–4 (Awwwards winners, Siteinspire, copywriter roundups). Judged on: is it led by a person · can it hold many talents · do words lead · is real work visible · is booking obvious.
+
+**Closest to Kel's idea**
+| # | Site | Why it fits | What we could take | What we'd skip |
+|---|---|---|---|---|
+| 1 | **kirahug.com** (copywriter) | The person is the design: on a set, in character, with props | Kel on a set, props that mean something | Its small menu and dated type |
+| 2 | **two26.studio** | Giant funny headline, two solid colors, tilted labels, "Let's Talk" always in view | Headline energy, stickers, tiny palette | The illustrations: that's their signature |
+| 3 | **caffe.design** | A room you explore; each object opens something | Objects as the menu | Slow 3D loading |
+| 4 | **sowhatif.co.uk** (copywriter) | One joke sells the skill in 3 seconds | Let a line of Kel's carry a screen | Quiet, bookish look |
+| 5 | **phantom.land** | A curved wall of full-color work | Campaigns and The Fun as a wall | Too busy for Home |
+| 6 | **wodniack.dev** | One color and huge type, impossible to forget | Commit to a color | Built for developers, not small businesses |
+
+**What the research says:** most copywriter sites are plain templates, so a bold one stands out right away. The best ones are led by a person, not a layout.
+
+**Directions this opens**
+- **A. On set** _(Claude's pick)_: Kel in the middle, with props around that are the menu: mic → Hosting, notebook → Copywriting, billboard → Campaigns, sauce packet → The Fun, phone → Let's Talk. It keeps the original nucleus idea (Kel at the center, everything around) and finally gives it a real look. _Needs a planned photo; can be shot this week with the headshot._
+- **B. Words do the work:** one giant line on one solid color, tilted labels, work underneath.
+- **C. In front of the name:** Kel's cut-out over a huge "KEL" on solid color (Vonder, Daddy Yankee).
+- **D. The wall:** full-color work you move through, Kel among it.
+
+**Higgsfield cost, checked again:** its free plan includes no monthly credits, so in practice it's paid.
+
+_Open for Kel: which 1–2 directions to design._
 
 ---
 
 ## Change Log
+- 2026-12-28: Final Design round 4: about 35 sites studied; split screen no longer assumed; four directions proposed.
 - 2026-12-28: Final Design round 3: six more reference sites; Higgsfield and Mobbin reviewed. Nothing connected or bought.
 - 2026-12-28: Final Design round 2: Kel found the looks too plain. Three new Home directions built from studying real sites.
 - 2026-12-28: Final Design stage added before the build (Kel: the sketch is raw, not final). Three looks ready to compare.

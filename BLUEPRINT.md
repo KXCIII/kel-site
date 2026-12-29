@@ -25,8 +25,8 @@ Status: ⬜ Not started · 🟡 In progress · 🔒 Locked
 | 12 | **Mobile & Accessibility** | 🔒 Locked | 90% | — (VoiceOver test on the Register) |
 | 13 | **SEO & Social Sharing** | 🔒 Locked | 90% | — (Google Business Profile, headshot for the card on the Register) |
 | 14 | **Tech, Hosting & Domain** | 🔒 Locked | 92% | — (domain purchase, Node.js, form service, go-live on the Register) |
-| 15 | **Updates & Maintenance** | 🟡 In progress | ~90% | Kel's pick on editing small text |
-| 16 | **Launch Plan & Success Measures** | ⬜ | — | Everything above |
+| 15 | **Updates & Maintenance** | 🔒 Locked | 92% | — (overseer and editing guide on the Register) |
+| 16 | **Launch Plan & Success Measures** | 🟡 In progress | ~75% | Round 1 answers |
 
 ---
 
@@ -36,14 +36,14 @@ _Everything still to review, finish, or revisit, sorted by section. Checked at t
 
 | Section | Item | Type | When |
 |---|---|---|---|
-| **1. Brand** | Final tagline pick (front-runners: _"Jack of all trades. 'Master' of some."_ / _"Left brain. Right brain. Both on your side."_) | To complete | Section 11 |
+| **1. Brand** | ~~Final tagline pick (front-runners: _"Jack of all trades. 'Master' of some."_ / _"Left brain. Right brain. Both on your side."_)~~ ✅ S11: Left brain. Right brain. Both on your side. | Done | Section 11 |
 | **3. Content** | Boiler Room timestamps (mostly Kel's intros). Kel checks, Claude confirms up close | To complete | End of session |
 | | ~~Old-site pass~~ ✅ done 2026-12-19. The Fun tiles were empty; more quick spec ideas still incoming from Kel → **The Fun** | Incoming from Kel | When ready |
 | | ✅ Old case-study writings found (PlayStation 2023, Tayst 2024) → go inside the case studies. Copy-edit them | To complete | Section 11 |
 | | "Leaving An Impression" (comments piece): out for now, may return later | Parked | Later |
 | | **New photo** of Kel (to be taken; shot list in Section 8) → `assets/brand/` _(signature dropped 2026-12-19)_ | Incoming from Kel | Before build |
 | | "Creativity is intelligence having fun" quote: use (credited) or not, depending on the design | To decide | Section 11 |
-| | About page writing: the multicreativity angle, _"Who says you can't do it all?"_ | To complete | Section 11 |
+| | ~~About page writing: the multicreativity angle, _"Who says you can't do it all?"_~~ ✅ S11: Kel's original write-up | Done | Section 11 |
 | | Local spec pieces (Kel's outreach agent) | Incoming | When ready |
 | | Voiceover demos | Incoming | When ready |
 | | Content creation deep-dive (option C) | To review | Later |
@@ -62,12 +62,12 @@ _Everything still to review, finish, or revisit, sorted by section. Checked at t
 | **7. Color** | ~~Kel's portfolio research~~ ✅ 6 sites reviewed 2026-12-19 (digest in Section 7) | Done | — |
 | **Before 5** | ~~Brief Q2 & Q5 answered~~ ✅ 2026-12-19. Confirm the interpretation | To confirm | Before Section 5 |
 | **5. Interface** | What goes into each Home section (content outline), first task of Section 5 | ✅ Drafted | Section 5 |
-| | Captions for every campaign visual (what it is + where it runs), like the old site | To complete | Section 11 |
+| | ~~Captions for every campaign visual (what it is + where it runs), like the old site~~ ✅ S11, with work-type labels | Done | Section 11 |
 | | Real-device test of the floating nucleus (smoothness, touch, screen reader) | To complete | Build |
-| | Look of the phone booking bar | To complete | Section 5 |
-| **9. Motion** | How the Home hub sections "reveal" the work · 3D piece (Meshy) yes/no | To decide | Section 9 |
+| | ~~Look of the phone booking bar~~ ✅ retired 2026-12-20 | Done | Section 5 |
+| **9. Motion** | ~~How the Home hub sections "reveal" the work · 3D piece (Meshy) yes/no~~ ✅ S9: no 3D at launch | Done | Section 9 |
 | **11. Copy** | ~~Review the case-study write-ups~~ ✅ approved 2026-12-19 (edits, added lines, "VR"). Final voice pass only | To complete | Section 11 |
-| | Services wording: each service's what / who / what you get, and the three How-I-work steps (drafts in the sketch) | To complete | Section 11 |
+| | ~~Services wording: each service's what / who / what you get, and the three How-I-work steps (drafts in the sketch)~~ ✅ S11, rounds 6–12 | Done | Section 11 |
 | | Proof for Content Creation and Writing: add one real piece each when ready (ideas in Section 11, round 11) | When ready | Content |
 | | **Donut shop (friend), January 2027:** real content work, so it's NOT labeled spec. Ask the owner's OK to show it, ask for a testimonial, and save before/after numbers if any (Section 2 targets) | January | Content |
 | | **Intro video on Kel's own channel:** Kel on camera, introducing himself and explaining what he does. Could also become About/Services proof (that would add "on camera" to Content Creation) | When ready | Content |
@@ -77,12 +77,13 @@ _Everything still to review, finish, or revisit, sorted by section. Checked at t
 | | Google Business Profile: set up at go-live (Kel's account; hide home address, list service areas) | Go-live | Section 13 / 16 |
 | | Link preview card D: add the new headshot (card B stands in until then) | When the photo is in | Section 13 |
 | | Revisit The Fun soft line (kept "Got a wild idea? Let's talk." for now; D-style rewordings on file in round 7) · languages line cut for now (wording on file in round 6) | Revisit later | Section 11 / polish |
-| | Prices on Services: "starting at" or "let's talk" (still open from Section 4) | To decide | Section 10/11 |
-| **10. Functionality** | Calendly connector? · Fiverr link? · tap-to-call? · inquiry form fields | To decide | Section 10 |
-| **11. Copy** | Page names & button words (currently placeholders) · install Brand Voice | To complete | Section 11 |
-| **13. SEO** | Install SearchFit SEO · local SEO for Orange County | To complete | Section 13 |
+| | ~~Prices on Services: "starting at" or "let's talk" (still open from Section 4)~~ ✅ S10: Let's talk | Done | Section 10/11 |
+| **10. Functionality** | ~~Calendly connector? · Fiverr link? · tap-to-call? · inquiry form fields~~ ✅ S10 | Done | Section 10 |
+| **11. Copy** | ~~Page names & button words (currently placeholders) · install Brand Voice~~ ✅ S11 | Done | Section 11 |
+| **13. SEO** | ~~Install SearchFit SEO · local SEO for Orange County~~ ✅ S13 locked without the plugin; optional later | Done | Section 13 |
 | **Build start** | Install Superpowers, context7, Security Guidance · start the weekly plugin check · ~~set up git + GitHub~~ ✅ 2026-12-23 (private repo `KXCIII/kel-site`); keep a commit at every milestone | To complete | Build start |
 | **14. Tech** | Install Node.js on Kel's Mac (Astro needs it; not installed as of 2026-12-28). Ask Kel first | To do | Build start |
+| **15. Updates** | One-page guide with pictures: how Kel edits small text on GitHub in an emergency | To do | After launch |
 | **15. Updates** | Set up the overseer: weekly quick check + monthly report (Section 15, round 2) | To do | After launch |
 | **14. Domain** | Buy kelatta.com (Kel does this; unregistered as of 2026-12-28, re-check first), then forward the full-name .com to it | To do | Go-live |
 | **14. Hosting** | Go-live decision (Cloudflare Pages / Netlify). ON HOLD | To review | Completion review |
@@ -1398,13 +1399,13 @@ _Answered in round 2._
 
 ---
 
-## Section 15: Updates & Maintenance 🟡 _(started 2026-12-28)_
+## Section 15: Updates & Maintenance 🔒 _(locked 2026-12-28, both ≥90%)_
 
 What it covers: how new work gets onto the site, who checks it, and how the site stays healthy.
 
 **Already decided** (carried in): Kel sends the work, Claude adds it · every change saved to GitHub · weekly plugin check starts at build, report only (CLAUDE.md §2b) · goal of new work monthly and a testimonial from every project (S2).
 
-### 🟡 Round 1 (2026-12-28): proposal
+### ✅ Round 1 (2026-12-28): proposal, agreed
 **Adding new work**
 1. Kel sends the files plus a few facts: what it is, client or spec, year, who else worked on it, and Kel's own words about it.
 2. Claude adds it in the site's format, copy-edits only, and flags any line it wrote.
@@ -1423,7 +1424,7 @@ What it covers: how new work gets onto the site, who checks it, and how the site
 
 _Answered in round 2._
 
-### 🟡 Round 2 (2026-12-28)
+### ✅ Round 2 (2026-12-28)
 **Who decides what, once the site is live (Kel):** minor fixes happen right away, and Kel gets a before/after picture. Anything bigger is reviewed together first.
 | Fix now, then show Kel | Review together first |
 |---|---|
@@ -1441,11 +1442,44 @@ _If it's unclear which side something falls on, it goes to Kel._
 - It follows the table above. It never touches accounts, money, or visitors' messages.
 - Start with reports plus minor fixes; give it more room once Kel trusts it.
 
-_Open for Kel: does Kel want to edit small text on GitHub (Claude's suggestion: send changes to Claude, keep a one-page guide as a backup)?_
+**Small edits (Kel):** Kel sends them to Claude when Kel spots them. Claude writes a one-page GitHub guide as an emergency backup.
+
+---
+
+## Section 16: Launch Plan & Success Measures 🟡 _(started 2026-12-28)_
+
+What it covers: the order of everything from here to launch, who does what, and how we know it's working. **Planning only; going live still needs Kel's separate yes** (CLAUDE.md §2c).
+
+### 🟡 Round 1 (2026-12-28): proposal
+**The path**
+| Stage | Kel | Claude |
+|---|---|---|
+| **1. Before the build** | Headshot · business email and phone choice · Calendly account with one 20-minute call | Build plan for Kel to approve |
+| **2. Build** | Look at each page as it's finished | Build it, page by page, tested on phone and desktop |
+| **3. Final review** | Thumb test with someone new · VoiceOver listen · last look at color and motion | Full checklist · fresh reviewer · report, then **stop** |
+| **4. Go-live, only on Kel's yes** | Buy kelatta.com · create the Cloudflare and form accounts | Walk Kel through each step · connect everything · test a real booking and inquiry |
+| **5. Launch week** | Share it · Google Business Profile | Watch for problems · Google Search Console setup with Kel |
+| **After** | Send new work | Overseer: weekly check, monthly report |
+
+**Two-step launch:** first a quiet week with a few trusted people clicking around, then the public share.
+
+**What counts as success** (from Section 2, first 6 months)
+| Measure | Target | Where the number comes from |
+|---|---|---|
+| Clients | 2–3 small businesses | Kel |
+| Calls + inquiries | About 4 a month | Calendly and the inquiry inbox, counted by Kel |
+| Testimonials | One from every project | Kel |
+| New work on the site | Monthly | The site |
+| Visits, and what brought people | No target yet; the first 2 months set the starting point | Cloudflare Web Analytics, Google Search Console |
+
+_Cloudflare's counter shows page visits, not button clicks, so calls and inquiries are counted where they arrive._
+
+_Open for Kel: rough launch timing · who sees it first · where to share it._
 
 ---
 
 ## Change Log
+- 2026-12-28: 🔒 **Section 15 Updates & Maintenance locked** (both ≥90%). Section 16 opened. Settled items ticked off the Register.
 - 2026-12-28: 🔒 **Section 14 Tech, Hosting & Domain locked** (both ≥90%): Astro, Cloudflare Pages, kelatta.com. Nothing bought or connected. Section 15 opened.
 - 2026-12-28: 🔒 **Section 13 SEO & Social Sharing locked** (both ≥90%). Section 14 opened.
 - 2026-12-28: **Section 6 (changed on purpose, Kel):** headline font is Arimo Bold instead of Clash Display. Kel preferred the plain look the font bug had been showing.

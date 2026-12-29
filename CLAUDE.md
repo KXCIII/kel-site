@@ -253,6 +253,13 @@ MCP connectors link Claude to outside services (calendars, hosts, design tools).
 20. **Domain: kelatta.com**, with Kel's full-name .com forwarding to it. Kel buys it at go-live.
 21. **Node.js** is needed on Kel's Mac for the build. Ask before installing.
 
+### Update rules 🔒 (Section 15, locked 2026-12-28; apply once the site is live)
+22. **Minor fixes:** do them, then show Kel a before/after picture. Minor = typos, broken links or media, spacing that breaks on a screen, alt text, safe tool updates that pass every check.
+23. **Everything else is reviewed with Kel first:** voice lines, pages, work, services, design, prices, contact details, credits, accounts, money. When unsure, ask.
+24. **New work:** Kel sends files + facts + own words → Claude adds and copy-edits → private preview → Kel's yes → live.
+25. **Overseer** (after launch): weekly quick check, monthly report. Never touches accounts, money, or visitors' messages.
+26. **If something breaks,** go back to the last good version on GitHub first, then fix.
+
 ## 6. Review Checklist (run on every update)
 
 - [ ] Matches the locked decisions in BLUEPRINT.md

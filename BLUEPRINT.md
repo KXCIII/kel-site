@@ -1520,11 +1520,27 @@ _The donut shop work joins the site once it's done and the owner says yes; the l
 
 **In all three:** case studies open with the hero picture · context and idea sit side by side · bigger headlines · lighter header and footer · phones get their own spacing. B adds "Brand work shown is spec" to the footer.
 
-_Open for Kel: which look, or a mix._
+_Set aside in round 2: still too plain (Kel)._
+
+### 🟡 Round 2 (2026-12-28): new directions from real sites
+**Kel:** wants a real interface design, not polish on the sketch. The current look is "too plain and naked".
+**What the strong sites share** (studied live): one bold idea fills the screen (a face, giant type, or full-color work). Ours was small pale pills on white. Our own rules caused some of it: white base, no pictures in the nodes, one accent only.
+
+| Direction (`sketches/design-directions.html?d=1|2|3`) | Idea | Borrowed from (feel only) |
+|---|---|---|
+| **1. Split brain** _(Claude's pick)_ | Kel's tagline becomes the page: graph paper on the left, color and work on the right, Kel's cut-out in the middle. Each side grows on hover. Left = Services, Let's Talk; right = Campaigns, The Fun | adhamdannaway.com (split portrait), noahcousineau.com and kristinamenissov.com (cut-outs, collage) |
+| **2. Glass worlds** | The nucleus, with glossy glass balls full of Kel's work | angelo.so (Kel's own reference) |
+| **3. Full screen** | Giant page names over full-screen work that changes on hover | kristinamenissov.com, oveay.com |
+
+**Would reopen on purpose if picked:** 1 and 3 replace the nucleus shape on Home (S5) and add color beyond violet (S7) · 2 brings pictures into the nodes (S7/S8).
+_These are Home only. The inner pages get designed to match the pick. Watch-outs: 1 echoes a well-known split-face site, so ours must stay clearly its own (paper vs. collage, Kel's tagline); movie-star art gets big in 3._
+
+_Open for Kel: 1, 2, 3, or a mix._
 
 ---
 
 ## Change Log
+- 2026-12-28: Final Design round 2: Kel found the looks too plain. Three new Home directions built from studying real sites.
 - 2026-12-28: Final Design stage added before the build (Kel: the sketch is raw, not final). Three looks ready to compare.
 - 2026-12-28: Build plan written (`BUILD-PLAN.md`), waiting for Kel's approval. Gap found: no privacy page; added to the plan for Kel's OK.
 - 2026-12-28: 🔒 **Section 16 Launch Plan & Success Measures locked** (both ≥90%). **All 16 sections are locked: the blueprint is complete.** Next: the build plan, for Kel's approval before any code.

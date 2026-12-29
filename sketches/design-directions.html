@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kel: design directions</title>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arimo:wght@700&display=swap">
+<style>
+:root{--ink:#14151A;--v:#7052F5;--b:#3F62E8}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{font:500 1rem/1.4 "General Sans",sans-serif;color:var(--ink);overflow-x:hidden;background:#fff}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:3px dashed currentColor;outline-offset:5px}
+.big{font-family:Arimo,Arial,sans-serif;font-weight:700;letter-spacing:-.045em;line-height:.88}
+.switch{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:90;display:flex;gap:.2rem;padding:.25rem;border-radius:99px;background:#14151A;color:#fff;font-size:.82rem;white-space:nowrap;box-shadow:0 0 0 2px rgba(255,255,255,.5)}
+.switch a{padding:.4rem .9rem;border-radius:99px}.switch a[aria-current]{background:#fff;color:var(--ink)}
+.bar{position:absolute;inset:0 0 auto;z-index:30;display:flex;align-items:center;justify-content:space-between;padding:1.3rem clamp(1rem,3vw,2.6rem)}
+.logo{font:700 1.6rem/1 Arimo,Arial,sans-serif}
+.call{padding:.75rem 1.4rem;border-radius:99px;font-weight:600;background:linear-gradient(100deg,var(--v),var(--b));color:#fff}
+main{position:relative;height:100svh;min-height:640px;overflow:hidden}
+main[hidden]{display:none!important}
+.face{display:grid;place-items:center;text-align:center;color:#3d3560;font-size:.95rem}
+
+/* 1. SPLIT BRAIN */
+#d1{display:grid;grid-template-columns:1fr 1fr;transition:grid-template-columns .7s cubic-bezier(.2,.8,.2,1)}
+#d1:has(.lefty:hover){grid-template-columns:1.22fr .78fr}#d1:has(.righty:hover){grid-template-columns:.78fr 1.22fr}
+#d1 .face,.both{transition:left .7s cubic-bezier(.2,.8,.2,1)}
+@media (min-width:761px){#d1:has(.lefty:hover) .face,#d1:has(.lefty:hover) .both{left:61%}#d1:has(.righty:hover) .face,#d1:has(.righty:hover) .both{left:39%}}
+.side{position:relative;overflow:hidden}
+.lefty{background-color:#F7F8FC;background-image:linear-gradient(#d9ddef 1px,transparent 1px),linear-gradient(90deg,#d9ddef 1px,transparent 1px);background-size:44px 44px;background-position:-1px -1px}
+.righty{background:radial-gradient(70% 70% at 88% 8%,#ff8fc8,transparent 70%),radial-gradient(80% 80% at 100% 100%,#2fa8ff,transparent 65%),linear-gradient(140deg,#8a5cff,#5b34ea);color:#fff}
+.side h2{position:absolute;margin:0;top:11%;font-size:clamp(2.8rem,min(8.6vw,14vh),8.8rem);z-index:5}
+.lefty h2{right:clamp(1rem,5vw,5rem);text-align:right}.righty h2{left:clamp(1rem,5vw,5rem)}
+.doors{position:absolute;bottom:13%;z-index:12;display:grid;gap:1.1rem}
+.lefty .doors{left:clamp(1rem,3vw,2.6rem)}.righty .doors{right:clamp(1rem,3vw,2.6rem);text-align:right}
+.doors b{display:block;font:700 clamp(1.5rem,3vw,2.8rem)/1 Arimo,Arial,sans-serif;letter-spacing:-.03em}
+.doors a span{font-size:1.02rem}
+.doors a:hover b{text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:6px}
+#d1 .face{position:absolute;left:50%;top:61%;translate:-50% -50%;width:clamp(170px,min(26vw,42vh),400px);aspect-ratio:1;border-radius:50%;z-index:20;border:8px solid #fff;overflow:hidden;box-shadow:0 40px 90px -30px rgba(20,10,80,.7);
+ background:linear-gradient(90deg,#e4e6ee 50%,#ffb84d 50%)}
+.both{position:absolute;left:50%;bottom:7%;translate:-50% 0;z-index:25;background:var(--ink);color:#fff;padding:.85rem 1.7rem;border-radius:99px;font:700 clamp(1rem,1.7vw,1.5rem)/1 Arimo,Arial,sans-serif;white-space:nowrap}
+.scrap{position:absolute;z-index:3;transition:rotate .5s,scale .5s}
+.scrap img{display:block;width:100%;border:7px solid #fff;box-shadow:0 26px 40px -16px rgba(20,0,80,.6)}
+.scrap.cut img{border:0;box-shadow:none;filter:drop-shadow(0 22px 20px rgba(20,0,80,.5))}
+.scrap:hover{scale:1.06;rotate:0deg!important;z-index:8}
+
+/* 2. GLASS WORLDS */
+#d2{background:radial-gradient(50% 60% at 50% 50%,#efe9ff,transparent 75%),radial-gradient(40% 50% at 8% 90%,#d5f0ff,transparent 70%),radial-gradient(40% 50% at 95% 10%,#ffe3f1,transparent 70%),#fff}
+.ball{position:absolute;translate:-50% -50%;width:var(--s);z-index:5;text-align:center;animation:bob 9s ease-in-out infinite alternate;animation-delay:var(--d)}
+.ball i{display:block;position:relative;width:100%;aspect-ratio:1;border-radius:50%;overflow:hidden;transition:scale .4s;box-shadow:0 34px 60px -24px var(--g),0 0 70px -6px var(--g)}
+.ball i img{width:100%;height:100%;object-fit:cover;object-position:var(--p,50% 50%);scale:var(--z,1.15)}
+.ball i::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(34% 20% at 34% 13%,rgba(255,255,255,.95),transparent),radial-gradient(60% 26% at 60% 97%,rgba(255,255,255,.55),transparent),radial-gradient(circle at 50% 46%,transparent 55%,rgba(255,255,255,.28) 66%,rgba(30,10,90,.32) 71%);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.75),inset 0 -14px 34px rgba(20,0,70,.4),inset 0 10px 24px rgba(255,255,255,.55)}
+.ball:hover i{scale:1.06}
+.ball b{display:block;margin-top:.8rem;font:700 clamp(1.15rem,2.1vw,2rem)/1 Arimo,Arial,sans-serif;letter-spacing:-.03em}
+.ball span{font-size:1rem;color:#3f414a}
+#d2 .face{position:absolute;left:50%;top:50%;translate:-50% -50%;width:clamp(180px,25vw,370px);aspect-ratio:1;border-radius:50%;z-index:6;
+ background:radial-gradient(32% 20% at 34% 14%,#fff,transparent),radial-gradient(80% 50% at 50% 100%,#d9c9ff,transparent),radial-gradient(circle at 50% 45%,#a98bff,#6a3df0 58%,#4c23d0);color:#fff;
+ box-shadow:0 60px 110px -30px rgba(92,48,235,.75),0 0 150px 10px rgba(134,96,255,.45),inset 0 0 0 2px rgba(255,255,255,.7),inset 0 -20px 50px rgba(255,255,255,.5)}
+@keyframes bob{from{transform:translateY(-8px)}to{transform:translateY(10px)}}
+
+/* 3. FULL SCREEN */
+#d3{color:#fff;background:#14151A}
+#d3 .bg{position:absolute;inset:0;opacity:0;transition:opacity .6s,scale 1.6s;scale:1.06}
+#d3 .bg img{width:100%;height:100%;object-fit:cover;object-position:var(--p,50% 50%)}
+#d3 .bg.on{opacity:1;scale:1}
+#d3 .shift img{transform:translateX(17%) scale(1.36)}
+#d3::after{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(90deg,rgba(10,8,30,.78),rgba(10,8,30,.42) 45%,transparent 78%),linear-gradient(0deg,rgba(10,8,30,.6),transparent 35%);pointer-events:none}
+.v{background:radial-gradient(60% 80% at 80% 20%,#ff8fc8,transparent 70%),radial-gradient(70% 80% at 100% 100%,#2fa8ff,transparent 65%),linear-gradient(140deg,#8a5cff,#4a25d8)}
+.v .face{position:absolute;right:9%;top:50%;translate:0 -50%;width:min(36vw,440px);aspect-ratio:1;border-radius:50%;background:rgba(255,255,255,.35);color:#fff}
+.names{position:absolute;z-index:10;left:clamp(1rem,3vw,2.6rem);bottom:12%;display:grid}
+.names a{font-size:clamp(3rem,min(8.6vw,14.2vh),8.6rem);line-height:1.02;opacity:.62;transition:opacity .25s,translate .35s}
+.names a.on{opacity:1;translate:.12em 0}
+.tag{position:absolute;z-index:10;right:clamp(1rem,3vw,2.6rem);bottom:13%;font-size:1.1rem;text-align:right}
+
+@media (max-width:760px){
+ .switch{font-size:.76rem}.switch a{padding:.4rem .65rem}
+ #d1,#d1:has(.lefty:hover),#d1:has(.righty:hover){grid-template-columns:1fr;grid-template-rows:1fr 1fr}
+ .side h2{font-size:3.7rem}.lefty h2{left:1rem;right:auto;text-align:left;top:21%}.righty h2{top:auto;bottom:26%;left:auto;right:1rem;text-align:right}
+ #d1 .face{top:50%;left:auto;right:1rem;translate:0 -50%;width:160px;border-width:6px}
+ .lefty .doors{bottom:8%}.righty .doors{left:1rem;right:auto;text-align:left;bottom:auto;top:10%}.doors{gap:.7rem}.doors span{font-size:.9rem!important}
+ .both{bottom:58px}.scrap.xs{display:none}
+ .ball{--s:var(--m)!important;left:var(--mx)!important;top:var(--my)!important}.ball.xs{display:none}.ball span{display:none}
+ #d2 .face{width:170px;top:47%}
+ .names{bottom:13%}.names a{font-size:3rem;white-space:nowrap}#d3 .shift img{transform:none;height:52%;object-position:50% 40%}#d3::after{background:linear-gradient(0deg,#0c0a22 46%,transparent 72%)}.tag{display:none}.v .face{top:24%;right:1rem;width:150px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<main id="d1">
+ <header class="bar"><a class="logo" href="#">Kel</a><a class="call" href="home-wireframe.html?p=talk#book">Book a call</a></header>
+ <section class="side lefty"><h2 class="big">Left<br>brain.</h2>
+  <div class="doors"><a href="home-wireframe.html?p=services"><b>Services</b><span>What you can hire me for</span></a><a href="home-wireframe.html?p=talk"><b>Let’s Talk</b><span>Book a quick intro call</span></a></div></section>
+ <section class="side righty"><h2 class="big">Right<br>brain.</h2>
+  <a class="scrap" style="right:4%;top:17%;width:32%;rotate:5deg" href="home-wireframe.html?p=playstation"><img src="previews/lg/ps-billboard.jpg" alt="PlayStation billboard, spec"></a>
+  <a class="scrap xs" style="left:30%;top:53%;width:20%;rotate:-7deg" href="home-wireframe.html?p=fun#tacobell"><img src="previews/lg/tb-packets.jpg" alt="Taco Bell sauce packets, spec"></a>
+  <a class="scrap xs" style="right:8%;top:43%;width:17%;rotate:-4deg" href="home-wireframe.html?p=fun#posters"><img src="previews/lg/mp-project-hail-mary.jpg" alt="Project Hail Mary poster, spec"></a>
+  <a class="scrap cut xs" style="left:47%;top:46%;width:27%;rotate:3deg" href="home-wireframe.html?p=playstation"><img src="previews/lg/ps-magazine.png" alt="PlayStation magazine ad, spec"></a>
+  <div class="doors"><a href="home-wireframe.html?p=campaigns"><b>Campaigns</b><span>Ads, start to finish</span></a><a href="home-wireframe.html?p=fun"><b>The Fun</b><span>Spec work</span></a></div></section>
+ <a class="face" href="home-wireframe.html?p=about">Your cut-out<br>photo here</a>
+ <div class="both">Both on your side.</div>
+</main>
+
+<main id="d2" hidden>
+ <header class="bar"><a class="logo" href="#">Kel</a><a class="call" href="home-wireframe.html?p=talk#book">Book a call</a></header>
+ <a class="face" href="home-wireframe.html?p=about">Your photo here</a>
+ <a class="ball" style="left:80%;top:51%;--s:clamp(150px,20vw,300px);--m:140px;--mx:76%;--my:69%;--d:-2s;--g:#4f9be8;--z:1.9;--p:50% 40%" href="home-wireframe.html?p=campaigns"><i><img src="previews/lg/ps-billboard.jpg" alt=""></i><b>Campaigns</b><span>Ads, start to finish</span></a>
+ <a class="ball" style="left:21%;top:63%;--s:clamp(140px,18vw,270px);--m:135px;--mx:25%;--my:75%;--d:-5s;--g:#ff8a3c;--z:1.05" href="home-wireframe.html?p=fun"><i><img src="previews/lg/tb-packets.jpg" alt=""></i><b>The Fun</b><span>Spec work</span></a>
+ <a class="ball" style="left:29%;top:25%;--s:clamp(120px,13.5vw,205px);--m:115px;--mx:25%;--my:24%;--d:-7s;--g:#c08a45;--z:2.3;--p:72% 44%" href="home-wireframe.html?p=services"><i><img src="previews/lg/t-bus.jpg" alt=""></i><b>Services</b><span>What you can hire me for</span></a>
+ <a class="ball" style="left:65%;top:22%;--s:clamp(100px,11vw,165px);--m:105px;--mx:76%;--my:23%;--d:-4s;--g:#7052f5" href="home-wireframe.html?p=talk"><i style="background:radial-gradient(circle at 60% 70%,#ff8fc8,#7a4dff 55%,#3f62e8)"></i><b>Let’s Talk</b><span>Book a quick intro call</span></a>
+ <a class="ball xs" style="left:7%;top:33%;--s:clamp(80px,9vw,140px);--d:-1s;--g:#e2743b;--z:1.5;--p:50% 30%" href="home-wireframe.html?p=fun#posters"><i><img src="previews/lg/mp-project-hail-mary.jpg" alt="Project Hail Mary poster, spec"></i></a>
+ <a class="ball xs" style="left:93%;top:23%;--s:clamp(70px,8vw,125px);--d:-6s;--g:#8f98a8;--z:1.5" href="home-wireframe.html?p=fun#dove"><i><img src="previews/lg/dove-foil-take-a-bite.jpg" alt="Dove wrapper, spec"></i></a>
+ <a class="ball xs" style="left:63%;top:84%;--s:clamp(70px,8.5vw,130px);--d:-3s;--g:#2f7fd6;--z:1.2" href="home-wireframe.html?p=playstation"><i><img src="previews/lg/ps-eye.jpg" alt="PlayStation billboard, spec"></i></a>
+</main>
+
+<main id="d3" hidden>
+ <header class="bar"><a class="logo" href="#">Kel</a><a class="call" href="home-wireframe.html?p=talk#book">Book a call</a></header>
+ <div class="bg" style="--p:50% 60%"><img src="previews/lg/t-subway.jpg" alt=""></div>
+ <div class="bg on shift" style="--p:50% 30%"><img src="previews/lg/ps-billboard.jpg" alt=""></div>
+ <div class="bg" style="--p:50% 22%"><img src="previews/lg/mp-project-hail-mary.jpg" alt=""></div>
+ <div class="bg v"><div class="face">Your photo here</div></div>
+ <div class="bg v"></div>
+ <nav class="names big" aria-label="Main"><a href="home-wireframe.html?p=services">Services</a><a class="on" href="home-wireframe.html?p=campaigns">Campaigns</a><a href="home-wireframe.html?p=fun">The Fun</a><a href="home-wireframe.html?p=about">The Individual</a><a href="home-wireframe.html?p=talk">Let’s Talk</a></nav>
+ <p class="tag">Multicreative Artist<br>Orange County, CA</p>
+</main>
+
+<nav class="switch" aria-label="Sketch only: compare directions"><a href="?d=1">1. Split brain</a><a href="?d=2">2. Glass worlds</a><a href="?d=3">3. Full screen</a></nav>
+<script>
+const d=['1','2','3'].includes(new URLSearchParams(location.search).get('d'))?new URLSearchParams(location.search).get('d'):'1';
+document.querySelectorAll('main').forEach(m=>m.hidden=m.id!=='d'+d);
+document.querySelectorAll('.switch a')[d-1].setAttribute('aria-current','true');
+const N=[...document.querySelectorAll('.names a')],B=[...document.querySelectorAll('#d3 .bg')];
+const show=i=>{N.forEach((n,j)=>n.classList.toggle('on',i===j));B.forEach((n,j)=>n.classList.toggle('on',i===j));};
+N.forEach((n,i)=>['mouseenter','focus'].forEach(e=>n.addEventListener(e,()=>show(i))));
+</script></body></html>

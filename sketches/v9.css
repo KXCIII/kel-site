@@ -193,7 +193,7 @@ body.v9.panel-C .slide img,body.v9.panel-C .slide video{height:min(640px,64vh)}
 .v9 .carousel .car-count{font-size:.95rem;font-weight:600;color:var(--ink)}
 @media (max-width:700px){.v9 .carousel{--ch:260px}.v9 .carousel .slide .zoom{height:260px;display:grid;place-items:center;width:100%}.v9.v9 .carousel .slide :is(img,video){max-height:260px}.v9 .panel .carousel .car-nav button{width:2.9rem;height:2.9rem}.v9 .carousel [data-car="-1"]{left:-.55rem}.v9 .carousel [data-car="1"]{right:-.55rem}}
 
-/* Proposed Services layout (?draft=1, waiting for Kel's yes) */
+/* Services layout (approved by Kel, 2026-12-29) */
 .sv .svc-split{grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:2.6rem;margin-top:1.4rem}
 .sv .sv-two{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem 2.2rem;margin:1.7rem 0 2rem}
 .sv .sv-two h3{margin:0 0 .5rem;font-size:1.08rem}

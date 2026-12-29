@@ -153,7 +153,7 @@ MCP connectors link Claude to outside services (calendars, hosts, design tools).
 
 ## 3e. Copy Rules 🔒 (Section 11, locked 2026-12-24)
 - **Kel writes the voice lines**; Claude drafts supporting text and offers options only (§3). Every line that's on the site is recorded in BLUEPRINT Section 11, rounds 1–13.
-- **Soft lines:** campaigns "From idea to campaign. / Let's create yours." · case studies "Let's talk." · The Fun "Got a wild idea? / Let's bring it to life." · The Individual "Let's create!" Clickable part = a glass pill.
+- **Soft lines:** campaigns "From idea to campaign. / Let's bring it to life." · case studies "Let's talk." · The Fun "Got a wild idea? / Let's bring it to life." · The Individual "Let's create!" Clickable part = a glass pill.
 - **Let's Talk:** intro "Pick a time to talk, or tell me about it in writing. Either way, I reply within one business day." · confirmation "Message received! Talk soon (within one business day, to be exact)."
 - **Services:** each service = what it is (Kel) · proof (only when real) · who it's for · what you get. No prices; no fixed counts promised.
 - **Style:** serial comma; "click", not "tap"; sentence case in captions; spec labels name the brand; every caption starts with a work-type label.
@@ -189,7 +189,7 @@ MCP connectors link Claude to outside services (calendars, hosts, design tools).
   - **‹ Back on every page** _(Kel, 2026-12-23)_: top-left, mirroring Close. Both sit in one sticky top bar inside the page, as matching small glass pills; the bar gets a thin line once scrolled (Kel, 2026-12-24). Steps back through what you opened; from a shared link it goes up a level (piece → its section → Home).
   - **Each topic shows only itself:** its content, the next item in the same topic, a small Book a call.
   - **Click any picture to expand it** (full screen, caption, n of N; arrows/swipe/keys move through the topic; Close/Esc/tap outside returns to the same spot).
-  - **Services is an offer page:** one-line intro · **split view** (services listed left; the selected one's what it is, proof, who it's for, what you get, Book a call about this on the right; chips on phones; click-only, swaps in place) · How I work (Talk → Ideas → Make it work) · closing Book a call.
+  - **Services is an offer page** _(updated and approved by Kel, 2026-12-29)_: one-line intro · **split view** (services listed left; on the right the selected one's what it is, then who it's for and what you get side by side; chips on phones; click-only, swaps in place) · videos only on Hosting / MC, above the details · no campaign picture · the soft line.
   - ~~Hover previews~~ _(retired with the options list, 2026-12-23)_: hovering an option shows a preview card in the middle of the nucleus (real work for campaigns and The Fun, one line for services and contact).
   - **Campaign labels:** Client · Style · Year on cards; a caption under every visual, led by a small **work-type label** (Out of home · Print · Digital · Event · Partnership · Packaging; Kel, 2026-12-24).
 - **Page size** _(Kel, 2026-12-24)_: topic pages open in a wide card (up to 1160 px); carousels show one whole piece at a time, never a piece cut off by the edge.

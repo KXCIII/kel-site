@@ -207,7 +207,7 @@ _✏️ Line 2 updated 2026-12-18: "designer" → "idea person" (Kel approved)._
 > Content creator, copywriter, idea person, and the guy with the mic when the night needs one.
 > I'm a big believer that the best ideas come from both sides of the brain: creative enough to stand out, smart enough to work.
 > Easygoing to work with. Serious about the result.
-> But for now, I'll let my words do the talking.
+> But for now, I'll let my work do the talking.
 
 ### ✍️ Positioning statement
 _"I'm Kel, a multicreative artist who mixes creativity with strategy to help brands, events and people get noticed, through ideas, copy, content and the mic."_
@@ -1686,13 +1686,13 @@ _Open for Kel: 1, 2, 3, or a mix._
 - **✅ The page you're on: white outline** (Kel, 2026-12-28). The button stays blue with a thick white edge. Replaces yellow. Let's Talk stays white, with a white ring on its own page.
 - **✅ Case study layout approved** (Kel, 2026-12-29: "I love the proposed work. Let's go with that"): lead picture beside the title · first two story sections side by side · a navy `#10295C` moment · old violet becomes blue · the lead picture opens the page, so it's not repeated in the carousel. Kel's words are unchanged. Before and after: `sketches/playstation-before-after.html`.
 - **✅ Manifesto animation** (Kel, final 2026-12-29): one paragraph, plays once when it comes into view, at a reading pace. Words light up one by one; when it reaches "innovation beyond boundaries." each word is highlighted in white and goes bold. Nothing else is highlighted. Reduce motion shows the finished version.
-- **✅ The Campaigns soft line** (Kel, 2026-12-29): "From idea to campaign. / Let's create yours." (was "Let's make yours.")
+- **✅ The Campaigns soft line** (Kel, final 2026-12-29): "From idea to campaign. / Let's bring it to life." The Fun's button uses the same words.
 - **✅ The Fun soft line** (Kel, 2026-12-29): "Got a wild idea? / Let's bring it to life."
 - **✅ The Individual soft line** (Kel, 2026-12-29): "Let's create!" (was "Let's talk… and create."). Kel marked the same button twice, once "remove" and once "switch to Let's create!"; the later note was followed, to confirm.
 - **✅ Manifesto speed** (Kel, 2026-12-29: "slow down the speed a little more"): 250 ms a word (was 190).
-- **Open:** The Individual's last line, "my words" or "my work" do the talking (Kel's pick) · Hosting video below or on top of the lists (`?p=services&draft=2`) · Copywriting with or without the billboard picture (draft=2 shows it without).
+- **✅ The Individual's last line** (Kel, 2026-12-29): "But for now, I'll let my work do the talking." (was "my words").
 - **✅ Tayst layout:** Kel said "everything else looks good" (2026-12-29).
-- **Proposed Services layout (waiting for Kel's yes),** `?p=services&draft=1`, compared in `sketches/services-before-after.html`: wording and the services list keep the original style (Kel, 2026-12-29: "I don't like how the wording is being highlighted"; the navy box and solid blue service were removed) · who it's for and what you get sit side by side above the proof · proof is uncropped · all four services show at once on phones. Words unchanged.
+- **✅ Services layout approved** (Kel, 2026-12-29: "lets keep the video on top! everything else looks solid"): service name and Kel's line in the original style · Hosting's Boiler Room videos sit above the details · who it's for and what you get side by side · no campaign picture on Copywriting · all four services show at once on phones. Words unchanged. Earlier version: `?p=services&draft=1`.
 - **✅ Work arrows** (Kel): solid blue, at the middle of the picture, one on each side; the count sits below; they loop. Used on the case studies and The Fun's Dove and Taco Bell pages.
 - **Tayst's navy moment:** the navy moment is The idea, led by "So how else would we do it than by respectfully calling them out?"
 - **Page size stays the wide card** (up to 1160 px). Kel tried a full-screen white area and went back to the card, 2026-12-29 (`?panel=C` still shows it).
@@ -1701,6 +1701,7 @@ _Open for Kel: 1, 2, 3, or a mix._
  Section 7 gets rewritten when Kel approves the full look.
 
 ## Change Log
+- 2026-12-29: Services approved with the video on top; Campaigns button now "Let's bring it to life."; The Individual ends on "my work".
 - 2026-12-29: New soft lines for The Fun and The Individual; manifesto slower; Hosting video-on-top option mocked up.
 - 2026-12-29: Services proposal: navy box and solid blue service removed; wording back to the original style.
 - 2026-12-29: Final Design round 10: only the tagline is highlighted (and bold); "Let's create yours."; Services layout mocked up for review.

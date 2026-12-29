@@ -479,7 +479,7 @@
   // ---------- Content (each topic shows only itself) ----------
   const SPEC=b=>`Spec campaign. Not affiliated with or produced for ${b}.`; // credits already sit in the facts row
   // one soft line per page, in Kel's voice (placeholder wording until Section 11); the header button is the one Book a call
-  const SOFT={campaigns:['From idea to campaign.','Let\'s create yours.'],playstation:['','Let\'s talk.'],tayst:['','Let\'s talk.'],
+  const SOFT={campaigns:['From idea to campaign.','Let\'s bring it to life.'],playstation:['','Let\'s talk.'],tayst:['','Let\'s talk.'],
               fun:['Got a wild idea?','Let\'s bring it to life.'],about:['','Let’s create!']};
   const YT='https://i.ytimg.com/vi/t_7AbjAEJAU/hqdefault.jpg';
   const PAGES={
@@ -509,7 +509,7 @@
 ['tacobell','Taco Bell: The Sauce Packets','A sauce packet is the smallest ad surface there is. A few words, a couple of seconds to make a statement, and it either lands or it doesn’t. So I wrote one voice across all four heat levels, with each packet doing a different job. Mild plays with your head. “It’s only spicy if you believe it.” Hot wants you to think twice. “Let’s keep things mild.” Fire sends you to quench the heat. “This calls for a Baja Blast.” And Diablo doesn’t explain anything. It just dares you. “Yearn for the burn.”<span class="credit">Copywriter: Kelvin Attabuatsi</span>','','previews/lg/tb-packets.jpg',[['previews/lg/tb-mild.jpg','Mild: “It’s only spicy if you believe it.”'],['previews/lg/tb-hot.jpg','Hot: “Let’s keep things mild.”'],['previews/lg/tb-fire.jpg','Fire: “This calls for a Baja Blast.”'],['previews/lg/tb-diablo.jpg','Diablo: “Yearn for the burn.”']]],
       ['ideas','Quick ideas: short spec lines and product copy (more incoming)'],['mic','On the Mic: Boiler Room LA: heds, starting at Kel\'s intro','','',YT]]},
     about:{t:'Who says you can’t do it all?',b:[],
-      bio:['I’m Kelvin (Kel) Attabuatsi, and I believe the best ideas are born when both sides of the brain collide. Creative and analytical. Each enhancing one another, making for stronger, smarter work.','This balance shapes my approach to every project, combining creativity with strategy to deliver results. So if you’re looking for innovative, thoughtful, and results-driven work, or a voice that can carry a room, I’m your person.','But for now, I’ll let my words do the talking.']},
+      bio:['I’m Kelvin (Kel) Attabuatsi, and I believe the best ideas are born when both sides of the brain collide. Creative and analytical. Each enhancing one another, making for stronger, smarter work.','This balance shapes my approach to every project, combining creativity with strategy to deliver results. So if you’re looking for innovative, thoughtful, and results-driven work, or a voice that can carry a room, I’m your person.','But for now, I’ll let my work do the talking.']},
     talk:{t:'Let\'s Talk',l:'Pick a time to talk, or tell me about it in writing. Either way, I reply within one business day.',b:[['book','Book a call','A 20-minute video call. Pick a time that works (Calendly goes here).'],['inquiry','Send an inquiry','Sketch: nothing is sent yet. The form service gets picked with the host (Section 14).'],['email','Email or call','Email and phone go here (Kel to provide).']]},
   };
   // Nodes, their options, and what each option previews on hover
@@ -558,7 +558,7 @@
     <button class="proof" data-play="${CLIPS[i][0]}"><img src="https://i.ytimg.com/vi/${CLIPS[i][0]}/hqdefault.jpg" alt="Boiler Room LA: heds, hosting ${CLIPS[i][1]}"></button>
     <figcaption>On the mic at Boiler Room LA: heds · ${CLIPS[i][1]} · click to play</figcaption></figure>`;
   panel.addEventListener('click',e=>{ const c=e.target.closest('[data-clip]'); if(c){ const f=c.closest('.clips'); f.outerHTML=clipProof(+c.dataset.clip); } });
-  const SVD=new URLSearchParams(location.search).get('draft'), SVT=SVD==='2'; if(SVD) document.body.classList.add('sv'); // proposed Services layout, waiting for Kel's yes. draft=2: video above the lists, no campaign picture
+  const SVD=new URLSearchParams(location.search).get('draft')||'2', SVT=SVD==='2'; if(SVD) document.body.classList.add('sv'); // approved Services layout (Kel, 2026-12-29): video above the lists, no campaign picture. draft=1 keeps the earlier version
   function svcDetail([id,name,what,who,get,img,cap,go]){
     const proof=go==='__play__'?clipProof(0)
       :img?`<figure class="svc-proof">${go?`<button class="proof" data-go="${go}">`:'<div class="proof">'}<img src="${img==='__YT__'?YT:img}" alt="${cap}">${go?'</button>':'</div>'}<figcaption>${cap}</figcaption>${go?`<button class="pill" data-go="${go}">See the full campaign</button>`:''}</figure>`
@@ -951,7 +951,7 @@
     let c=Math.max(0,Math.min(C.length-1,+(q.get('color')??27)||0)), g=Math.max(1,Math.min(5,+q.get('sig')||5));
     const TALK=[], ON=['Light blue','Black','White outline','Mint','Yellow']; let o=Math.max(1,Math.min(5,+q.get('on')||3)); let k=Math.max(1,Math.min(2,+q.get('talk')||2));
     const SHOW=[27];
-    note.innerHTML='<div class="row"><span>Background:</span>'+SHOW.map(i=>`<button data-c="${i}"><span class="sw" data-c="${i}"></span>${i===27?'Solid blue (your pick)':C[i].replace(' solid','')}</button>`).join('')+'<span>Services page:</span><a href="?p=services">Today</a><a href="?p=services&draft=1#hosting">Video below</a><a href="?p=services&draft=2#hosting">Video on top</a></div><div class="row">'+TALK.map((n,i)=>`<button data-t="${i+1}">${n}</button>`).join('')+'</div>';
+    note.innerHTML='<div class="row"><span>Background:</span>'+SHOW.map(i=>`<button data-c="${i}"><span class="sw" data-c="${i}"></span>${i===27?'Solid blue (your pick)':C[i].replace(' solid','')}</button>`).join('')+'</div><div class="row">'+TALK.map((n,i)=>`<button data-t="${i+1}">${n}</button>`).join('')+'</div>';
     const set=()=>{ const dark=!LIGHT.includes(c); B.dataset.c=c; B.dataset.sig=g; B.dataset.t=k; B.dataset.o=o; B.classList.toggle('solid',c>0); B.classList.toggle('flat',c>12); B.classList.toggle('fade',c>32); B.classList.toggle('dark',dark);
       note.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c?+b.dataset.c===c:b.dataset.o?+b.dataset.o===o:+b.dataset.t===k)); note.querySelectorAll('[data-t],.tl').forEach(b=>b.hidden=!dark); };
     note.addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; if(b.dataset.c) c=+b.dataset.c; else if(b.dataset.o) o=+b.dataset.o; else k=+b.dataset.t; set();

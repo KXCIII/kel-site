@@ -1504,7 +1504,28 @@ _The donut shop work joins the site once it's done and the owner says yes; the l
 
 ---
 
+## Final Design 🟡 _(started 2026-12-28; comes before any build)_
+
+**Why (Kel):** the sketch is the raw version, not the final design. It settled layout, words, and behavior. This stage settles how the finished site looks. It also picks up the Register item "revisit the final color and overall look".
+
+**What was weak in the sketch:** Home felt empty and showed no work, though the Brief asks for "undeniable" in the first five seconds · small, pale nodes · case studies opened with paragraphs instead of the work · too many bars before the content.
+
+### 🟡 Round 1 (2026-12-28): three looks, same words and structure
+`sketches/home-wireframe.html?look=A|B|C` (switcher at the top; the whole site is clickable in each)
+| Look | Idea | Strength | Watch out |
+|---|---|---|---|
+| **A. Quiet glass** | One big glass circle, one violet light | Calmest and closest to the sketch | Still shows no work on Home |
+| **B. Work in orbit** _(Claude's pick)_ | Kel's real pieces float around the nucleus; each opens its page | Range and quality in five seconds | Busier; changes the "Home = the nucleus only" rule (S4/S5); fewer pieces on phones |
+| **C. Big words** | The page names become the design | Boldest; fits a copywriter | Changes the nodes from glass pills to plain words |
+
+**In all three:** case studies open with the hero picture · context and idea sit side by side · bigger headlines · lighter header and footer · phones get their own spacing. B adds "Brand work shown is spec" to the footer.
+
+_Open for Kel: which look, or a mix._
+
+---
+
 ## Change Log
+- 2026-12-28: Final Design stage added before the build (Kel: the sketch is raw, not final). Three looks ready to compare.
 - 2026-12-28: Build plan written (`BUILD-PLAN.md`), waiting for Kel's approval. Gap found: no privacy page; added to the plan for Kel's OK.
 - 2026-12-28: 🔒 **Section 16 Launch Plan & Success Measures locked** (both ≥90%). **All 16 sections are locked: the blueprint is complete.** Next: the build plan, for Kel's approval before any code.
 - 2026-12-28: 🔒 **Section 15 Updates & Maintenance locked** (both ≥90%). Section 16 opened. Settled items ticked off the Register.

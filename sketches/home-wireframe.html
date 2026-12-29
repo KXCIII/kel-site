@@ -408,6 +408,7 @@
 
   @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
+<link rel="stylesheet" href="looks.css">
 </head>
 <body>
 <div class="note">Wireframe v8 (Section 9): invisible threads, the wake-up moment, lit lines, gentle float, a carousel for the work. Earlier:  click an option to open it here, click any picture to expand it. Services is now a full offer page. Greys only for now.</div>
@@ -733,7 +734,7 @@
   const fontParam=new URLSearchParams(location.search).get('font');
   const palParam=new URLSearchParams(location.search).get('palette');
   const lifeParam=new URLSearchParams(location.search).get('life');
-  const keepFont=()=>(new URLSearchParams(location.search).get('nav')?'&nav='+new URLSearchParams(location.search).get('nav'):'')+(new URLSearchParams(location.search).get('fun')?'&fun='+new URLSearchParams(location.search).get('fun'):'')+(new URLSearchParams(location.search).get('panel')?'&panel='+new URLSearchParams(location.search).get('panel'):'')+(fontParam?'&font='+fontParam:'')+(palParam?'&palette='+palParam:'')+(lifeParam?'&life='+lifeParam:''); const keepFontQ=()=>{const k=keepFont(); return k?'?'+k.slice(1):'';};
+  const keepFont=()=>(new URLSearchParams(location.search).get('nav')?'&nav='+new URLSearchParams(location.search).get('nav'):'')+(new URLSearchParams(location.search).get('fun')?'&fun='+new URLSearchParams(location.search).get('fun'):'')+(new URLSearchParams(location.search).get('look')?'&look='+new URLSearchParams(location.search).get('look'):'')+(new URLSearchParams(location.search).get('panel')?'&panel='+new URLSearchParams(location.search).get('panel'):'')+(fontParam?'&font='+fontParam:'')+(palParam?'&palette='+palParam:'')+(lifeParam?'&life='+lifeParam:''); const keepFontQ=()=>{const k=keepFont(); return k?'?'+k.slice(1):'';};
   panel.addEventListener('click',e=>{const g=e.target.closest('[data-go]'); if(g) openTopic(g.dataset.go); if(e.target.closest('[data-close]')) closeTopic();});
   center.addEventListener('click',e=>{e.preventDefault(); if(current!=='about') openTopic('about');}); // photo always means About (Kel, 2026-12-23); "Kel" and Close go home
   document.querySelectorAll('nav a,.bar>.btn').forEach(a=>a.addEventListener('click',e=>{e.preventDefault(); const u=new URL(a.href); openTopic(u.searchParams.get('p')+(u.hash||''));
@@ -819,7 +820,7 @@
         const x=ease(n,'px',xx+ws[i]/2), y=ease(n,'py',y0+line*lineH); xx+=ws[i]+sp; n.el.style.left=x+'px'; n.el.style.top=y+'px'; });
       panel.style.top = line ? (phone?70+line*lineH:86+line*lineH)+'px' : '';
     } else {
-      const rx=phone?w*0.36:Math.min(w*0.34,400), ry=phone?Math.min(w*0.37,145):Math.min(h*0.33,215), r=ry;
+      const LK=window.LOOK||{}, rx=phone?w*(LK.prx||0.36):Math.min(w*0.34,LK.rx||400), ry=phone?(LK.pry||Math.min(w*0.37,145)):Math.min(h*0.36,LK.ry||215), r=ry;
       const open=NODES.find(n=>n.id===openId);
       const topOpen=stack&&open&&Math.sin(open.angle*Math.PI/180)<0, listH=open?open.optEls.length*46+10:0;
       shift+=((topOpen?listH:0)-shift)*(reduce?1:0.15);
@@ -831,7 +832,7 @@
       if(wt<1800){ const e0=easeOut(wt/700); center.style.opacity=e0; center.style.transform=`translate(-50%,-50%) scale(${0.86+0.14*e0})`; }
       else if(center.style.opacity!==''){ center.style.opacity=''; center.style.transform=''; }
       NODES.forEach(n=>{
-        const a=n.angle*Math.PI/180+turn;
+        const a=(phone&&LK.pang?LK.pang[NODES.indexOf(n)]:n.angle)*Math.PI/180+turn;
         const nh=n.el.querySelector('button').offsetWidth/2+8; // keep every node fully on screen, even with a thumbnail inside
         const x=ease(n,'px',Math.max(nh,Math.min(w-nh,cx+rx*Math.cos(a)+Math.sin(s*0.6+n.phase)*3))), y=ease(n,'py',cy+ry*Math.sin(a)+Math.cos(s*0.5+n.phase)*3);
         let dx=x, dy=y;
@@ -876,6 +877,30 @@
   })();
   const tg=document.querySelector('.menu-toggle'), m=document.getElementById('menu');
   tg.addEventListener('click',()=>{const o=m.classList.toggle('open');tg.setAttribute('aria-expanded',o);});
+
+  // ---------- Finished-look options (sketch only): ?look=A|B|C ----------
+  (function(){ const L=(new URLSearchParams(location.search).get('look')||'').toUpperCase(); if(!['A','B','C'].includes(L)) return;
+    document.body.classList.add('look','look-'+L);
+    const pang=[-66,42,118,218]; // phones: spread wider so nothing lands on the photo's label
+    window.LOOK={A:{rx:450,ry:270,prx:.33,pry:215,pang},B:{rx:400,ry:235,prx:.33,pry:205,pang},C:{rx:470,ry:285,prx:.31,pry:215,pang}}[L];
+    const bar=document.createElement('nav'); bar.className='lookbar'; bar.setAttribute('aria-label','Sketch only: compare looks');
+    [['A','A. Quiet glass'],['B','B. Work in orbit'],['C','C. Big words']].forEach(([k,t])=>{ const a=document.createElement('a'); a.textContent=t; a.href='#'; if(k===L) a.setAttribute('aria-current','true'); a.addEventListener('click',e=>{ e.preventDefault(); const u=new URL(location.href); u.searchParams.set('look',k); location.href=u; }); bar.append(a); });
+    document.body.append(bar);
+    if(L==='B'){ const o=document.createElement('div'); o.className='orbit';
+      [['previews/lg/ps-billboard.jpg','PlayStation billboard, spec','playstation','left:78%;top:5%;width:clamp(78px,19vw,280px)',''],
+       ['previews/lg/mp-project-hail-mary.jpg','Project Hail Mary poster, spec','fun#posters','left:3.5%;top:39%;width:clamp(70px,min(10vw,16vh),150px)','wide-only'],
+       ['previews/lg/ps-magazine.png','PlayStation magazine ad, spec','playstation','left:3%;top:1%;width:clamp(100px,min(13vw,22vh),190px)','cut wide-only'],
+       ['previews/lg/tb-packets.jpg','Taco Bell sauce packets, spec','fun#tacobell','left:60%;top:76%;width:clamp(92px,min(11vw,18vh),170px)',''],
+       ['previews/lg/t-bus.jpg','Tayst bus shelter, spec','tayst','left:84%;top:72%;width:clamp(120px,14vw,215px)','wide-only'],
+       ['previews/lg/dove-foil-take-a-bite.jpg','Dove wrapper, spec','fun#dove','left:15%;top:79%;width:clamp(86px,min(10vw,16vh),150px)','']
+      ].forEach(([src,alt,go,st,c],i)=>{ const b=document.createElement('button'); b.className=c; b.style.cssText=st+';--d:-'+i*1.9+'s'; b.innerHTML=`<img src="${src}" alt="${alt}">`; b.addEventListener('click',()=>openTopic(go)); o.append(b); });
+      web.prepend(o); document.querySelector('footer span').textContent+=' · Brand work shown is spec'; }
+    const HERO={playstation:['previews/lg/ps-billboard.jpg','PlayStation billboard: No changes. Just improvements.'],tayst:['previews/lg/t-bus.jpg','Tayst bus shelter: Don’t give up your seat.']};
+    const lead=()=>{ const h=HERO[current], t=panel.querySelector('h1'); if(!h||!t||panel.querySelector('.hero')) return;
+      const f=document.createElement('figure'); f.className='hero'; f.innerHTML=`<img src="${h[0]}" alt="${h[1]}">`; t.after(f);
+      const st=[...panel.querySelectorAll('.story:not(.with-art)')].slice(0,2); if(st.length===2&&st[0].nextElementSibling===st[1]){ const d=document.createElement('div'); d.className='pair'; st[0].before(d); d.append(...st); } };
+    new MutationObserver(lead).observe(panel,{childList:true}); lead();
+  })();
 </script>
 </body>
 </html>

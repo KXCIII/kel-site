@@ -15,7 +15,7 @@ Decisions live in `BLUEPRINT.md`; rules live in `CLAUDE.md`. This file only cove
 | **Feel:** undeniable, effortless, curious | Real work, one entrance moment, fast pages |
 | **Must do:** book a call | Header button on every page, and every page ends by pointing there |
 | **Different:** both sides of the brain | Case studies show the thinking and the work |
-| **Not** blocky, loud, try-hard, or fake | The approved sketch is the standard; no stock, no invented claims |
+| **Not** blocky, loud, try-hard, or fake | The approved final design is the standard; no stock, no invented claims |
 
 ## Every page and its address
 
@@ -40,6 +40,7 @@ Decisions live in `BLUEPRINT.md`; rules live in `CLAUDE.md`. This file only cove
 
 | Step | What gets built | Done when |
 |---|---|---|
+| **Design first** (added 2026-12-28, Kel) | The finished look: pick a direction, then finish every page in it on the sketch | Kel approves every page's final look on phone and desktop |
 | **0. Setup** | Node.js, Astro, fonts saved with the site, colors and type sizes, images resized for the web | An empty page runs on Kel's Mac with the right fonts and colors |
 | **1. Nucleus** | Home, the entrance moment, top row, page card, Back and Close | Every node opens a real address in place, and works with scripts off |
 | **2. Let's Talk + Services** | Both tabs, the form's checks, How I work, all four services, Boiler Room clips | Someone can go from Home to booking in two clicks |
@@ -55,7 +56,7 @@ Decisions live in `BLUEPRINT.md`; rules live in `CLAUDE.md`. This file only cove
 
 - **Words and work live in simple content files**, separate from the design. Adding a campaign means adding files, not rebuilding a page.
 - **The nucleus stays put** while pages open over it. If scripts fail, each address still opens as a normal page.
-- **The sketch is the reference, not the code.** It's rebuilt cleanly; the sketch's test options don't come along.
+- **The final design is the reference, not the code.** It's rebuilt cleanly; the sketch's test options don't come along.
 - **Your email and phone stay out of the public code** and are added at go-live.
 - **The form and Calendly use clear stand-ins** until go-live. Nothing is sent before then.
 - **Calendly and YouTube load only when needed,** so they don't slow down the first page.

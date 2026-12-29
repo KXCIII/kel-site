@@ -1,0 +1,67 @@
+/* Finished-look options (Section 7 end review): home-wireframe.html?look=A|B|C */
+body.look .note{display:none}
+body.look header{border-bottom:0;background:none;backdrop-filter:none}
+body.look header .bar{padding-top:1rem;padding-bottom:.6rem}
+body.look .mark{font-size:1.5rem}
+body.look footer{border-top:0;background:none}
+.lookbar{position:fixed;left:50%;top:16px;transform:translateX(-50%);z-index:60;display:flex;gap:.25rem;padding:.25rem;border-radius:999px;background:#14151A;font:500 .82rem "General Sans",sans-serif;white-space:nowrap}
+.lookbar a{color:#fff;text-decoration:none;padding:.4rem .85rem;border-radius:999px}
+.lookbar a[aria-current="true"]{background:#fff;color:#14151A}
+.lookbar a:focus-visible{outline:2px solid #fff;outline-offset:2px}
+
+/* Shared: a bigger glass circle, readable nodes */
+body.look .web:not(.docked) .photo{width:var(--orb);height:var(--orb);font-size:.95rem;border-width:3px;
+  background:radial-gradient(60% 45% at 34% 20%,rgba(255,255,255,.95),transparent 70%) padding-box,radial-gradient(70% 60% at 70% 88%,rgba(150,215,255,.55),transparent 70%) padding-box,linear-gradient(160deg,rgba(255,255,255,.75),rgba(214,200,255,.55)) padding-box,conic-gradient(from var(--spin,0deg),#a48bff,#7fccff,#ffb0dd,#9c80ff,#a48bff) border-box;
+  box-shadow:0 40px 80px -30px rgba(82,52,214,.5),0 0 110px 10px rgba(124,92,255,.24),inset 0 -18px 40px -14px rgba(112,82,245,.35),inset 0 4px 18px #fff}
+body.look .web:not(.docked) .center small{font-size:1rem;font-weight:500;margin-top:.7rem;color:var(--ink)}
+body.look .web:not(.docked) .node .hint{font-size:.98rem;color:#45474F}
+
+body.look .web.docked .photo{box-shadow:0 6px 18px -6px rgba(82,52,214,.5),inset 0 2px 8px #fff}
+
+/* Shared: pages lead with the work */
+body.look .panel .hero{margin:1.2rem 0 1.6rem}
+body.look .panel .hero img{display:block;width:100%;height:min(54vh,520px);object-fit:cover;border-radius:20px;box-shadow:0 34px 60px -36px rgba(20,21,26,.55)}
+body.look .panel h1{font-size:clamp(2.1rem,5vw,4rem)}
+body.look .panel .card img{aspect-ratio:16/9;height:auto;object-fit:cover}
+@media (min-width:900px){
+  body.look .panel .pair{display:grid;grid-template-columns:1fr 1fr;gap:0 3rem;align-items:start}
+}
+
+/* A. Quiet glass: one light source, bigger glass, calm */
+body.look-A{--orb:clamp(170px,19vw,280px)}
+body.look-A::before{background:radial-gradient(46% 58% at 50% 46%,rgba(140,108,255,.30),transparent 72%),radial-gradient(60% 50% at 50% 104%,rgba(110,195,255,.38),transparent 70%)!important}
+body.look-A .web:not(.docked) .node>button{font-size:1.3rem;padding:.85rem 1.7rem;background:linear-gradient(160deg,#fff,rgba(238,233,255,.78));box-shadow:0 22px 40px -22px rgba(62,40,160,.5),inset 0 1px 0 #fff,inset 0 -8px 16px -10px rgba(112,82,245,.25)}
+body.look-A .web:not(.docked) .node.action>button{background:linear-gradient(135deg,#7052F5,#3F62E8);box-shadow:0 22px 40px -18px rgba(82,60,230,.75)}
+
+/* B. The work in orbit: real pieces floating behind the nucleus */
+body.look-B{--orb:clamp(150px,16vw,240px)}
+body.look-B .web:not(.docked) .node>button{font-size:1.2rem;padding:.75rem 1.5rem;background:linear-gradient(160deg,#fff,rgba(243,239,255,.92));box-shadow:0 20px 36px -20px rgba(30,24,80,.55),inset 0 1px 0 #fff}
+body.look-B .web:not(.docked) .node.action>button{background:linear-gradient(135deg,#7052F5,#3F62E8)}
+.orbit{position:absolute;inset:0;z-index:1;transition:opacity .45s}
+.web.docked .orbit{opacity:0;visibility:hidden}
+.orbit button{position:absolute;padding:0;border:0;background:none;cursor:pointer;border-radius:16px;animation:orbit-bob 11s ease-in-out infinite alternate;animation-delay:var(--d)}
+.orbit img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 34px 54px -26px rgba(24,18,70,.55);transition:transform .35s}
+.orbit .cut img{box-shadow:none;filter:drop-shadow(0 24px 26px rgba(24,18,70,.38))}
+.orbit button:hover img{transform:scale(1.04)}
+.orbit button:focus-visible{outline:2px dashed var(--ink);outline-offset:4px}
+@keyframes orbit-bob{from{translate:0 -6px}to{translate:0 8px}}
+
+/* C. Big words: the names are the design */
+body.look-C{--orb:clamp(140px,15vw,230px)}
+body.look-C::before{background:radial-gradient(60% 70% at 12% 8%,rgba(132,98,255,.55),transparent 70%),radial-gradient(60% 70% at 92% 96%,rgba(92,180,255,.55),transparent 70%),radial-gradient(42% 46% at 88% 4%,rgba(255,150,210,.42),transparent 70%)!important}
+body.look-C .web:not(.docked) .node>button{font:700 clamp(2rem,5vw,4.6rem)/1 Arimo,Arial,sans-serif;letter-spacing:-.025em;padding:.1em .12em;border:0;background:none;box-shadow:none;backdrop-filter:none;color:var(--ink);border-radius:12px}
+body.look-C .web:not(.docked) .node>button:hover{box-shadow:none;transform:translateY(-4px)}
+body.look-C .web:not(.docked) .node.action>button{background:linear-gradient(100deg,#6243EE,#2F55DE);-webkit-background-clip:text;background-clip:text;color:transparent}
+body.look-C .web:not(.docked) .node .hint{font-size:1.02rem;margin-top:.1rem}
+
+@media (max-width:700px){
+  body.look .mark{font-size:1.3rem;white-space:nowrap} body.look .mark small{font-size:.88rem;margin-left:.2rem}
+  body.look .web:not(.docked) .node .hint{font-size:.82rem}
+  body.look-A .web:not(.docked) .node>button,body.look-B .web:not(.docked) .node>button{font-size:1rem;padding:.65rem 1.05rem}
+  body.look-A{--orb:150px} body.look-B{--orb:130px} body.look-C{--orb:124px}
+  body.look .panel .hero img{height:230px}
+  .orbit .wide-only{display:none}
+  .orbit button:nth-child(4){top:84%!important;left:66%!important;width:84px!important} .orbit button:nth-child(6){top:87%!important;left:10%!important;width:76px!important}
+  .lookbar{top:auto;bottom:8px;font-size:.74rem} .lookbar a{padding:.4rem .6rem}
+}
+@media (prefers-reduced-motion:reduce){.orbit button{animation:none}}

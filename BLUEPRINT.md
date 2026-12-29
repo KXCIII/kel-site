@@ -26,7 +26,7 @@ Status: ⬜ Not started · 🟡 In progress · 🔒 Locked
 | 13 | **SEO & Social Sharing** | 🔒 Locked | 90% | — (Google Business Profile, headshot for the card on the Register) |
 | 14 | **Tech, Hosting & Domain** | 🔒 Locked | 92% | — (domain purchase, Node.js, form service, go-live on the Register) |
 | 15 | **Updates & Maintenance** | 🔒 Locked | 92% | — (overseer and editing guide on the Register) |
-| 16 | **Launch Plan & Success Measures** | 🟡 In progress | ~75% | Round 1 answers |
+| 16 | **Launch Plan & Success Measures** | 🟡 In progress | ~92% | Kel's confidence to lock |
 
 ---
 
@@ -1474,7 +1474,24 @@ What it covers: the order of everything from here to launch, who does what, and 
 
 _Cloudflare's counter shows page visits, not button clicks, so calls and inquiries are counted where they arrive._
 
-_Open for Kel: rough launch timing · who sees it first · where to share it._
+_Answered in round 2._
+
+### 🟡 Round 2 (2026-12-28)
+- **Two-step launch:** yes (Kel).
+- **Target:** public launch by the end of January 2027, earlier if ready. A target, not permission: going live still needs Kel's yes (§2c).
+- **First eyes:** Kel's friends and family, 3–5 of them. At least one should be someone who has never heard of the project.
+- **Where to share:** LinkedIn (reaches brands and businesses) · public TikTok (the intro video fits here) · private Instagram (friends, word of mouth).
+- **Headshot:** Kel gets a haircut this week, then takes it.
+
+| Week | What happens |
+|---|---|
+| **Dec 28 – Jan 3** | Lock Section 16 · headshot · Calendly, business email, phone · Kel approves the build plan |
+| **Jan 4 – 10** | Build; Kel looks at pages as they finish |
+| **Jan 11 – 17** | Final review: thumb test, VoiceOver, full checklist, fresh reviewer · go-live decision |
+| **Jan 18 – 24** | On Kel's yes: accounts, domain, connect, test · quiet week with friends and family |
+| **Jan 25 – 31** | Fix what they found · public launch |
+
+_The donut shop work joins the site once it's done and the owner says yes; the launch doesn't wait for it._
 
 ---
 

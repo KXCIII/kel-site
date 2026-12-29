@@ -107,3 +107,13 @@ body.v9{--talk:#5B34F2;--talk-ink:#fff;--on:#14151A;--on-ink:#fff;--type:var(--p
 .v9[data-c="32"],.sw[data-c="32"]{--g:linear-gradient(135deg,#174C9F,#1F5FBF 52%,#5C43C4);--ground:#1F5FBF;--talk:#FFC93C;--talk-ink:#14151A}
 .v9.v9.dark[data-t="2"]{--talk:#fff;--on:#FFDA3D}
 .v9.v9.dark[data-t="3"]{--talk:#CFF56A}
+
+/* Blue fading to light: white signature on the blue, dark text where it gets light, navy buttons that show up on both */
+.v9[data-c="33"],.sw[data-c="33"]{--g:linear-gradient(180deg,#1F5FBF 30%,#BFDCFF);--ground:#1F5FBF;--talk:#FFC93C;--talk-ink:#14151A}
+.v9[data-c="34"],.sw[data-c="34"]{--g:linear-gradient(180deg,#1F5FBF 30%,#FFFFFF);--ground:#1F5FBF;--talk:#FFC93C;--talk-ink:#14151A}
+.v9.fade .center,.v9.fade footer{--type:#14151A;--sub:#14151A}
+.v9.fade .center{color:#14151A}
+.v9.pal.fade .node:not(.action):not(.current)>button{background:#123A80;border-color:rgba(255,255,255,.7);color:#fff}
+.v9.pal.fade .node:not(.action):not(.current)>button:hover{background:#0D2C63}
+.v9.pal.fade .node.action>button{border:2px solid #123A80}
+.v9.fade :is(.center,footer) :focus-visible,.v9.fade .center:focus-visible{outline-color:#14151A!important}

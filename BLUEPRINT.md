@@ -1677,9 +1677,11 @@ _Open for Kel: 1, 2, 3, or a mix._
 - **The buttons orbit** (Kel): a full circle around the photo instead of a small sway, slowed at Kel's request to one turn in 64 seconds. Labels stay upright. Pauses while you point at a button or Tab to it; still for reduce motion. On phones there's no room beside the photo, so the buttons rest in four spots and move one spot every 6.5 seconds, passing over the photo's edges on the way. Replaces the drift in Section 9.
 - **Backgrounds with a meaning** (Kel asked for money, success, collaboration, creativity; backgrounds only, not buttons): Money `#0B5D3B`, Success `#F2B632`, Collaboration `#1F5FBF`, Creativity `#5A2A9E`, All four blended `#0B5D3B → #1F5FBF → #5A2A9E` with gold Let's Talk `#FFC93C`. Calculated text contrast 6:1 or better.
 - **✅ Background color family: Collaboration blue `#1F5FBF`** (Kel: "the one"), replacing the Ocean pick. Solid or gradient still to choose: Blue gradient `#123A80 → #1F5FBF → #2C71D0` (lowest white-text contrast 4.79:1), Blue to teal (ends `#0E7A90`, 4.99:1), Blue to violet (ends `#5C43C4`, 6.09:1). Let's Talk is gold `#FFC93C` on all of them.
+- **Two fading blues added (Kel asked):** Blue to light blue (`#1F5FBF → #BFDCFF`) and Blue to white (`#1F5FBF → #FFFFFF`), top to bottom, solid blue for the top 30%. White signature; dark title and footer; navy `#123A80` buttons; captions switch between white and black as they circle. Measured on Blue to white over a full turn at 1440×900: title 9:1, captions as low as 4.43:1 for a moment at the switch. **If Kel picks one, fix that dip before the build** (WCAG AA needs 4.5:1).
 - These replace violet and frosted glass (Section 7). Section 7 gets rewritten once the button color is picked.
 
 ## Change Log
+- 2026-12-28: Final Design round 10: added Blue to light blue and Blue to white backgrounds to compare.
 - 2026-12-28: Final Design round 10: Kel picked Collaboration blue for the background; three gradient versions added to compare with the solid.
 - 2026-12-28: Final Design round 10: "The Campaigns", signature moved left, buttons orbit the photo, and five backgrounds for money, success, collaboration, and creativity.
 - 2026-12-28: Final Design round 10: twelve solid background colors added at Kel's request, including two sage greens. Background color open again until Kel picks.

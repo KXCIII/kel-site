@@ -24,7 +24,7 @@ Status: ⬜ Not started · 🟡 In progress · 🔒 Locked
 | 11 | **Copy**: the words on every page | 🔒 Locked | 92% | — (proof pieces, The Fun soft line on the Register) |
 | 12 | **Mobile & Accessibility** | 🔒 Locked | 90% | — (VoiceOver test on the Register) |
 | 13 | **SEO & Social Sharing** | 🔒 Locked | 90% | — (Google Business Profile, headshot for the card on the Register) |
-| 14 | **Tech, Hosting & Domain** | 🟡 In progress | ~75% | Round 1 answers |
+| 14 | **Tech, Hosting & Domain** | 🟡 In progress | ~88% | Domain pick |
 | 15 | **Updates & Maintenance** | 🟡 | ~75% | Confirm workflow |
 | 16 | **Launch Plan & Success Measures** | ⬜ | — | Everything above |
 
@@ -1384,7 +1384,14 @@ What it covers: what the real site is built with, where it will live, and which 
 | **Old site** | ReadyMag stays up until the new site is live and checked, then Kel decides when to cancel | No gap where the address shows nothing |
 | **References on the form** | "Share a link" field at launch instead of uploads | Works on free form plans; nothing to store |
 
-_Open for Kel: domain, ReadyMag plan, share-a-link, OK on Astro + Cloudflare as the plan._
+_Answered in round 2._
+
+### 🟡 Round 2 (2026-12-28)
+- **Astro + Cloudflare Pages:** yes (Kel).
+- **ReadyMag:** free and never finished, so nothing to save or cancel. It simply gets replaced at go-live.
+- **References field:** decide when the form is set up (Register). "Share a link" stays the suggestion.
+- **GitHub's part:** GitHub stores the code and its history. Cloudflare reads from GitHub and serves the site, so a saved change to the main version can update the live site by itself. GitHub's own hosting (Pages) stays off.
+- **Domain:** Kel feels the full-name .com may be too long and likes a short form, **kelatta.com**. Checked 2026-12-28 in the official .com registry: kelatta.com has no registration. _Claude's pick: kelatta.com as the main address, with the full-name .com forwarding to it. Kel to confirm. Buying waits for Kel's go-ahead (§2c)._
 
 ---
 

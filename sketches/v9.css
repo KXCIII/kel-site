@@ -133,3 +133,10 @@ body.v9{--talk:#5B34F2;--talk-ink:#fff;--on:#14151A;--on-ink:#fff;--type:var(--p
 .v9.pal.fade[data-c="33"] .node.action>button{background:#14151A;border-color:#14151A;color:#fff;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:0 14px 26px -14px rgba(5,15,45,.8)}
 .v9.pal.fade[data-c="33"] .node.action>button:hover{background:#000;border-color:#000}
 .v9.pal.fade[data-c="33"] .node.action.current>button{box-shadow:0 0 0 3px #1F5FBF,0 0 0 6px #fff}
+
+/* "Page you're on" options on solid blue (sketch only): 1 light blue, 2 black, 3 white outline, 4 mint, 5 yellow */
+.v9.v9.dark[data-c="27"][data-o="1"]{--on:#BFDCFF;--on-ink:#14151A}
+.v9.v9.dark[data-c="27"][data-o="2"]{--on:#14151A;--on-ink:#fff}
+.v9.v9.dark[data-c="27"][data-o="3"]{--on:#fff;--on-ink:#fff}
+.v9.v9.dark[data-c="27"][data-o="4"]{--on:#B8F2D6;--on-ink:#14151A}
+.v9.pal.dark[data-c="27"][data-o="3"] .node.current:not(.action)>button{background:transparent;color:#fff;border-color:#fff;box-shadow:0 0 0 2px #fff}

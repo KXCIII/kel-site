@@ -413,6 +413,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vujahday+Script&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arizonia&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yellowtail&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mr+De+Haviland&display=swap">
 <link rel="stylesheet" href="v9.css">
 </head>
 <body>
@@ -912,8 +913,8 @@
   (function(){
     window.LOOK={rx:470,ry:235,prx:.34,pry:236,pcy:62,pang:[-64,50,114,217]};
     const q=new URLSearchParams(location.search), B=document.body, note=document.querySelector('.note'); B.classList.add('v9');
-    const C=['Original','Violet','Ocean','Plum','Morning','Midnight','Orchid','Aurora','Emerald','Smoke','Lagoon','Blush','Golden'], LIGHT=[0,4,10,11,12], SIG=['First match','Allura','Arizonia','Yellowtail'];
-    let c=Math.max(0,Math.min(C.length-1,+q.get('color')||0)), g=Math.max(1,Math.min(4,+q.get('sig')||1));
+    const C=['Original','Violet','Ocean','Plum','Morning','Midnight','Orchid','Aurora','Emerald','Smoke','Lagoon','Blush','Golden'], LIGHT=[0,4,10,11,12], SIG=['First match','Allura','Arizonia','Yellowtail','Mr De Haviland'];
+    let c=Math.max(0,Math.min(C.length-1,+q.get('color')||0)), g=Math.max(1,Math.min(5,+q.get('sig')||1));
     note.innerHTML='<div class="row"><span>Color:</span>'+C.map((n,i)=>`<button data-c="${i}"><span class="sw" data-c="${i}"></span>${n}</button>`).join('')+'</div><div class="row"><span>Signature:</span>'+SIG.map((n,i)=>`<button data-s="${i+1}">${n}</button>`).join('')+'<a href="color-board.html">See them all at once</a></div>';
     const set=()=>{ B.dataset.c=c; B.dataset.sig=g; B.classList.toggle('solid',c>0); B.classList.toggle('dark',!LIGHT.includes(c));
       note.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c?+b.dataset.c===c:+b.dataset.s===g)); };

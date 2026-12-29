@@ -1662,7 +1662,7 @@ _Open for Kel: 1, 2, 3, or a mix._
 **Checked:** 1440, 1280 x 680, 768, 375, and 320 wide; a node click; no sideways scroll at 320. Not checked: keyboard and measured contrast on the new gradients.
 
 **More options (Kel asked, 2026-12-28)**
-- **Signatures:** Kel likes Allura (16), Arizonia (19), and Yellowtail (6). They join the first match (Vujahday Script); the two earlier alternates are dropped.
+- **Signatures:** Kel likes Allura (16), Arizonia (19), Yellowtail (6), and Mr De Haviland (13). They join the first match (Vujahday Script); the two earlier alternates are dropped.
 - **Gradients, now 12 plus the original.** Dark: Violet, Orchid, Plum, Midnight, Aurora, Ocean, Emerald, Smoke. Light: Morning, Lagoon, Blush, Golden.
 - **Calculated contrast on the gradient colors:** page text at least 5.1:1 on all 12; the Let's Talk label at least 7.2:1.
 - **All together:** `sketches/color-board.html` (click one to open it full size).

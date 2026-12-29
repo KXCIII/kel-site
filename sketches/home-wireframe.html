@@ -422,7 +422,7 @@
 </header>
 
 <main>
-  <h1 class="sr-only" id="home-h1">Kel, Multicreative Artist: copywriting, content creation, hosting and writing</h1>
+  <h1 class="sr-only" id="home-h1">Kel, Multicreative Artist: copywriting, content creation, hosting, and writing</h1>
   <div class="web" id="web">
     <svg id="lines" aria-hidden="true"></svg>
     <a class="center" id="center" href="?p=about" aria-label="The Individual: about Kel">
@@ -446,13 +446,13 @@
   // Type preview: add ?font=A–E to the address (Section 6; E is the chosen blend)
   (function(){
     const k=(new URLSearchParams(location.search).get('font')||'E').toUpperCase(); if(!'ABCDE'.includes(k)) return; // default: Blend E (Section 6)
-    const G='https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..800,100,1&family=Instrument+Sans:wght@400..700&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&display=swap';
+    const G='https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..800,100,1&family=Arimo:wght@700&family=Instrument+Sans:wght@400..700&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&display=swap';
     // one request per family: Fontshare drops families when they're combined
     const F=['general-sans@400,500,600,700','clash-display@600','satoshi@400,500,700'].map(f=>'https://api.fontshare.com/v2/css?f[]='+f+'&display=swap');
     [G,...F].forEach(h=>{const l=document.createElement('link');l.rel='stylesheet';l.href=h;document.head.appendChild(l);});
     const T={A:['"Fraunces",serif;font-variation-settings:"SOFT" 100,"WONK" 1;font-weight:650','"Instrument Sans",sans-serif'],B:['"Bricolage Grotesque",sans-serif;font-weight:750;font-stretch:80%','"Bricolage Grotesque",sans-serif'],
              C:['"General Sans",sans-serif;font-weight:600','"General Sans",sans-serif'],D:['"Clash Display",sans-serif;font-weight:600','"Satoshi",sans-serif'],E:['"General Sans",sans-serif;font-weight:600','"General Sans",sans-serif']}[k];
-    const disp = (k==='E'||k==='D') ? '"Clash Display",sans-serif;font-weight:600' : T[0];
+    const disp = k==='E' ? '"Arimo",Arial,sans-serif;font-weight:700' : k==='D' ? '"Clash Display",sans-serif;font-weight:600' : T[0]; // headlines: Arimo (Kel, 2026-12-28; was Clash Display)
     const st=document.createElement('style');
     st.textContent=`body{font-family:${T[1]}} .node>button{font-family:${T[0]}} .mark,.panel h1,.panel .statement{font-family:${disp}} .mark small{font-family:${T[1]};font-weight:400}`;
     document.head.appendChild(st);

@@ -23,7 +23,7 @@ Status: ⬜ Not started · 🟡 In progress · 🔒 Locked
 | 10 | **Functionality**: booking, inquiry form, filters, embeds, analytics | 🔒 Locked | 90% | — (email, phone, Calendly setup, form service on the Register) |
 | 11 | **Copy**: the words on every page | 🔒 Locked | 92% | — (proof pieces, The Fun soft line on the Register) |
 | 12 | **Mobile & Accessibility** | 🔒 Locked | 90% | — (VoiceOver test on the Register) |
-| 13 | **SEO & Social Sharing** | 🟡 In progress | ~82% | Kel's picks: search words, card, headline font OK |
+| 13 | **SEO & Social Sharing** | 🟡 In progress | ~90% | Kel's OK on the other pages' search text |
 | 14 | **Tech, Hosting & Domain** | 🟡 | ~70% | Confirm host |
 | 15 | **Updates & Maintenance** | 🟡 | ~75% | Confirm workflow |
 | 16 | **Launch Plan & Success Measures** | ⬜ | — | Everything above |
@@ -1337,13 +1337,13 @@ _Claude's picks: name **A**, `Kelvin “Kel” Attabuatsi | Content Creator & Co
 **Hidden search text (Claude's drafts, for Kel to approve).** "Designer" is gone.
 | Page | Title | Description |
 |---|---|---|
-| Home | Kelvin “Kel” Attabuatsi \| Content Creator & Copywriter | Content creator, copywriter, and MC in Orange County, CA, working locally and remotely. Creativity with strategy behind it. Book a 20-minute intro call. |
+| Home ✅ | Kelvin “Kel” Attabuatsi \| Copywriter & Creative Strategist | Copywriter, creative strategist, and MC in Orange County, CA. Ideas, campaigns, and content for small businesses, brands, and events. Book a 20-minute intro call. |
 | Services | Copywriting, Content & MC Services in Orange County \| Kel | Taglines, campaign ideas, content plans, event hosting, and writing for small businesses, brands, and events in Orange County, CA, and remotely. |
 | Campaigns | Ad Campaigns \| Kelvin Attabuatsi, Copywriter | Ads, start to finish. Spec campaigns for PlayStation and Tayst Coffee Roaster, written by Kelvin Attabuatsi. |
 | PlayStation | PlayStation Spec Campaign \| Kelvin Attabuatsi, Copywriter | "No changes. Just improvements." A 2023 spec campaign across print, out of home, and a VR event. Copy by Kelvin Attabuatsi, creative direction by Aimee Hernandez. |
 | Tayst | Tayst Coffee Spec Campaign \| Kelvin Attabuatsi, Copywriter | "Don't give up your seat." A 2024 spec campaign for Tayst Coffee Roaster. Copy by Kelvin Attabuatsi, creative direction by Aimee Hernandez. |
 | The Fun | The Fun: Spec Ads \| Kelvin Attabuatsi, Copywriter | Quick ideas that keep the creative juices flowing: spec work for Dove, Taco Bell, and four movie posters. |
-| The Individual | About Kelvin “Kel” Attabuatsi \| Multicreative Artist | Who says you can't do it all? Meet Kel, a copywriter, content creator, and MC in Orange County, CA. |
+| The Individual | About Kelvin “Kel” Attabuatsi \| Multicreative Artist | Who says you can't do it all? Meet Kel, a copywriter, creative strategist, and MC in Orange County, CA. |
 | Let's Talk | Book a Call or Send an Inquiry \| Kel | Book a 20-minute video call or tell me about your project in writing. Either way, I reply within one business day. |
 
 **For Section 14 (build):** each page needs its own real address (`/services`, `/campaigns/playstation`), not the sketch's `?p=` links, so Google and link previews can read each page separately.
@@ -1357,9 +1357,17 @@ _Claude's picks: name **A**, `Kelvin “Kel” Attabuatsi | Content Creator & Co
 - **Headline font:** side-by-side of Clash Display and the plain backup added to the mockup so Kel can see what the bug changed. _Awaiting Kel's OK on the real font._
 - **Pause/Play button removed from The Fun (Kel).** The Dove animation loops on its own. Trade-off: this steps back from one WCAG AA rule (2.2.2: motion longer than 5 seconds needs a way to pause it). What still covers it: reduce motion keeps it still, and the expanded view has full video controls.
 
+### ✅ Round 3 (2026-12-28): Kel's picks
+- **Search title (B):** `Kelvin “Kel” Attabuatsi | Copywriter & Creative Strategist`. Replaces "Content Creator first, Copywriter second" from Section 1. "Content" stays in the descriptions, and Content Creation is still a service. Kel will build out the strategy side over time.
+- **Share card (D):** tagline + headshot. Card B stands in if the site is ready before the photo.
+- **Headline font (Section 6, reopened on purpose):** Kel prefers the plain backup. That was Helvetica, which only exists on Apple devices, so headlines use **Arimo Bold**, a free font with the same line widths that can be hosted with the site. Comparison: `sketches/headline-compare.html`. Applied to the "Kel" wordmark, page titles, and statement headlines; General Sans is unchanged.
+- _Left to lock: Kel's look at the other seven pages' search text (table in round 1)._
+
 ---
 
 ## Change Log
+- 2026-12-28: **Section 6 (changed on purpose, Kel):** headline font is Arimo Bold instead of Clash Display. Kel preferred the plain look the font bug had been showing.
+- 2026-12-28: **Section 1 (changed on purpose, Kel):** search wording is Copywriter & Creative Strategist (was Content Creator first, Copywriter second).
 - 2026-12-28: **Section 12 (changed on purpose, Kel):** the Pause/Play button on looping videos is removed. Known exception to WCAG 2.2.2; reduce motion and the expanded view's controls remain.
 - 2026-12-28: **Section 1 (changed on purpose, Kel):** search titles use "Kelvin “Kel” Attabuatsi" instead of "Kel".
 - 2026-12-24: **Section 12 Mobile & Accessibility locked** (both ≥90%). Audit fixes applied; Back/Close moved into one sticky top bar.

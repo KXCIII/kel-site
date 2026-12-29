@@ -106,8 +106,9 @@ MCP connectors link Claude to outside services (calendars, hosts, design tools).
 - Pair creativity with results (the both-sides-of-the-brain idea).
 
 **Search wording** (hidden page titles and descriptions)
-- Primary: **Content Creator**. Secondary: **Copywriter**. The visible title stays "Multicreative Artist".
-- Name in page titles: `Kelvin “Kel” Attabuatsi | …` (Kel, 2026-12-28). The words after it are being picked in Section 13; until then `Content Creator & Copywriter`.
+- **Copywriter & Creative Strategist** (Kel, 2026-12-28; was Content Creator first). "Content" and "MC" appear in the descriptions. The visible title stays "Multicreative Artist".
+- Home page title: `Kelvin “Kel” Attabuatsi | Copywriter & Creative Strategist`. Every page's title and description: BLUEPRINT Section 13.
+- Share card: tagline + headshot on the violet glass (card D).
 
 **Approved bio:** About uses **Kel's original write-up** (Kel, 2026-12-23; text in BLUEPRINT.md Section 11, round 3). The Section 1 "Version B" bio stays on file.
 
@@ -185,10 +186,10 @@ MCP connectors link Claude to outside services (calendars, hosts, design tools).
   - **Reference sketch:** `sketches/home-wireframe.html` (v7.3).
 - **Typeface 🔒 (Section 6, locked 2026-12-19): Blend E**
   - **General Sans** (Indian Type Foundry / Fontshare) for everything day-to-day: nodes, menu, buttons, body, captions, labels.
-  - **Clash Display** (same foundry) only for: the "Kel" wordmark, page titles, and big statement headlines (case-study titles, the About headline). Short lines only.
+  - **Arimo Bold** _(Kel, 2026-12-28; was Clash Display)_ only for: the "Kel" wordmark, page titles, and big statement headlines (case-study titles, the About headline). Short lines only.
   - Scale: statement 2.4→4.5rem · page title 2→3.2rem · section heading 1.3→1.6rem (General Sans 600) · body 1→1.125rem (400, line height 1.5, lines under ~70 characters) · nodes/buttons/menu 0.95→1rem (600) · labels/captions 0.82→0.88rem (500).
   - Sentence case everywhere; never all caps. No accenting a single word in a headline.
-  - Fonts are self-hosted with the site (free commercial license); no third-party font requests.
+  - Fonts are self-hosted with the site (free commercial license; confirm Arimo's license file at build); no third-party font requests.
   - Reference: `sketches/type-compare.html` (option E), `home-wireframe.html?font=E`.
 - **Color 🔒 (Section 7, locked 2026-12-19): Glass violet, with life**
   - **Base** white `#FFFFFF` with soft light drifting behind everything: violet `rgba(140,108,255,.42)`, sky `rgba(110,195,255,.40)`, pink `rgba(255,160,214,.30)`, pale sky `rgba(160,230,255,.30)`. Slow (~24 s), never hard color blocks.

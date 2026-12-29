@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Section 6 sketch: headline font</title>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,600&display=swap">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=switzer@600,700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arimo:wght@700&family=Inter:wght@700&display=swap">
+<style>
+  body{margin:0;font:400 1rem/1.5 "General Sans",sans-serif;color:#14151A;background:#fff}
+  main{max-width:1000px;margin:auto;padding:2rem 1.25rem 4rem}
+  h1{font-size:1.5rem;margin:0 0 .3rem} main>p{color:#565960;margin:0 0 2rem;max-width:68ch}
+  h2{font-size:1rem;margin:2.2rem 0 .5rem}
+  .big{font-size:clamp(1.9rem,4.5vw,3rem);line-height:1.05;font-weight:700}
+  .big+.big{margin-top:.9rem}
+</style></head><body><main>
+<h1>Headline font</h1>
+<p>The first is the backup you liked. It only exists on Apple devices, so the others are free fonts that can travel with the site.</p>
+</main><script>
+[['The one you liked (Helvetica, Apple devices only)','Helvetica,Arial',700],['Switzer','Switzer',700],['Arimo','Arimo',700],['Inter','Inter',700]].forEach(([n,f,w])=>{
+ const s=document.createElement('section'); s.innerHTML=`<h2>${n}</h2>`+['Who says you can’t do it all?','PlayStation: Timelessly ahead.','Kel'].map(t=>`<div class="big" style='font-family:${f};font-weight:${w}'>${t}</div>`).join(''); document.querySelector('main').append(s);});
+</script></body></html>

@@ -480,7 +480,7 @@
   const SPEC=b=>`Spec campaign. Not affiliated with or produced for ${b}.`; // credits already sit in the facts row
   // one soft line per page, in Kel's voice (placeholder wording until Section 11); the header button is the one Book a call
   const SOFT={campaigns:['From idea to campaign.','Let\'s bring it to life.'],playstation:['','Let\'s talk.'],tayst:['','Let\'s talk.'],
-              fun:['Got a wild idea?','Let\'s bring it to life.'],about:['','Let’s create!']};
+              fun:['Got a wild idea?','Let\'s run with it.'],about:['','Let’s create!']};
   const YT='https://i.ytimg.com/vi/t_7AbjAEJAU/hqdefault.jpg';
   const PAGES={
     services:{t:'Services',custom:'services'},
@@ -612,9 +612,10 @@
   let funView=(new URLSearchParams(location.search).get('fun')||'B').toUpperCase(); if(!'ABCD'.includes(funView)) funView='B'; // Kel picked B Shelf (2026-12-23); ?fun=A|C|D still shows the others
   const esc=t=>t.replace(/"/g,'&quot;');
   const media=(src,alt,cls)=>/\.mp4$/.test(src)?`<video class="${cls}" src="${src}" autoplay muted loop playsinline aria-label="${esc(alt)}"></video>`:`<img class="${cls}" src="${src}" alt="${esc(alt)}" loading="lazy">`;
-  const tile=f=>`<button class="ftile" data-fun="${f.id}">${media(f.cover,f.t,'cv')}<span class="ft">${f.t}</span><span class="fl2">${f.line}</span></button>`;
+  const FN=new URLSearchParams(location.search).get('new')==='1'; if(FN) document.body.classList.add('fn'); // proposed The Fun layout, waiting for Kel's yes
+  const tile=f=>`<button class="ftile" data-fun="${f.id}">${FN?`<span class="stg">${media(f.cover,f.t,'cv')}</span>`:media(f.cover,f.t,'cv')}<span class="ft">${f.t}</span><span class="fl2">${f.line}</span></button>`;
   function renderFun(){
-    const head=`<button class="close" data-close aria-label="Close and go back to the nucleus">Close</button><h1>The Fun</h1>`;
+    const head=`<button class="close" data-close aria-label="Close and go back to the nucleus">Close</button><h1>${FN&&funItem?FUN.find(f=>f.id===funItem).t:'The Fun'}</h1>`;
     const tail=`<p class="cap" style="margin-top:1.6rem">${PAGES.fun.spec}</p><p class="soft">${SOFT.fun[0]} <button class="pill" data-go="talk#book">${SOFT.fun[1]}</button></p>`;
     if(funItem) return head+renderFunItem(FUN.find(f=>f.id===funItem))+tail;
     const sw=`<div class="fun-switch" aria-label="Sketch only: compare layouts">Sketch only, compare layouts: ${['A Wall','B Shelf','C Spotlight','D Float'].map(x=>`<button data-funview="${x[0]}" aria-pressed="${x[0]===funView}">${x}</button>`).join('')}</div>`;
@@ -631,6 +632,9 @@
       <div><h2>${f.t}</h2><p class="sl">${f.line}</p><button class="ghost" data-fun="${f.id}">See ${f.posters?'all four posters':f.mic?'the clip':'the work'}</button></div></div>`; }
   // Posters: one at a time, write-up beside it, arrows flip in place (no scrolling)
   function posterRow(f,i){ const n=f.pieces.length, [src,cap,wu]=f.pieces[i];
+    if(FN) return `<div class="fn-item"><div class="fn-poster"><button class="zoom" data-zoom="${src}" data-cap="${esc(cap)}" aria-label="Expand: ${esc(cap)}"><img src="${src}" alt="${esc(cap)}"></button>
+      <div class="fn-nav"><button data-pstep="${(i-1+n)%n}" aria-label="Previous poster">‹</button><span class="car-count">${i+1} / ${n}</span><button data-pstep="${(i+1)%n}" aria-label="Next poster">›</button></div></div>
+      <div class="fn-text"><h2>${cap}</h2><p>${wu}</p><p class="cap">${f.credit}</p></div></div>`;
     return `<figure class="poster-row"><button class="zoom" data-zoom="${src}" data-cap="${esc(cap)}" aria-label="Expand: ${esc(cap)}"><img src="${src}" alt="${esc(cap)}"></button>
       <figcaption><h2>${cap}</h2><p>${wu}</p><div class="car-nav" style="justify-content:flex-start;margin-top:1.2rem"><button data-pstep="${(i-1+n)%n}" aria-label="Previous poster">‹</button><span class="car-count">${i+1} / ${n}</span><button data-pstep="${(i+1)%n}" aria-label="Next poster">›</button></div></figcaption></figure>`; }
   function renderFunItem(f){
@@ -640,6 +644,7 @@
     else if(f.mic) body=`<figure class="svc-proof"><button class="proof" data-play="t_7AbjAEJAU"><img src="${YT}" alt="Boiler Room LA: heds"></button><figcaption>Boiler Room LA: heds, starting at my intro · click to play</figcaption></figure>`;
     else body=`<div class="carousel"><div class="track" tabindex="0" aria-label="The work: swipe or use the arrows">${f.pieces.map(([src,cap])=>`<figure class="slide fl"><button class="img zoom" data-zoom="${src}" data-cap="${esc(cap)}" aria-label="Expand: ${esc(cap)}">${media(src,cap,'')}</button><figcaption>${cap}</figcaption></figure>`).join('')}</div>
         <div class="car-nav"><button data-car="-1" aria-label="Previous piece">‹</button><span class="car-count">1 / ${f.pieces.length}</span><button data-car="1" aria-label="Next piece">›</button></div></div>`;
+    if(FN) return (f.posters?body:`<div class="fn-item">${body}<div class="fn-text"><p>${f.wu.split('<br><br>').join('</p><p>')}</p><p class="cap">${f.credit}</p></div></div>`)+`<div class="end"><button class="pill" data-fun="${nx.id}">Next: ${nx.t}</button></div>`;
     return `<h2 style="font-size:clamp(1.5rem,3.4vw,2.2rem);margin:.2rem 0 1rem">${f.t}</h2>${body}
       ${f.wu?`<p class="wu">${f.wu}</p>`:''}${f.credit?`<p class="cap" style="margin-top:.8rem">${f.credit}</p>`:''}
       <div class="end"><button class="pill" data-fun="${nx.id}">Next: ${nx.t}</button></div>`;
@@ -951,7 +956,7 @@
     let c=Math.max(0,Math.min(C.length-1,+(q.get('color')??27)||0)), g=Math.max(1,Math.min(5,+q.get('sig')||5));
     const TALK=[], ON=['Light blue','Black','White outline','Mint','Yellow']; let o=Math.max(1,Math.min(5,+q.get('on')||3)); let k=Math.max(1,Math.min(2,+q.get('talk')||2));
     const SHOW=[27];
-    note.innerHTML='<div class="row"><span>Background:</span>'+SHOW.map(i=>`<button data-c="${i}"><span class="sw" data-c="${i}"></span>${i===27?'Solid blue (your pick)':C[i].replace(' solid','')}</button>`).join('')+'</div><div class="row">'+TALK.map((n,i)=>`<button data-t="${i+1}">${n}</button>`).join('')+'</div>';
+    note.innerHTML='<div class="row"><span>Background:</span>'+SHOW.map(i=>`<button data-c="${i}"><span class="sw" data-c="${i}"></span>${i===27?'Solid blue (your pick)':C[i].replace(' solid','')}</button>`).join('')+'<span>The Fun:</span><a href="?p=fun">Today</a><a href="?p=fun&new=1">Proposed</a></div><div class="row">'+TALK.map((n,i)=>`<button data-t="${i+1}">${n}</button>`).join('')+'</div>';
     const set=()=>{ const dark=!LIGHT.includes(c); B.dataset.c=c; B.dataset.sig=g; B.dataset.t=k; B.dataset.o=o; B.classList.toggle('solid',c>0); B.classList.toggle('flat',c>12); B.classList.toggle('fade',c>32); B.classList.toggle('dark',dark);
       note.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c?+b.dataset.c===c:b.dataset.o?+b.dataset.o===o:+b.dataset.t===k)); note.querySelectorAll('[data-t],.tl').forEach(b=>b.hidden=!dark); };
     note.addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; if(b.dataset.c) c=+b.dataset.c; else if(b.dataset.o) o=+b.dataset.o; else k=+b.dataset.t; set();

@@ -204,3 +204,29 @@ body.v9.panel-C .slide img,body.v9.panel-C .slide video{height:min(640px,64vh)}
 .sv .svc-detail .clips img{aspect-ratio:16/9!important}
 @media (max-width:700px){.sv .svc-split{grid-template-columns:1fr;gap:1.2rem}.sv .panel .svc-list{flex-wrap:wrap;overflow:visible;gap:.5rem}.sv .panel .svc-tab{border:1.5px solid var(--line);border-radius:999px;padding:.4rem .8rem}.sv .panel .svc-tab[aria-selected="true"]{border-color:#1F5FBF;box-shadow:none}}
 @media (max-width:480px){.sv .sv-two{grid-template-columns:1fr}}
+
+/* Proposed The Fun layout (?p=fun&new=1, waiting for Kel's yes) */
+.fn .ftile{padding:.7rem .7rem 1.1rem;display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch}
+.fn .ftile .stg{display:grid;place-items:center;aspect-ratio:1;background:#E9EFF9;border-radius:14px;overflow:hidden;padding:1rem}
+.fn .panel .ftile .stg .cv{width:100%;height:100%;min-height:0;aspect-ratio:auto;object-fit:contain;background:none;border-radius:0;box-shadow:none}
+.fn .ftile .stg img[src*="tb-packets"]{clip-path:inset(4.4%)} /* trims only the file's white border */
+.fn .ftile .stg video.cv{mix-blend-mode:multiply} /* the Dove clip has a white background */
+.fn .ftile .ft{font-size:1.12rem;margin-top:.85rem}
+.fn .ftile .fl2{font-size:.95rem}
+@media (min-width:701px){.fn .fun-shelf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.3rem;overflow:visible}.fn .shelf-nav{display:none}}
+@media (max-width:700px){.fn .fun-shelf .ftile{flex-basis:80%}.fn .shelf-nav{display:none}}
+.fn .fn-item{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:2.4rem;align-items:center;margin-top:1.2rem}
+.fn .fn-item .carousel{--ch:min(400px,46vh);min-width:0}
+.fn .fn-item .carousel .slide :is(img,video){box-shadow:none;max-height:var(--ch)}
+.fn .fn-text p{margin:0 0 1rem;line-height:1.6;color:var(--ink)}
+.fn .fn-text h2{margin:0 0 .6rem;font-size:1.4rem;line-height:1.25}
+.fn .fn-text .cap{color:var(--mid);margin:0}
+.fn .fn-poster{position:relative;text-align:center}
+.fn .fn-poster .zoom{border:0;padding:0;background:none;cursor:zoom-in}
+.fn .fn-poster img{display:block;height:min(440px,50vh);width:auto;border-radius:14px;box-shadow:0 26px 50px -30px rgba(20,21,26,.55)}
+.fn .fn-nav{margin-top:.7rem;font-weight:600}
+.fn .panel .fn-nav button{position:absolute;top:calc(min(440px,50vh)/2);transform:translateY(-50%);width:3.25rem;height:3.25rem;border:0;border-radius:50%;background:#1F5FBF;color:#fff;font-family:inherit;font-weight:600;font-size:1.9rem;display:grid;place-items:center;padding:0 0 .16em;cursor:pointer;box-shadow:0 10px 22px -8px rgba(10,30,80,.6)}
+.fn .panel .fn-nav button:hover{background:#10295C}
+.fn .panel .fn-nav button:focus-visible{outline:3px solid #14151A;outline-offset:3px}
+.fn .fn-nav button:first-child{left:0}.fn .fn-nav button:last-child{right:0}
+@media (max-width:700px){.fn .fn-item{grid-template-columns:minmax(0,1fr);gap:1.2rem}.fn .fn-item .carousel{--ch:260px}.fn .fn-poster img{height:340px}.fn .panel .fn-nav button{top:170px;width:2.9rem;height:2.9rem}}

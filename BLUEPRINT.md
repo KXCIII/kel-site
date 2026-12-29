@@ -82,6 +82,7 @@ _Everything still to review, finish, or revisit, sorted by section. Checked at t
 | **11. Copy** | Page names & button words (currently placeholders) · install Brand Voice | To complete | Section 11 |
 | **13. SEO** | Install SearchFit SEO · local SEO for Orange County | To complete | Section 13 |
 | **Build start** | Install Superpowers, context7, Security Guidance · start the weekly plugin check · ~~set up git + GitHub~~ ✅ 2026-12-23 (private repo `KXCIII/kel-site`); keep a commit at every milestone | To complete | Build start |
+| **14. Tech** | Install Node.js on Kel's Mac (Astro needs it; not installed as of 2026-12-28). Ask Kel first | To do | Build start |
 | **14. Hosting** | Go-live decision (Cloudflare Pages / Netlify). ON HOLD | To review | Completion review |
 | **16. Launch** | Analytics / Search Console connector | To decide | Section 16 |
 | **7. Color** | Revisit the final color and overall look once the real photo and imagery are in (Kel is still a little unsure) | To revisit | End review |

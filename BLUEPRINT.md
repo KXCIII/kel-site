@@ -1688,7 +1688,7 @@ _Open for Kel: 1, 2, 3, or a mix._
 - **✅ Manifesto animation** (Kel, final 2026-12-29): one paragraph, plays once when it comes into view, at a reading pace. Words light up one by one; when it reaches "innovation beyond boundaries." each word is highlighted in white and goes bold. Nothing else is highlighted. Reduce motion shows the finished version.
 - **✅ The Campaigns soft line** (Kel, 2026-12-29): "From idea to campaign. / Let's create yours." (was "Let's make yours.")
 - **✅ Tayst layout:** Kel said "everything else looks good" (2026-12-29).
-- **Proposed Services layout (waiting for Kel's yes),** `?p=services&draft=1`, compared in `sketches/services-before-after.html`: the service name shows once · the chosen service is solid blue · Kel's line is big on navy · who it's for and what you get sit side by side above the proof · proof is uncropped · all four services show at once on phones. Words unchanged.
+- **Proposed Services layout (waiting for Kel's yes),** `?p=services&draft=1`, compared in `sketches/services-before-after.html`: wording and the services list keep the original style (Kel, 2026-12-29: "I don't like how the wording is being highlighted"; the navy box and solid blue service were removed) · who it's for and what you get sit side by side above the proof · proof is uncropped · all four services show at once on phones. Words unchanged.
 - **✅ Work arrows** (Kel): solid blue, at the middle of the picture, one on each side; the count sits below; they loop. Used on the case studies and The Fun's Dove and Taco Bell pages.
 - **Tayst's navy moment:** the navy moment is The idea, led by "So how else would we do it than by respectfully calling them out?"
 - **Page size stays the wide card** (up to 1160 px). Kel tried a full-screen white area and went back to the card, 2026-12-29 (`?panel=C` still shows it).
@@ -1697,6 +1697,7 @@ _Open for Kel: 1, 2, 3, or a mix._
  Section 7 gets rewritten when Kel approves the full look.
 
 ## Change Log
+- 2026-12-29: Services proposal: navy box and solid blue service removed; wording back to the original style.
 - 2026-12-29: Final Design round 10: only the tagline is highlighted (and bold); "Let's create yours."; Services layout mocked up for review.
 - 2026-12-29: Final Design round 10: manifesto back in one paragraph, slower, with two highlights.
 - 2026-12-29: Final Design round 10: case study layout approved; manifesto animation; arrows beside the work; back to the wide card; Tayst matched for review.

@@ -563,8 +563,8 @@
     const proof=go==='__play__'?clipProof(0)
       :img?`<figure class="svc-proof">${go?`<button class="proof" data-go="${go}">`:'<div class="proof">'}<img src="${img==='__YT__'?YT:img}" alt="${cap}">${go?'</button>':'</div>'}<figcaption>${cap}</figcaption>${go?`<button class="pill" data-go="${go}">See the full campaign</button>`:''}</figure>`
                     :''; // no proof yet: the written offer stands on its own
-    if(SVD){ const li=t=>`<ul>${t.split(' · ').map(x=>`<li>${x}</li>`).join('')}</ul>`; // same words: Kel's line big on navy, the two lists side by side, then the proof uncropped
-      return `<div class="sv-say"><h2 class="sr-only">${name}</h2><p>${what}</p></div><div class="sv-two"><div><h3>Who it's for</h3>${li(who)}</div><div><h3>What you get</h3>${li(get)}</div></div>${proof}`; }
+    if(SVD){ const li=t=>`<ul>${t.split(' · ').map(x=>`<li>${x}</li>`).join('')}</ul>`; // Kel's line in the original style, the two lists side by side, then the proof uncropped
+      return `<h2>${name}</h2><p class="svc-what">${what}</p><div class="sv-two"><div><h3>Who it's for</h3>${li(who)}</div><div><h3>What you get</h3>${li(get)}</div></div>${proof}`; }
     return `<h2>${name}</h2><p class="svc-what">${what}</p>${proof}
       <dl><dt>Who it's for</dt><dd>${who}</dd><dt>What you get</dt><dd>${get}</dd></dl>`;
   }

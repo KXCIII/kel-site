@@ -1604,11 +1604,26 @@ Checked on desktop and phone; clicking the billboard opens the inside page. The 
 Colors: `#FF6A2B`, `#FF8A3D`, `#FFB257`, ink `#1D0B07` (contrast 6.7–10.7). Checked at 320, 375, 768, 1280, and 1440 wide.
 **When the headshot arrives** it becomes the circle's resting picture; the work still appears on hover.
 **If Kel approves:** update the locked color and glass rules (S7), then carry the look to one inner page at a time.
-_Open for Kel: does this feel right? Then the photo._
+**Not quite (Kel):** the images don't fit the circle · not the orange · not the rings · not the circling layout.
+
+### 🟢 Round 7 (2026-12-28): the direction, from Kel's own picks
+- **Closest feel: vonder.ai.** Giant name, a real person in front of it, rich and polished.
+- **Home is only Kel and Kel's words.** No work on Home; the work lives on its own pages.
+- **The orbit layout is out** (Kel). Replaces the nucleus on Home (S4, S5), on purpose. The approved words, pages, and addresses stay.
+- **Bold and warm, but not orange.** The exact color is chosen from the photo, so face, clothes, and background belong together.
+- **Work is never cropped into shapes.** Shown whole, in its own proportions.
+- **Learned across rounds 1–6:** no drawn props, no mannequins, no soft stock gradients, nothing small and pale. Likes: big type, real photos shown large, room to breathe.
+
+**Home now depends on the photo, so design waits for it.** Even a quick test photo is enough to start; the final one replaces it.
+**Photo brief:** waist up · camera at eye level, a few steps back, zoomed in slightly rather than close · daylight from one side · plain wall, mid-tone if possible · dark or textured layer (jacket, overshirt) · lots of space above and on both sides · some looking at the camera, some just off it · original files, no filters, no portrait blur.
+_Test photos stay out of the public repo until Kel approves one._
+
+_Open for Kel: a test photo, or the real one._
 
 ---
 
 ## Change Log
+- 2026-12-28: Final Design: direction set from Kel's picks (Vonder feel, Kel and words only on Home, no orbit layout, not orange). Waiting on a photo.
 - 2026-12-28: Final Design: On set rejected. Back to refining the original Home, bold and warm, one screen at a time.
 - 2026-12-28: Final Design: Kel picked "On set". Three versions and one inside page designed.
 - 2026-12-28: Final Design round 4: about 35 sites studied; split screen no longer assumed; four directions proposed.

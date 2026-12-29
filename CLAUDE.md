@@ -230,7 +230,7 @@ MCP connectors link Claude to outside services (calendars, hosts, design tools).
 
 ## 5. Build Rules (from Kel's Merged Chart v2, adopted 2026-12-18; more added as Sections 10, 12–15 lock)
 
-0. **Final design before the build** (Kel, 2026-12-28): Kel approves the finished look of every page before site code starts. The sketch is raw, not final.
+0. **Final design before the build** (Kel, 2026-12-28): Kel approves the finished look of every page before site code starts. The sketch is raw, not final. **Current direction** (BLUEPRINT, Final Design round 7): Home is Kel's photo in front of a giant name, plus the menu words; rich, polished, bold, and warm. No work on Home, no orbit layout, no orange. **Never** use drawn props, mannequin stand-ins, or work cropped into shapes. This overrides the older Home, color, and glass rules in §3d and §4 until they're rewritten.
 1. **Plan before code.** No code until the blueprint sections it depends on are locked and Kel approves the build plan. The plan names the conversion goal (book a call).
 2. **Check the plan against the Brief** (the 5 plain answers in BLUEPRINT.md). Reject AI defaults: a glow behind the headline, an all-caps label over every section, rows of identical boxes, 01/02/03 numbers on things that aren't steps.
 3. **No vague fixes.** Never "make it better". Every fix names the section, the change, and which answer it serves.

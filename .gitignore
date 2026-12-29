@@ -9,3 +9,6 @@
 .claude/settings.local.json
 # Link files (e.g. Mail attachment shortcuts)
 *.webloc
+
+# Test photos of Kel: not for the public repo
+/private/

@@ -168,23 +168,17 @@ body.v9.panel-C .carousel .track{margin-right:0;padding-right:0}
 body.v9.panel-C .slide img,body.v9.panel-C .slide video{height:min(640px,64vh)}
 @media (max-width:700px){body.v9.panel-C .panel{--px:1.2rem}body.v9.panel-C .slide img,body.v9.panel-C .slide video{height:auto;max-height:420px}}
 
-/* The navy moment: words light up, the pop line steps forward, the tagline is highlighted */
+/* The navy moment: one paragraph; words light up, then two lines get a white highlight */
 .cs .d-say{line-height:1.65;max-width:62ch}
 .cs .panel .d-say q{margin-bottom:.9rem}
 .cs .d-say:has(.m2){max-width:none}
-.cs .d-say:has(.m2) q{margin:0}
-.cs .d-say q>span{display:block}
-.cs .d-say .m2{font-size:1.5em;line-height:1.16;letter-spacing:-.022em;margin:1.1em 0 .8em;max-width:21em;transform-origin:0 50%;text-wrap:balance}
-.cs .d-say mark{color:inherit;background:linear-gradient(#fff,#fff) 0 50%/0 100% no-repeat;padding:.06em .22em;margin:0 -.1em;border-radius:.18em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.cs .d-say .play .m1,.cs .d-say .play .m3{color:rgba(255,255,255,.55)}
-.cs .d-say .play .w{transition:color .45s}
+.cs .panel .d-say:has(.m2) q{margin:0;line-height:1.42}
+.cs .d-say mark{color:inherit;background:linear-gradient(#fff,#fff) 0 50%/0 100% no-repeat;padding:.04em .2em;margin:0 -.04em;border-radius:.16em}
+.cs .d-say .done mark{background-size:100% 100%;color:#10295C}
+.cs .d-say .play{color:rgba(255,255,255,.55)!important}
+.cs .d-say .play .w{transition:color .5s}
 .cs .d-say .play .w.on{color:#fff}
-.cs .d-say .play .m2{color:rgba(255,255,255,.55);transform:scale(.8)}
-.cs .d-say .play .m2.pop{color:#fff;transform:none;animation:popout 1s cubic-bezier(.2,.9,.25,1)}
-@keyframes popout{0%{transform:scale(.8);text-shadow:none}45%{transform:scale(1.07);text-shadow:0 16px 26px rgba(0,0,0,.6)}100%{transform:none;text-shadow:0 0 0 transparent}}
-.cs .d-say mark.hit,.cs .d-say .done mark{background-size:100% 100%;color:#10295C}
-.cs .d-say mark.hit{transition:background-size .7s cubic-bezier(.3,.7,.2,1),color .3s .2s}
-.cs .d-say .play mark.hit .w.on{color:#10295C;transition:color .3s .2s}
+.cs .d-say .play .w.hl{color:#10295C;transition:color .1s}
 
 /* Work carousel: arrows at the middle of the picture, one on each side (Kel, 2026-12-28) */
 .v9 .carousel{--ch:min(440px,52vh);position:relative}

@@ -35,9 +35,9 @@ main:has(.word:hover) .word:not(:hover) b{opacity:.35}
 .word b{transition:letter-spacing .45s cubic-bezier(.2,.8,.2,1),opacity .3s}
 
 @media (max-width:900px) and (orientation:portrait),(max-width:700px){
- :root{--c:64vw;--cy:49.5%}
+ :root{--c:min(64vw,38vh);--cy:49.5%}
  .logo small{font-size:.92rem;margin-left:.35rem}.call{padding:.8rem 1.15rem;font-size:.95rem}
- .word{left:var(--mx);top:var(--my)}.word b{font-size:12.4vw}.word span{font-size:.92rem;margin-top:.2rem}
+ .word{left:var(--mx);top:var(--my)}.word b{font-size:min(12.4vw,6.4vh)}.word span{font-size:.92rem;margin-top:.2rem}
  .meet{margin-top:-.45rem;font-size:.98rem}.foot{font-size:.82rem;padding-block:1rem;gap:1rem;align-items:end}
 }
 @media (max-width:360px){.logo small{display:none}.word span{display:none}}

@@ -1672,9 +1672,14 @@ _Open for Kel: 1, 2, 3, or a mix._
 - **Signature: Mr De Haviland.**
 - **Let's Talk: not pink.** White or another contrasting color. Options in the sketch: yellow `#FFDA3D` (default, Claude's pick), white, lime. With white, the open node turns yellow so the two never look alike. Kel to pick.
 - **Reopened the same day: solid colors.** Kel asked to see flat backgrounds too, sage green included. Twelve added to the sketch and board: Sage `#A9BAA1`, Deep sage `#566C59`, Forest `#1F4A38`, Ocean `#0C7486`, Navy `#15294D`, Sky `#B4D2EA`, Plum `#5E2453`, Violet `#5B34D2`, Lilac `#CEC2EE`, Charcoal `#2B2D33`, Sand `#E2D7C3`, Rose `#EDC8CF`. Calculated text contrast is 5.4:1 or better on all twelve. Light ones use dark text and a dark Let's Talk; dark ones use white text and yellow. The Ocean gradient stays Kel's pick until Kel changes it.
+- **Page name:** "Campaigns" is now **"The Campaigns"** (Kel): button, menu, and page title. The search title in Section 13 still says Campaigns; ask Kel before changing it.
+- **Signature** moved to the left edge on every page (24 px from the edge on desktop, 12 px on phones).
+- **The buttons orbit** (Kel): a full circle around the photo instead of a small sway, slowed at Kel's request to one turn in 64 seconds. Labels stay upright. Pauses while you point at a button or Tab to it; still for reduce motion. On phones there's no room beside the photo, so the buttons rest in four spots and move one spot every 6.5 seconds, passing over the photo's edges on the way. Replaces the drift in Section 9.
+- **Backgrounds with a meaning** (Kel asked for money, success, collaboration, creativity; backgrounds only, not buttons): Money `#0B5D3B`, Success `#F2B632`, Collaboration `#1F5FBF`, Creativity `#5A2A9E`, All four blended `#0B5D3B → #1F5FBF → #5A2A9E` with gold Let's Talk `#FFC93C`. Calculated text contrast 6:1 or better.
 - These replace violet and frosted glass (Section 7). Section 7 gets rewritten once the button color is picked.
 
 ## Change Log
+- 2026-12-28: Final Design round 10: "The Campaigns", signature moved left, buttons orbit the photo, and five backgrounds for money, success, collaboration, and creativity.
 - 2026-12-28: Final Design round 10: twelve solid background colors added at Kel's request, including two sage greens. Background color open again until Kel picks.
 - 2026-12-28: Final Design round 10: Kel picked a lighter Ocean gradient and the Mr De Haviland signature. The Let's Talk button color is being chosen (no pink).
 - 2026-12-28: Final Design round 10, more options: three signatures Kel picked, eight more gradients, and a color board.

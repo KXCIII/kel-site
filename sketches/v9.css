@@ -89,3 +89,14 @@ body.v9{--talk:#5B34F2;--talk-ink:#fff;--on:#14151A;--on-ink:#fff;--type:var(--p
  .v9 .node>button{min-height:44px}.v9 .web.docked .node>button{min-height:0}
  .v9 .note{font-size:.76rem;gap:0}.v9 .note .row{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;max-width:100%;scrollbar-width:none}.note button,.note .row>*{flex:none;white-space:nowrap}.note button{padding:.35rem .5rem}
 }
+
+/* colors for money (green), success (gold), collaboration (blue), creativity (purple) */
+.v9[data-c="25"],.sw[data-c="25"]{--g:linear-gradient(#0B5D3B,#0B5D3B);--ground:#0B5D3B;--talk:#FFC93C;--talk-ink:#14151A}
+.v9[data-c="26"],.sw[data-c="26"]{--g:linear-gradient(#F2B632,#F2B632);--ground:#F2B632;--talk:#14234A;--talk-ink:#FFFFFF}
+.v9[data-c="27"],.sw[data-c="27"]{--g:linear-gradient(#1F5FBF,#1F5FBF);--ground:#1F5FBF;--talk:#FFC93C;--talk-ink:#14151A}
+.v9[data-c="28"],.sw[data-c="28"]{--g:linear-gradient(#5A2A9E,#5A2A9E);--ground:#5A2A9E;--talk:#FFC93C;--talk-ink:#14151A}
+.v9[data-c="29"],.sw[data-c="29"]{--g:linear-gradient(135deg,#0B5D3B,#1F5FBF 52%,#5A2A9E);--ground:#1F5FBF;--talk:#FFC93C;--talk-ink:#14151A}
+
+/* signature sits near the left edge, in line with the photo and buttons on inner pages */
+.v9 header .bar{max-width:none;padding-left:1.5rem}
+@media (max-width:700px){.v9 header .bar{padding-left:.75rem}}

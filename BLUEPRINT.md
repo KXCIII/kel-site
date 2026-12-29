@@ -1596,11 +1596,20 @@ Checked on desktop and phone; clicking the billboard opens the inside page. The 
 **To settle once picked:** Hosting becomes its own door (it's inside Services now) · home needs a small "Brand work shown is spec" line, since the PlayStation and Taco Bell art is up front · which color carries the whole site (S7) · the nucleus layout, glass, and one-accent rules (S5, S7) get replaced on purpose · keyboard, contrast, and reduce-motion pass.
 **Photo needed:** waist up behind a table, plain light wall, facing the camera, hands free, plus one holding a mic and one writing.
 
-_Open for Kel: version 1, 2, or 3, and the color._
+**Not it (Kel, 2026-12-28): "looks cheap and easy to make."** The inside page was the closest, but still didn't feel right. _Why: drawn props and a mannequin. What worked inside: real work shown big, large type, room to breathe._
+
+### 🟡 Round 6 (2026-12-28): refine the original, one screen only
+**Kel:** start from the original design and refine it; the feeling is **bold and warm**.
+`sketches/home-refined.html` · **Kept:** center circle, four pages around it at uneven angles, all approved words, headline font. **Changed:** white and violet → warm orange with a sun-like glow behind the circle · small glass pills → big words · empty circle → Kel's real work, which changes as you point at each page · no drawn art.
+Colors: `#FF6A2B`, `#FF8A3D`, `#FFB257`, ink `#1D0B07` (contrast 6.7–10.7). Checked at 320, 375, 768, 1280, and 1440 wide.
+**When the headshot arrives** it becomes the circle's resting picture; the work still appears on hover.
+**If Kel approves:** update the locked color and glass rules (S7), then carry the look to one inner page at a time.
+_Open for Kel: does this feel right? Then the photo._
 
 ---
 
 ## Change Log
+- 2026-12-28: Final Design: On set rejected. Back to refining the original Home, bold and warm, one screen at a time.
 - 2026-12-28: Final Design: Kel picked "On set". Three versions and one inside page designed.
 - 2026-12-28: Final Design round 4: about 35 sites studied; split screen no longer assumed; four directions proposed.
 - 2026-12-28: Final Design round 3: six more reference sites; Higgsfield and Mobbin reviewed. Nothing connected or bought.

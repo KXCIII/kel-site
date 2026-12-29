@@ -84,6 +84,9 @@ _Everything still to review, finish, or revisit, sorted by section. Checked at t
 | **11. Copy** | ~~Page names & button words (currently placeholders) · install Brand Voice~~ ✅ S11 | Done | Section 11 |
 | **13. SEO** | ~~Install SearchFit SEO · local SEO for Orange County~~ ✅ S13 locked without the plugin; optional later | Done | Section 13 |
 | **Build start** | Install Superpowers, context7, Security Guidance · start the weekly plugin check · ~~set up git + GitHub~~ ✅ 2026-12-23 (private repo `KXCIII/kel-site`); keep a commit at every milestone | To complete | Build start |
+| **Build start** | Kel approves `BUILD-PLAN.md` (written 2026-12-28) | Kel's call | Now |
+| **13. SEO** | Privacy page (new; found while planning the build: the form collects names and emails). Claude drafts, Kel approves | Kel's call | Build step 5 |
+| **13. SEO** | Search text for Dove, Taco Bell, Movie posters, Privacy, and Page not found | To complete | Build step 6 |
 | **14. Tech** | Install Node.js on Kel's Mac (Astro needs it; not installed as of 2026-12-28). Ask Kel first | To do | Build start |
 | **15. Updates** | One-page guide with pictures: how Kel edits small text on GitHub in an emergency | To do | After launch |
 | **15. Updates** | Set up the overseer: weekly quick check + monthly report (Section 15, round 2) | To do | After launch |
@@ -1502,6 +1505,7 @@ _The donut shop work joins the site once it's done and the owner says yes; the l
 ---
 
 ## Change Log
+- 2026-12-28: Build plan written (`BUILD-PLAN.md`), waiting for Kel's approval. Gap found: no privacy page; added to the plan for Kel's OK.
 - 2026-12-28: 🔒 **Section 16 Launch Plan & Success Measures locked** (both ≥90%). **All 16 sections are locked: the blueprint is complete.** Next: the build plan, for Kel's approval before any code.
 - 2026-12-28: 🔒 **Section 15 Updates & Maintenance locked** (both ≥90%). Section 16 opened. Settled items ticked off the Register.
 - 2026-12-28: 🔒 **Section 14 Tech, Hosting & Domain locked** (both ≥90%): Astro, Cloudflare Pages, kelatta.com. Nothing bought or connected. Section 15 opened.

@@ -25,6 +25,7 @@ Rules marked _TBD_ get filled in as each blueprint section is locked.
 | File | Purpose |
 |---|---|
 | `BLUEPRINT.md` | The plan: section tracker, every section's decisions, Parking Lot, Change Log |
+| `BUILD-PLAN.md` | What gets built, in what order, and how it's tested. Needs Kel's yes before any code |
 | `CLAUDE.md` | These rules (process, design, voice, build, review) |
 | `assets/` | Kel's real files: `work/` (portfolio pieces), `brand/` (logo, photos). Descriptive filenames |
 | `.mcp.json` | Only if a project connector is ever needed. Never contains secrets |

@@ -265,3 +265,28 @@ body.v9.panel-C .slide img,body.v9.panel-C .slide video{height:min(640px,64vh)}
 .ind-photo{display:grid;place-items:center;text-align:center;color:#14151A;font-weight:600;background:linear-gradient(#DCE7F8,#B9D0F2);height:min(480px,54vh);border-radius:200px 200px 24px 24px;padding:1rem}
 .ind-2 .ind-photo{border-radius:22px;height:min(520px,58vh)}
 @media (max-width:700px){.ind.ind-1,.ind.ind-2{grid-template-columns:minmax(0,1fr);gap:1.4rem}.ind .ind-photo{order:-1;height:220px}.ind-1 .ind-photo{width:180px;margin:0}.v9 .panel .ind h1{font-size:2.2rem}}
+
+/* Proposed Let's Talk (?p=talk&lt=1, waiting for Kel's yes) */
+.lt .lede{max-width:none}
+.lt-grid{display:grid;grid-template-columns:minmax(0,1fr) 290px;column-gap:5rem;margin-top:1.6rem;align-items:start}
+.lt .lt-grid .talk-tabs{margin-top:0}
+.v9.lt .talk-tab[aria-selected=true],.v9.lt .inq .send{background:#1F5FBF;border-color:#1F5FBF;color:#fff}
+.v9.lt .inq .chip input:checked+span{background:#1F5FBF;border-color:#1F5FBF;color:#fff}
+.lt .inq input:focus,.lt .inq textarea:focus,.lt .inq .chip input:focus-visible+span{outline-color:#1F5FBF}
+.lt .inq input:not([type=radio]):not([type=checkbox]),.lt .inq textarea{border-color:#8A909E}
+.lt .inq .chip span{border-color:#8A909E}
+.lt .inq{gap:1.35rem;max-width:none}
+.lt .upload input::file-selector-button{font:inherit;font-weight:600;border:0;border-radius:999px;padding:.35rem .9rem;margin-right:.8rem;background:#E4EBF7;color:#14151A;cursor:pointer}
+.lt-grid .how-title{margin:.5rem 0 1.3rem}
+.lt-grid .flow{grid-template-columns:1fr;gap:1.5rem}
+.lt-grid .flow::before{display:none}.lt-grid .flow li:not(:last-child)::after{content:"";position:absolute;left:6.5px;top:18px;bottom:calc(-1.5rem - 4px);border-left:1.5px solid var(--line)}.lt-grid .flow span{display:block;text-wrap:pretty}
+.lt-grid .flow li{padding:0 0 0 1.9rem}.lt-grid .flow li::before{top:4px}
+.lt-grid .talk-direct{margin:2rem 0 0;line-height:1.7}
+.cal-ex{margin-top:.8rem;border:1.5px dashed #8A909E;border-radius:18px;padding:1.2rem 1.5rem 1.4rem}
+.cal-ex p{margin:0 0 1rem;font-size:.9rem;color:var(--mid)}.cal-ex .mo{display:block;margin-bottom:.6rem}
+.cal-ex .grid{display:grid;grid-template-columns:repeat(7,1fr);gap:.35rem;justify-items:center;text-align:center;font-size:.92rem}
+.cal-ex i{font-style:normal;color:var(--mid);font-size:.82rem}.cal-ex .grid span{width:36px;height:36px;display:grid;place-items:center;border-radius:50%;color:#6B7080}
+.cal-ex .grid .ok{background:#E4EBF7;color:#17489A;font-weight:600}
+@media (max-width:1024px){.lt-grid{grid-template-columns:minmax(0,1fr) 210px;column-gap:2.5rem}}
+@media (max-width:700px){.lt-grid{display:block}.lt-grid .how-title{margin-top:2.4rem}.cal-ex{padding:1rem}.cal-ex .grid span{width:32px;height:32px}}
+@media (max-width:700px){.v9 .web.docked .node.action.current>button{box-shadow:0 0 0 1px #1F5FBF,0 0 0 3px #fff}}

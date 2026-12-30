@@ -1692,6 +1692,8 @@ _Open for Kel: 1, 2, 3, or a mix._
 - **✅ Layout for The Fun approved** (Kel, 2026-12-29: "I like the proposed options lets go with that"): three covers fill the row, uncropped on pale blue (phones still swipe) · each piece has one title · the work on the left, Kel's write-up beside it · blue side arrows on the posters too. Words unchanged. Earlier version: `?p=fun&new=0`.
 - **✅ Small photo before the signature on inner pages** (Kel, 2026-12-29: "by signature works best but we can retest once i have the official photo"): the circle sits in line with the signature and still opens The Individual; the buttons start at the left edge below. Home is unchanged. The bigger option stays at `?p=services&face=2`. **Retest with the official photo.**
 - **✅ The Individual layout** (Kel, 2026-12-29: "what i have already with the addition of the photo on the right side makes the most sense. A feels a bit too crammed"): the original page, words and sizes unchanged, with Kel's photo on the right in the Home arch. On phones the photo sits after the words, above "Let's create!". Passed on: `?p=about&ind=1` and `&ind=2`. Check again with the real photo.
+- **Let's Talk, proposed** (waiting for Kel's yes, 2026-12-29; `?p=talk&lt=1`): same page, same words, same two tabs. How I work and the email/phone line move beside the calendar or form (below it on phones) · the black buttons become the site's blue · field outlines darker so they're easier to see · intro on one line · an example calendar, clearly labeled, holds the spot until Kel's Calendly is ready. **If approved, CLAUDE.md Build Rule 13 ("Send is ink") changes to blue.**
+- **Form error line** now follows the serial comma rule ("your name, a valid email, and a few lines about the project").
 - **✅ The Individual soft line** (Kel, 2026-12-29): "Let's create!" (was "Let's talk… and create."). Kel marked the same button twice, once "remove" and once "switch to Let's create!"; the later note was followed, to confirm.
 - **✅ Manifesto speed** (Kel, 2026-12-29: "slow down the speed a little more"): 250 ms a word (was 190).
 - **✅ The Individual's last line** (Kel, 2026-12-29): "But for now, I'll let my work do the talking." (was "my words").
@@ -1705,6 +1707,7 @@ _Open for Kel: 1, 2, 3, or a mix._
  Section 7 gets rewritten when Kel approves the full look.
 
 ## Change Log
+- 2026-12-29: Let's Talk refinement mocked up; serial comma fixed in the form's error line.
 - 2026-12-29: The Individual: original page kept, photo added on the right.
 - 2026-12-29: Small photo goes by the signature (retest with the official photo); two layouts for The Individual mocked up.
 - 2026-12-29: The Fun's layout approved; two placements for the small photo before the signature mocked up.

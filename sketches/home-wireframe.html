@@ -658,8 +658,17 @@
     const f=e.target.closest('[data-fun]'); if(f){ openTopic('fun'+(f.dataset.fun?'#'+f.dataset.fun:'')); }
   });
   // Let's Talk (Section 10): two subsections, Book a call and Send an inquiry, switched in place (like Services)
+  // ?lt=1: proposed (waiting for Kel's yes): same page and words, with How I work and the direct line beside the calendar or form
+  const LT=new URLSearchParams(location.search).get('lt')==='1'; if(LT) document.body.classList.add('lt');
+  const sampleCal=()=>`<div class="cal-ex"><p><b>Example only.</b> Your Calendly calendar goes here.</p><div aria-hidden="true"><b class="mo">January 2027</b><div class="grid">${['S','M','T','W','T','F','S'].map(d=>`<i>${d}</i>`).join('')}${'<span></span>'.repeat(5)}${Array.from({length:31},(_,i)=>`<span class="${[0,6].includes((i+5)%7)?'':'ok'}">${i+1}</span>`).join('')}</div></div></div>`;
   function renderTalk(){
     const tabs=[['book','Book a call'],['inquiry','Send an inquiry']];
+    if(LT) return `<button class="close" data-close aria-label="Close and go back to the nucleus">Close</button>
+      <h1>Let’s Talk</h1><p class="lede">${PAGES.talk.l}</p>
+      <div class="lt-grid"><div>
+        <div class="talk-tabs" role="tablist" aria-label="How to reach me">${tabs.map(([id,t],i)=>`<button class="talk-tab" role="tab" id="b-${id}" data-talk="${id}" aria-selected="${i===0}" aria-controls="talk-panel">${t}</button>`).join('')}</div>
+        <div id="talk-panel" class="talk-panel" role="tabpanel">${talkBody('book')}</div></div>
+      <aside>${howWork()}<p class="talk-direct">Prefer email or a quick call?<br><span class="ph">Email · Phone (Kel to provide)</span></p></aside></div>`;
     return `<button class="close" data-close aria-label="Close and go back to the nucleus">Close</button>
       <h1>Let's Talk</h1><p class="lede">${PAGES.talk.l}</p>
       <div class="talk-tabs" role="tablist" aria-label="How to reach me">${tabs.map(([id,t],i)=>`<button class="talk-tab" role="tab" id="b-${id}" data-talk="${id}" aria-selected="${i===0}" aria-controls="talk-panel">${t}</button>`).join('')}</div>
@@ -669,7 +678,7 @@
   }
   function talkBody(id){
     if(id==='book') return `<h2 class="sr-only">Book a call</h2><p class="talk-sub">A 20-minute video call. Pick a time that works.</p>
-      <div class="cal-ph">Calendly calendar goes here<br><small>Intro call · 20 min · video</small></div>`;
+      ${LT?sampleCal():'<div class="cal-ph">Calendly calendar goes here<br><small>Intro call · 20 min · video</small></div>'}`;
     return `<h2 class="sr-only">Send an inquiry</h2>${inquiryForm()}`;
   }
   function selectTalk(id){ panel.querySelectorAll('.talk-tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.talk===id)); const tp=panel.querySelector('.talk-panel'); if(tp) tp.innerHTML=talkBody(id); }
@@ -689,7 +698,7 @@
   panel.addEventListener('submit',e=>{ const f=e.target.closest('.inq'); if(!f) return; e.preventDefault();
     const err=f.querySelector('.inq-err'), bad=[];
     const E=f.elements; if(!E['name'].value.trim()) bad.push('your name'); if(!/^\S+@\S+\.\S+$/.test(E['email'].value.trim())) bad.push('a valid email'); if(!E['details'].value.trim()) bad.push('a few lines about the project');
-    if(bad.length){ err.textContent='Add '+(bad.length>1?bad.slice(0,-1).join(', ')+' and '+bad.at(-1):bad[0])+' to send.'; err.hidden=false; return; }
+    if(bad.length){ err.textContent='Add '+(bad.length>1?bad.slice(0,-1).join(', ')+(bad.length>2?', and ':' and ')+bad.at(-1):bad[0])+' to send.'; err.hidden=false; return; }
     err.hidden=true; f.hidden=true; const d=f.nextElementSibling; d.hidden=false; d.focus({preventScroll:true}); d.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'}); });
   const today=()=>{ const d=new Date(); d.setMinutes(d.getMinutes()-d.getTimezoneOffset()); return d.toISOString().slice(0,10); };
   // looping previews play on their own (Kel: no pause button); reduce motion keeps them still, and the expanded view has full video controls
@@ -964,7 +973,7 @@
     let c=Math.max(0,Math.min(C.length-1,+(q.get('color')??27)||0)), g=Math.max(1,Math.min(5,+q.get('sig')||5));
     const TALK=[], ON=['Light blue','Black','White outline','Mint','Yellow']; let o=Math.max(1,Math.min(5,+q.get('on')||3)); let k=Math.max(1,Math.min(2,+q.get('talk')||2));
     const SHOW=[27];
-    note.innerHTML='<div class="row"><span>Background:</span>'+SHOW.map(i=>`<button data-c="${i}"><span class="sw" data-c="${i}"></span>${i===27?'Solid blue (your pick)':C[i].replace(' solid','')}</button>`).join('')+'</div><div class="row">'+TALK.map((n,i)=>`<button data-t="${i+1}">${n}</button>`).join('')+'</div>';
+    note.innerHTML='<div class="row"><span>Background:</span>'+SHOW.map(i=>`<button data-c="${i}"><span class="sw" data-c="${i}"></span>${i===27?'Solid blue (your pick)':C[i].replace(' solid','')}</button>`).join('')+'<span>Let’s Talk:</span><a href="?p=talk">Today</a><a href="?p=talk&lt=1">Proposed</a></div><div class="row">'+TALK.map((n,i)=>`<button data-t="${i+1}">${n}</button>`).join('')+'</div>';
     const set=()=>{ const dark=!LIGHT.includes(c); B.dataset.c=c; B.dataset.sig=g; B.dataset.t=k; B.dataset.o=o; B.classList.toggle('solid',c>0); B.classList.toggle('flat',c>12); B.classList.toggle('fade',c>32); B.classList.toggle('dark',dark);
       note.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c?+b.dataset.c===c:b.dataset.o?+b.dataset.o===o:+b.dataset.t===k)); note.querySelectorAll('[data-t],.tl').forEach(b=>b.hidden=!dark); };
     note.addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; if(b.dataset.c) c=+b.dataset.c; else if(b.dataset.o) o=+b.dataset.o; else k=+b.dataset.t; set();

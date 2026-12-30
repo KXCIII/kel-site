@@ -608,6 +608,7 @@
               ['previews/lg/mp-gladiator.jpg','Gladiator: “Mercy is optional.”','In the arena, mercy was a real decision, one that was never given. The line gives life to a hope that was never real… No one comes out alive.'],
               ['previews/lg/mp-truman-show.jpg','The Truman Show: “Reality starts with him.”','Everything in Truman’s world was built for him, and almost none of it was real. The line says he is the one true thing in it and marks the moment he stops living in their story and starts his own.']]},
   ];
+  const IND=+new URLSearchParams(location.search).get('ind')||0; // The Individual: ?ind=1 or 2, waiting for Kel's pick
   const FUNIDS=FUN.map(f=>f.id); let funItem=null;
   let funView=(new URLSearchParams(location.search).get('fun')||'B').toUpperCase(); if(!'ABCD'.includes(funView)) funView='B'; // Kel picked B Shelf (2026-12-23); ?fun=A|C|D still shows the others
   const esc=t=>t.replace(/"/g,'&quot;');
@@ -702,6 +703,8 @@
   function render(key){
     const P=PAGES[key]; if(!P) return ''; const D=!!P.before;
     if(key==='fun') return renderFun();
+    if(key==='about'&&IND){ const P=PAGES.about, b=P.bio, n=b.length-1; // proposed: same words, with room for Kel's photo
+      return `<button class="close" data-close aria-label="Close and go back to the nucleus">Close</button><div class="ind ind-${IND}"><div class="ind-text"><h1>${P.t}</h1>${b.slice(0,n).map(x=>`<p>${x}</p>`).join('')}<p class="ind-last">${b[n]}</p><button class="pill" data-go="talk#book">${SOFT.about[1]}</button></div><div class="ind-photo">Your photo goes here</div></div>`; }
     if(key==='talk') return renderTalk();
     if(P.custom==='services') return renderServices();
     const zoomBtn=(img,h)=>`<button class="img zoom" data-zoom="${img}" data-cap="${h.replace(/"/g,'&quot;')}" aria-label="Expand: ${h.replace(/"/g,'&quot;')}">${/\.mp4$/.test(img)?`<video src="${img}" autoplay muted loop playsinline aria-label="${h.replace(/"/g,'&quot;')}"></video>`:`<img src="${img}" alt="${h.replace(/"/g,'&quot;')}" loading="lazy">`}</button>`;
@@ -825,8 +828,8 @@
 
   // ---------- Layout: the nucleus, or the dock when a topic is open ----------
   const P0={};
-  // proposed: the small photo sits before the signature (Kel, 2026-12-30). ?face=1 in line with it, ?face=2 bigger, beside the signature and the buttons
-  const FACE=+new URLSearchParams(location.search).get('face')||0, HEAD=document.querySelector('header'); if(FACE) document.body.classList.add('face','face-'+FACE);
+  // the small photo sits before the signature (Kel picked it 2026-12-29; retest with the official photo). ?face=2 shows the bigger option
+  const FACE=+new URLSearchParams(location.search).get('face')||1, HEAD=document.querySelector('header'); if(FACE) document.body.classList.add('face','face-'+FACE);
   // The orbit: buttons travel all the way around the photo and pause while you point at one or Tab to it.
   // Wide screens glide without stopping (one turn in 64 s). Phones have no room beside the photo, so the buttons rest in four clear spots and move on one spot at a time.
   let orbit=0, speed=1, last=0;
@@ -958,7 +961,7 @@
     let c=Math.max(0,Math.min(C.length-1,+(q.get('color')??27)||0)), g=Math.max(1,Math.min(5,+q.get('sig')||5));
     const TALK=[], ON=['Light blue','Black','White outline','Mint','Yellow']; let o=Math.max(1,Math.min(5,+q.get('on')||3)); let k=Math.max(1,Math.min(2,+q.get('talk')||2));
     const SHOW=[27];
-    note.innerHTML='<div class="row"><span>Background:</span>'+SHOW.map(i=>`<button data-c="${i}"><span class="sw" data-c="${i}"></span>${i===27?'Solid blue (your pick)':C[i].replace(' solid','')}</button>`).join('')+'<span>Photo:</span><a href="?p=services">Today</a><a href="?p=services&face=1">A</a><a href="?p=services&face=2">B</a></div><div class="row">'+TALK.map((n,i)=>`<button data-t="${i+1}">${n}</button>`).join('')+'</div>';
+    note.innerHTML='<div class="row"><span>Background:</span>'+SHOW.map(i=>`<button data-c="${i}"><span class="sw" data-c="${i}"></span>${i===27?'Solid blue (your pick)':C[i].replace(' solid','')}</button>`).join('')+'<span>The Individual:</span><a href="?p=about">Today</a><a href="?p=about&ind=1">A</a><a href="?p=about&ind=2">B</a></div><div class="row">'+TALK.map((n,i)=>`<button data-t="${i+1}">${n}</button>`).join('')+'</div>';
     const set=()=>{ const dark=!LIGHT.includes(c); B.dataset.c=c; B.dataset.sig=g; B.dataset.t=k; B.dataset.o=o; B.classList.toggle('solid',c>0); B.classList.toggle('flat',c>12); B.classList.toggle('fade',c>32); B.classList.toggle('dark',dark);
       note.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c?+b.dataset.c===c:b.dataset.o?+b.dataset.o===o:+b.dataset.t===k)); note.querySelectorAll('[data-t],.tl').forEach(b=>b.hidden=!dark); };
     note.addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; if(b.dataset.c) c=+b.dataset.c; else if(b.dataset.o) o=+b.dataset.o; else k=+b.dataset.t; set();

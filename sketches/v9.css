@@ -231,7 +231,7 @@ body.v9.panel-C .slide img,body.v9.panel-C .slide video{height:min(640px,64vh)}
 .fn .fn-nav button:first-child{left:0}.fn .fn-nav button:last-child{right:0}
 @media (max-width:700px){.fn .fn-item{grid-template-columns:minmax(0,1fr);gap:1.2rem}.fn .fn-item .carousel{--ch:260px}.fn .fn-poster img{height:340px}.fn .panel .fn-nav button{top:170px;width:2.9rem;height:2.9rem}}
 
-/* Proposed: the small photo before the signature on inner pages (?face=1 or 2, waiting for Kel's pick) */
+/* The small photo before the signature on inner pages (Kel, 2026-12-29; ?face=2 is the bigger option) */
 .face header{pointer-events:none}.face header .mark{pointer-events:auto;transition:margin-left .45s}
 .face .web.docked .center{z-index:21}
 .face :is(main,.web.docked){overflow:visible}
@@ -247,3 +247,15 @@ body.v9.panel-C .slide img,body.v9.panel-C .slide video{height:min(640px,64vh)}
  .face-2:has(.web.docked) header .mark{margin-left:90px}
 }
 .face-1.v9 .web.docked .center small{left:calc(100% + 250px);top:50%;transform:translateY(-50%);margin:0} /* hover label sits after the signature, never over the buttons */
+
+/* Proposed The Individual (?p=about&ind=1 or 2, waiting for Kel's pick) */
+.ind{display:grid;gap:3rem;align-items:center}
+.ind-1{grid-template-columns:minmax(0,7fr) minmax(0,4.4fr);margin-top:.4rem}
+.ind-2{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+.ind-2 .ind-photo{order:-1}
+.v9 .panel .ind h1{font-size:clamp(2.2rem,4.1vw,3.5rem);line-height:1.04;letter-spacing:-.035em;margin:0 0 1.3rem;text-wrap:balance}
+.ind-text p{margin:0 0 1rem;font-size:1.08rem;line-height:1.6;max-width:58ch}
+.ind-text .ind-last{font-weight:600;font-size:1.32rem;line-height:1.35;margin:1.4rem 0 1.5rem}
+.ind-photo{display:grid;place-items:center;text-align:center;color:#14151A;font-weight:600;background:linear-gradient(#DCE7F8,#B9D0F2);height:min(480px,54vh);border-radius:200px 200px 24px 24px;padding:1rem}
+.ind-2 .ind-photo{border-radius:22px;height:min(520px,58vh)}
+@media (max-width:700px){.ind.ind-1,.ind.ind-2{grid-template-columns:minmax(0,1fr);gap:1.4rem}.ind .ind-photo{order:-1;height:220px}.ind-1 .ind-photo{width:180px;margin:0}.v9 .panel .ind h1{font-size:2.2rem}}

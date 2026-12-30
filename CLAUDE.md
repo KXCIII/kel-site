@@ -193,7 +193,7 @@ MCP connectors link Claude to outside services (calendars, hosts, design tools).
   - ~~Hover previews~~ _(retired with the options list, 2026-12-23)_: hovering an option shows a preview card in the middle of the nucleus (real work for campaigns and The Fun, one line for services and contact).
   - **Campaign labels:** Client · Style · Year on cards; a caption under every visual, led by a small **work-type label** (Out of home · Print · Digital · Event · Partnership · Packaging; Kel, 2026-12-24).
 - **Page size** _(Kel, 2026-12-24)_: topic pages open in a wide card (up to 1160 px); carousels show one whole piece at a time, never a piece cut off by the edge.
-  - **The Fun = a shelf** _(Kel, 2026-12-23)_: one row of covers (cover, title, the line) you swipe sideways, with ‹ › arrows for mouse users. Each opens its own view with no long scroll: pieces as a swipe-through; posters flip one at a time beside their write-up; Next goes to the next piece, "‹ All of The Fun" goes back.
+  - **The Fun = a shelf** _(Kel, 2026-12-23; layout updated and approved 2026-12-30)_: three covers fill one row, uncropped on pale blue (cover, title, the line); phones swipe sideways. Each opens its own view: the piece's name is the only title, the work on the left with blue side arrows, Kel's write-up and credit beside it (below on phones); Next goes to the next piece, Back returns to The Fun.
   - **Reference sketch:** `sketches/home-wireframe.html` (v7.3).
 - **Typeface 🔒 (Section 6, locked 2026-12-19): Blend E**
   - **General Sans** (Indian Type Foundry / Fontshare) for everything day-to-day: nodes, menu, buttons, body, captions, labels.

@@ -205,7 +205,7 @@ body.v9.panel-C .slide img,body.v9.panel-C .slide video{height:min(640px,64vh)}
 @media (max-width:700px){.sv .svc-split{grid-template-columns:1fr;gap:1.2rem}.sv .panel .svc-list{flex-wrap:wrap;overflow:visible;gap:.5rem}.sv .panel .svc-tab{border:1.5px solid var(--line);border-radius:999px;padding:.4rem .8rem}.sv .panel .svc-tab[aria-selected="true"]{border-color:#1F5FBF;box-shadow:none}}
 @media (max-width:480px){.sv .sv-two{grid-template-columns:1fr}}
 
-/* Proposed The Fun layout (?p=fun&new=1, waiting for Kel's yes) */
+/* The Fun layout (approved by Kel, 2026-12-29) */
 .fn .ftile{padding:.7rem .7rem 1.1rem;display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch}
 .fn .ftile .stg{display:grid;place-items:center;aspect-ratio:1;background:#E9EFF9;border-radius:14px;overflow:hidden;padding:1rem}
 .fn .panel .ftile .stg .cv{width:100%;height:100%;min-height:0;aspect-ratio:auto;object-fit:contain;background:none;border-radius:0;box-shadow:none}
@@ -230,3 +230,20 @@ body.v9.panel-C .slide img,body.v9.panel-C .slide video{height:min(640px,64vh)}
 .fn .panel .fn-nav button:focus-visible{outline:3px solid #14151A;outline-offset:3px}
 .fn .fn-nav button:first-child{left:0}.fn .fn-nav button:last-child{right:0}
 @media (max-width:700px){.fn .fn-item{grid-template-columns:minmax(0,1fr);gap:1.2rem}.fn .fn-item .carousel{--ch:260px}.fn .fn-poster img{height:340px}.fn .panel .fn-nav button{top:170px;width:2.9rem;height:2.9rem}}
+
+/* Proposed: the small photo before the signature on inner pages (?face=1 or 2, waiting for Kel's pick) */
+.face header{pointer-events:none}.face header .mark{pointer-events:auto;transition:margin-left .45s}
+.face .web.docked .center{z-index:21}
+.face :is(main,.web.docked){overflow:visible}
+.face.v9 .web.docked .photo{width:64px;height:64px;border:2px solid #fff;font-size:0}
+.face.v9 .web.docked .photo::after{content:"Your photo";font-size:.68rem;line-height:1.1;font-weight:600;color:#fff;padding:0 .3rem}
+.face-1:has(.web.docked) header .mark{margin-left:78px}
+.face-2.v9 .web.docked .photo{width:104px;height:104px}.face-2.v9 .web.docked .photo::after{font-size:.85rem}
+.face-2:has(.web.docked) header .mark{margin-left:124px}
+@media (max-width:700px){
+ .face.v9 .web.docked .photo{width:48px;height:48px}.face.v9 .web.docked .photo::after{font-size:.58rem}
+ .face-1:has(.web.docked) header .mark{margin-left:58px}
+ .face-2.v9 .web.docked .photo{width:80px;height:80px}.face-2.v9 .web.docked .photo::after{font-size:.74rem}
+ .face-2:has(.web.docked) header .mark{margin-left:90px}
+}
+.face-1.v9 .web.docked .center small{left:calc(100% + 250px);top:50%;transform:translateY(-50%);margin:0} /* hover label sits after the signature, never over the buttons */

@@ -1688,7 +1688,8 @@ _Open for Kel: 1, 2, 3, or a mix._
 - **✅ Manifesto animation** (Kel, final 2026-12-29): one paragraph, plays once when it comes into view, at a reading pace. Words light up one by one; when it reaches "innovation beyond boundaries." each word is highlighted in white and goes bold. Nothing else is highlighted. Reduce motion shows the finished version.
 - **✅ The Campaigns soft line** (Kel, final 2026-12-29): "From idea to campaign. / Let's bring it to life."
 - **✅ The Fun soft line** (Kel, final 2026-12-29: "i like D"): "Got a wild idea? / Let's run with it."
-- **Proposed layout for The Fun (waiting for Kel's yes),** `?p=fun&new=1`, compared in `sketches/fun-before-after.html`: three covers fill the row, uncropped on pale blue (phones still swipe) · each piece has one title · the work on the left, Kel's write-up beside it · blue side arrows on the posters too. Words unchanged.
+- **✅ Layout for The Fun approved** (Kel, 2026-12-30: "I like the proposed options lets go with that"): three covers fill the row, uncropped on pale blue (phones still swipe) · each piece has one title · the work on the left, Kel's write-up beside it · blue side arrows on the posters too. Words unchanged. Earlier version: `?p=fun&new=0`.
+- **Small photo before the signature on inner pages** (Kel's idea, 2026-12-30: "move this right before My signature at top. where ill be putting my face"). Two placements waiting for Kel's pick: **A** in line with the signature, buttons below from the left edge (`?p=services&face=1`, Claude's pick) · **B** bigger, beside both the signature and the buttons (`?p=services&face=2`). Home is unchanged. The photo still opens The Individual.
 - **✅ The Individual soft line** (Kel, 2026-12-29): "Let's create!" (was "Let's talk… and create."). Kel marked the same button twice, once "remove" and once "switch to Let's create!"; the later note was followed, to confirm.
 - **✅ Manifesto speed** (Kel, 2026-12-29: "slow down the speed a little more"): 250 ms a word (was 190).
 - **✅ The Individual's last line** (Kel, 2026-12-29): "But for now, I'll let my work do the talking." (was "my words").
@@ -1702,6 +1703,7 @@ _Open for Kel: 1, 2, 3, or a mix._
  Section 7 gets rewritten when Kel approves the full look.
 
 ## Change Log
+- 2026-12-30: The Fun's layout approved; two placements for the small photo before the signature mocked up.
 - 2026-12-29: The Fun's button is "Let's run with it."; new layout for The Fun mocked up for review.
 - 2026-12-29: Services approved with the video on top; Campaigns button now "Let's bring it to life."; The Individual ends on "my work".
 - 2026-12-29: New soft lines for The Fun and The Individual; manifesto slower; Hosting video-on-top option mocked up.

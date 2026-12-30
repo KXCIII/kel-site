@@ -612,7 +612,7 @@
   let funView=(new URLSearchParams(location.search).get('fun')||'B').toUpperCase(); if(!'ABCD'.includes(funView)) funView='B'; // Kel picked B Shelf (2026-12-23); ?fun=A|C|D still shows the others
   const esc=t=>t.replace(/"/g,'&quot;');
   const media=(src,alt,cls)=>/\.mp4$/.test(src)?`<video class="${cls}" src="${src}" autoplay muted loop playsinline aria-label="${esc(alt)}"></video>`:`<img class="${cls}" src="${src}" alt="${esc(alt)}" loading="lazy">`;
-  const FN=new URLSearchParams(location.search).get('new')==='1'; if(FN) document.body.classList.add('fn'); // proposed The Fun layout, waiting for Kel's yes
+  const FN=new URLSearchParams(location.search).get('new')!=='0'; if(FN) document.body.classList.add('fn'); // approved The Fun layout (Kel, 2026-12-29); ?new=0 shows the earlier one
   const tile=f=>`<button class="ftile" data-fun="${f.id}">${FN?`<span class="stg">${media(f.cover,f.t,'cv')}</span>`:media(f.cover,f.t,'cv')}<span class="ft">${f.t}</span><span class="fl2">${f.line}</span></button>`;
   function renderFun(){
     const head=`<button class="close" data-close aria-label="Close and go back to the nucleus">Close</button><h1>${FN&&funItem?FUN.find(f=>f.id===funItem).t:'The Fun'}</h1>`;
@@ -825,6 +825,8 @@
 
   // ---------- Layout: the nucleus, or the dock when a topic is open ----------
   const P0={};
+  // proposed: the small photo sits before the signature (Kel, 2026-12-30). ?face=1 in line with it, ?face=2 bigger, beside the signature and the buttons
+  const FACE=+new URLSearchParams(location.search).get('face')||0, HEAD=document.querySelector('header'); if(FACE) document.body.classList.add('face','face-'+FACE);
   // The orbit: buttons travel all the way around the photo and pause while you point at one or Tab to it.
   // Wide screens glide without stopping (one turn in 64 s). Phones have no room beside the photo, so the buttons rest in four clear spots and move on one spot at a time.
   let orbit=0, speed=1, last=0;
@@ -841,13 +843,13 @@
     const dt=Math.min(.1,(t-last)/1000); last=t; speed+=((held()?0:1)-speed)*.12; if(!current&&!reduce) orbit+=dt*speed;
     if(current){
       web.style.minHeight=phone?'620px':'';
-      ease(P0,'cx',phone?28:52); ease(P0,'cy',phone?34:44);
+      ease(P0,'cx',FACE===2?(phone?52:76):FACE?(phone?36:56):phone?28:52); ease(P0,'cy',FACE===2?(phone?-4:-10):FACE?-HEAD.offsetHeight/2:phone?34:44);
       center.style.left=P0.cx+'px'; center.style.top=P0.cy+'px';
       // dock: the four nodes sit in one row at the bottom, spaced by their real widths so they never overlap
       // the four sections appear ONCE, in a row at the top next to the photo (they replace the menu)
       const ROW=[...NODES.slice(0,3),{el:indiv},NODES[3]]; // Services · Campaigns · The Fun · The Individual · Let's Talk (Kel: The Individual leads into Let's Talk)
       const ws=ROW.map(n=>n.el.querySelector('button').offsetWidth), sp=phone?5:14;
-      const left=phone?54:96, maxX=w-8, y0=phone?34:44, lineH=phone?32:44; let xx=left, line=0;
+      const left=FACE===2?(phone?102:148):FACE?(phone?12:24):phone?54:96, maxX=w-(FACE===1&&phone?60:8), y0=phone?34:44, lineH=phone?32:44; let xx=left, line=0;
       ROW.forEach((n,i)=>{ if(xx+ws[i]>maxX && xx>left){ line++; xx=left; } // wraps onto a second line when the screen is too narrow (phones)
         const x=ease(n,'px',xx+ws[i]/2), y=ease(n,'py',y0+line*lineH); xx+=ws[i]+sp; n.el.style.left=x+'px'; n.el.style.top=y+'px'; });
       panel.style.top = line ? (phone?70+line*lineH:86+line*lineH)+'px' : '';
@@ -956,7 +958,7 @@
     let c=Math.max(0,Math.min(C.length-1,+(q.get('color')??27)||0)), g=Math.max(1,Math.min(5,+q.get('sig')||5));
     const TALK=[], ON=['Light blue','Black','White outline','Mint','Yellow']; let o=Math.max(1,Math.min(5,+q.get('on')||3)); let k=Math.max(1,Math.min(2,+q.get('talk')||2));
     const SHOW=[27];
-    note.innerHTML='<div class="row"><span>Background:</span>'+SHOW.map(i=>`<button data-c="${i}"><span class="sw" data-c="${i}"></span>${i===27?'Solid blue (your pick)':C[i].replace(' solid','')}</button>`).join('')+'<span>The Fun:</span><a href="?p=fun">Today</a><a href="?p=fun&new=1">Proposed</a></div><div class="row">'+TALK.map((n,i)=>`<button data-t="${i+1}">${n}</button>`).join('')+'</div>';
+    note.innerHTML='<div class="row"><span>Background:</span>'+SHOW.map(i=>`<button data-c="${i}"><span class="sw" data-c="${i}"></span>${i===27?'Solid blue (your pick)':C[i].replace(' solid','')}</button>`).join('')+'<span>Photo:</span><a href="?p=services">Today</a><a href="?p=services&face=1">A</a><a href="?p=services&face=2">B</a></div><div class="row">'+TALK.map((n,i)=>`<button data-t="${i+1}">${n}</button>`).join('')+'</div>';
     const set=()=>{ const dark=!LIGHT.includes(c); B.dataset.c=c; B.dataset.sig=g; B.dataset.t=k; B.dataset.o=o; B.classList.toggle('solid',c>0); B.classList.toggle('flat',c>12); B.classList.toggle('fade',c>32); B.classList.toggle('dark',dark);
       note.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c?+b.dataset.c===c:b.dataset.o?+b.dataset.o===o:+b.dataset.t===k)); note.querySelectorAll('[data-t],.tl').forEach(b=>b.hidden=!dark); };
     note.addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; if(b.dataset.c) c=+b.dataset.c; else if(b.dataset.o) o=+b.dataset.o; else k=+b.dataset.t; set();

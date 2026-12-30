@@ -94,7 +94,7 @@
   .svc-proof .pill{margin-top:.7rem}
   .panel .langs{color:var(--mid);max-width:60ch}
   @media (prefers-reduced-motion:reduce){.pill{transition:none}.pill:hover{transform:none}}
-  body.on-talk .bar>.btn{visibility:hidden} /* on Let's Talk you're already there */
+  body.on-talk .bar>.btn{visibility:hidden} /* on Let’s Talk you're already there */
   .panel .end{margin-top:2rem;padding-top:1.4rem;border-top:1px solid var(--line);display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
   .panel .end .btn{margin-left:auto;padding:.4rem .9rem;font-size:.9rem}
   .panel .linkish{font:inherit;background:none;border:0;padding:0;text-decoration:underline;cursor:pointer;color:var(--ink)}
@@ -423,7 +423,7 @@
   <div class="bar">
     <a class="mark" href="home-wireframe.html" data-home aria-label="Kel Attabuatsi, home"><span class="sig" aria-hidden="true">Kel Attabuatsi</span></a>
     <button class="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
-    <nav id="menu"><a href="?p=services">Services</a><a href="?p=campaigns">The Campaigns</a><a href="?p=fun">The Fun</a><a href="?p=about">About</a><a href="?p=talk">Let's Talk</a></nav>
+    <nav id="menu"><a href="?p=services">Services</a><a href="?p=campaigns">The Campaigns</a><a href="?p=fun">The Fun</a><a href="?p=about">About</a><a href="?p=talk">Let’s Talk</a></nav>
   </div>
 </header>
 
@@ -479,45 +479,45 @@
   // ---------- Content (each topic shows only itself) ----------
   const SPEC=b=>`Spec campaign. Not affiliated with or produced for ${b}.`; // credits already sit in the facts row
   // one soft line per page, in Kel's voice (placeholder wording until Section 11); the header button is the one Book a call
-  const SOFT={campaigns:['From idea to campaign.','Let\'s bring it to life.'],playstation:['','Let\'s talk.'],tayst:['','Let\'s talk.'],
-              fun:['Got a wild idea?','Let\'s run with it.'],about:['','Let’s create!']};
+  const SOFT={campaigns:['From idea to campaign.','Let’s bring it to life.'],playstation:['','Let’s talk.'],tayst:['','Let’s talk.'],
+              fun:['Got a wild idea?','Let’s run with it.'],about:['','Let’s create!']};
   const YT='https://i.ytimg.com/vi/t_7AbjAEJAU/hqdefault.jpg';
   const PAGES={
     services:{t:'Services',custom:'services'},
-    campaigns:{t:'The Campaigns',l:'Ads, start to finish.',cards:[['playstation','PlayStation','2023 · OOH + Social + Print + Rebrand','"No changes. Just improvements."','previews/lg/ps-billboard.jpg'],['tayst','Tayst Coffee Roaster','2024 · OOH + Social + Partnership + Rebrand','"Don\'t give up your seat."','previews/lg/t-bus.jpg']],b:[]},
+    campaigns:{t:'The Campaigns',l:'Ads, start to finish.',cards:[['playstation','PlayStation','2023 · OOH + Social + Print + Rebrand','“No changes. Just improvements.”','previews/lg/ps-billboard.jpg'],['tayst','Tayst Coffee Roaster','2024 · OOH + Social + Partnership + Rebrand','“Don’t give up your seat.”','previews/lg/t-bus.jpg']],b:[]},
     playstation:{t:'PlayStation: Timelessly ahead.',facts:[['Client','PlayStation'],['Project style','OOH + Social + Print + Rebrand'],['Year','2023'],['Credits','Copywriter: Kelvin Attabuatsi · Creative Director: Aimee Hernandez']],
-      before:[['The context','Since the early \'90s, Sony has commanded the gaming industry. With fresh classics like Crash Bandicoot and Final Fantasy, PlayStation has entertained millions of people worldwide. With its fifth console, PlayStation showed us once again that innovation never goes out of style.'],
+      before:[['The context','Since the early ’90s, Sony has commanded the gaming industry. With fresh classics like Crash Bandicoot and Final Fantasy, PlayStation has entertained millions of people worldwide. With its fifth console, PlayStation showed us once again that innovation never goes out of style.'],
               ['The idea','This is what innovation is about. Aimee and I wanted to show how we see innovation, and we built the whole campaign on one motto: <strong>Innovation Beyond Boundaries.</strong> We brought it to life across print, OOH, and social, with one line that stretches across every product: <em>No changes. Just improvements.</em>'],
               ['The manifesto','<q><span class="m1">History has shown us that in order to survive, we must continue to reinvent ourselves. Evolution is hardcoded within our DNA and our products. Sony is seamlessly intertwined with the future of gaming.</span> <span class="m2">So while the competition attempts to close in, we branch out.</span> <span class="m3">That is the beauty of Sony Gaming: <mark>innovation beyond boundaries.</mark></span></q>']],
       after:[['The event: Run for your life with VR','<q>Come on and take fear to new heights! Will you survive? Take your chances with The Walking Dead: Saints &amp; Sinners VR. Rest in fear.</q> Sony sets up a VR gaming booth beside The Walking Dead maze at Universal Studios, so guests can play the soon-to-be-released <em>The Walking Dead: Saints &amp; Sinners</em> VR game before they walk into the maze.',[['previews/lg/ps-universal.jpg','Universal Studios × The Walking Dead VR','Event']]],
              ['Behind it','What started as a simple homework presentation in class led to a great friendship and the project you see today. Aimee and I both have an affinity for PlayStation.']],
       l:'',img:true,spec:true,next:['tayst','Next campaign: Tayst'],b:[
-      ['','Billboard: "No changes. Just improvements."','Out of home','','previews/lg/ps-billboard.jpg'],['','Magazine: "An extension of mankind."','Print','','previews/lg/ps-magazine.png'],
-      ['','Poster: "Sound you can feel."','Print','','previews/lg/ps-sound.jpg'],['','Poster: "Outpace evolution."','Print','','previews/lg/ps-evolution.jpg'],
-      ['','Billboard: "No changes. Just eye tracking."','Out of home','','previews/lg/ps-eye.jpg'],['','Billboard: "No changes. Just haptic feedback."','Out of home','','previews/lg/ps-haptic.jpg']]},
+      ['','Billboard: “No changes. Just improvements.”','Out of home','','previews/lg/ps-billboard.jpg'],['','Magazine: “An extension of mankind.”','Print','','previews/lg/ps-magazine.png'],
+      ['','Poster: “Sound you can feel.”','Print','','previews/lg/ps-sound.jpg'],['','Poster: “Outpace evolution.”','Print','','previews/lg/ps-evolution.jpg'],
+      ['','Billboard: “No changes. Just eye tracking.”','Out of home','','previews/lg/ps-eye.jpg'],['','Billboard: “No changes. Just haptic feedback.”','Out of home','','previews/lg/ps-haptic.jpg']]},
     tayst:{t:'Tayst: Genuine flavor, genuine product.',facts:[['Client','Tayst Coffee Roaster'],['Project style','OOH + Social + Partnership + Rebrand'],['Year','2024'],['Credits','Copywriter: Kelvin Attabuatsi · Creative Director: Aimee Hernandez']],
-      before:[['The context','Tayst\'s mission is clear: flavor for all to enjoy… sustainably. The company prides itself on delivering rich, ethically sourced coffee.'],
-              ['The thinking','A bold coffee deserves a bold rebrand campaign. Working on this one reminded me why I love advertising: the campaign changed with every meeting. At first, we focused on how people weren\'t being sustainable enough and needed to take more action in their everyday lives. Over time, we realized most people already know. Most try to do the right thing. They just need to be reminded, and guided.'],
+      before:[['The context','Tayst’s mission is clear: flavor for all to enjoy… sustainably. The company prides itself on delivering rich, ethically sourced coffee.'],
+              ['The thinking','A bold coffee deserves a bold rebrand campaign. Working on this one reminded me why I love advertising: the campaign changed with every meeting. At first, we focused on how people weren’t being sustainable enough and needed to take more action in their everyday lives. Over time, we realized most people already know. Most try to do the right thing. They just need to be reminded, and guided.'],
               ['The idea','<q><span class="m1">So how else would we do it than by respectfully calling them out?</span></q> The out-of-home ads, brought to life by Aimee Hernandez, tell people that if they have to make a choice, it should be Tayst. Every piece signs off the same way: <em>Fuel your fight.</em>']],
-      after:[['The partnerships','Exclusive partnerships with Patagonia and Ben &amp; Jerry\'s carry the message further, showing coffee lovers that Tayst is the ideal choice for drinking coffee ethically, while encouraging everyone to fuel their fight.',[['previews/lg/t-patagonia.jpg','Patagonia × Tayst','Partnership'],['previews/lg/t-bj.jpg','Ben & Jerry\'s × Tayst: "Compost Cocoa"','Partnership']]],
-             ['Compost Cocoa (Ben &amp; Jerry\'s × Tayst)','<q>From the mug to the pint… chocolate and coffee are reunited once again. With a twist. A twist so bold and brazen, we paired up with Tayst. For Mother Earth and the joy of your tayst buds. The mission is clear… save her!</q>',[['previews/lg/t-pint.jpg','Compost Cocoa pint','Packaging']]]],
+      after:[['The partnerships','Exclusive partnerships with Patagonia and Ben &amp; Jerry’s carry the message further, showing coffee lovers that Tayst is the ideal choice for drinking coffee ethically, while encouraging everyone to fuel their fight.',[['previews/lg/t-patagonia.jpg','Patagonia × Tayst','Partnership'],['previews/lg/t-bj.jpg','Ben & Jerry’s × Tayst: “Compost Cocoa”','Partnership']]],
+             ['Compost Cocoa (Ben &amp; Jerry’s × Tayst)','<q>From the mug to the pint… chocolate and coffee are reunited once again. With a twist. A twist so bold and brazen, we paired up with Tayst. For Mother Earth and the joy of your tayst buds. The mission is clear… save her!</q>',[['previews/lg/t-pint.jpg','Compost Cocoa pint','Packaging']]]],
       l:'',img:true,spec:true,next:['playstation','Next campaign: PlayStation'],b:[
-      ['','Bus shelter: "Don\'t give up your seat."','Out of home','','previews/lg/t-bus.jpg'],['','Subway: "Good people drink Tayst."','Out of home','','previews/lg/t-subway.jpg'],
-      ['','Sidewalk poster','Out of home','','previews/lg/t-sidewalk.jpg'],['','Shopping cart screen: "Bad people don’t return their carts."','Out of home','','previews/lg/t-cart.jpg'],['','Men\'s Health website banner','Digital','','previews/lg/t-menshealth.jpg']]},
+      ['','Bus shelter: “Don’t give up your seat.”','Out of home','','previews/lg/t-bus.jpg'],['','Subway: “Good people drink Tayst.”','Out of home','','previews/lg/t-subway.jpg'],
+      ['','Sidewalk poster','Out of home','','previews/lg/t-sidewalk.jpg'],['','Shopping cart screen: “Bad people don’t return their carts.”','Out of home','','previews/lg/t-cart.jpg'],['','Men’s Health website banner','Digital','','previews/lg/t-menshealth.jpg']]},
     fun:{t:'The Fun',l:'Quick ideas that keep the creative juices flowing.',img:true,spec:'Spec work. Not affiliated with or produced for these brands.',b:[
-      ['dove','Dove: "Yes, there\'s other flavors."','','','previews/lg/dove-animated.mp4',[['previews/lg/dove-1.png','Dove: "Yes, there\'s other flavors."'],['previews/lg/dove-3.png','Dove wrapper'],['previews/lg/dove-4.png','Dove wrapper']]],
+      ['dove','Dove: “Yes, there’s other flavors.”','','','previews/lg/dove-animated.mp4',[['previews/lg/dove-1.png','Dove: “Yes, there’s other flavors.”'],['previews/lg/dove-3.png','Dove wrapper'],['previews/lg/dove-4.png','Dove wrapper']]],
 ['tacobell','Taco Bell: The Sauce Packets','A sauce packet is the smallest ad surface there is. A few words, a couple of seconds to make a statement, and it either lands or it doesn’t. So I wrote one voice across all four heat levels, with each packet doing a different job. Mild plays with your head. “It’s only spicy if you believe it.” Hot wants you to think twice. “Let’s keep things mild.” Fire sends you to quench the heat. “This calls for a Baja Blast.” And Diablo doesn’t explain anything. It just dares you. “Yearn for the burn.”<span class="credit">Copywriter: Kelvin Attabuatsi</span>','','previews/lg/tb-packets.jpg',[['previews/lg/tb-mild.jpg','Mild: “It’s only spicy if you believe it.”'],['previews/lg/tb-hot.jpg','Hot: “Let’s keep things mild.”'],['previews/lg/tb-fire.jpg','Fire: “This calls for a Baja Blast.”'],['previews/lg/tb-diablo.jpg','Diablo: “Yearn for the burn.”']]],
-      ['ideas','Quick ideas: short spec lines and product copy (more incoming)'],['mic','On the Mic: Boiler Room LA: heds, starting at Kel\'s intro','','',YT]]},
+      ['ideas','Quick ideas: short spec lines and product copy (more incoming)'],['mic','On the Mic: Boiler Room LA: heds, starting at Kel’s intro','','',YT]]},
     about:{t:'Who says you can’t do it all?',b:[],
       bio:['I’m Kelvin (Kel) Attabuatsi, and I believe the best ideas are born when both sides of the brain collide. Creative and analytical. Each enhancing one another, making for stronger, smarter work.','This balance shapes my approach to every project, combining creativity with strategy to deliver results. So if you’re looking for innovative, thoughtful, and results-driven work, or a voice that can carry a room, I’m your person.','But for now, I’ll let my work do the talking.']},
-    talk:{t:'Let\'s Talk',l:'Pick a time to talk, or tell me about it in writing. Either way, I reply within one business day.',b:[['book','Book a call','A 20-minute video call. Pick a time that works (Calendly goes here).'],['inquiry','Send an inquiry','Sketch: nothing is sent yet. The form service gets picked with the host (Section 14).'],['email','Email or call','Email and phone go here (Kel to provide).']]},
+    talk:{t:'Let’s Talk',l:'Pick a time to talk, or tell me about it in writing. Either way, I reply within one business day.',b:[['book','Book a call','A 20-minute video call. Pick a time that works (Calendly goes here).'],['inquiry','Send an inquiry','Sketch: nothing is sent yet. The form service gets picked with the host (Section 14).'],['email','Email or call','Email and phone go here (Kel to provide).']]},
   };
   // Nodes, their options, and what each option previews on hover
   const NODES=[
     {id:'services',label:'Services',hint:'What you can hire me for',opts:[['Copywriting & Creative Concepts','services#copy',0,'Taglines, headlines, and campaign ideas people remember.'],['Content Creation','services#content',0,'Content for your channels, built around your brand.'],['Hosting / MC','services#hosting',0,'Events, stages, and live moments with energy.'],['Writing','services#writing',0,'Website words, bios, anything that needs to read right.']]},
-    {id:'campaigns',label:'The Campaigns',hint:'Ads, start to finish',opts:[['PlayStation','playstation','previews/playstation.jpg','"No changes. Just improvements."'],['Tayst','tayst','previews/tayst.jpg','"Don\'t give up your seat."']]},
-    {id:'fun',label:'The Fun',hint:'Spec work',opts:[['Dove wrappers','fun#dove','previews/dove.jpg','"Yes, there\'s other flavors."'],['Taco Bell packets','fun#tacobell','previews/tacobell.jpg','"Yearn for the burn."'],['Movie posters','fun#posters','previews/movies.jpg','"Home is never too far."']]},
-    {id:'talk',label:"Let's Talk",hint:'Book a quick intro call',action:true,opts:[['Book a call','talk#book',0,'A quick intro call. No pressure.'],['Send an inquiry','talk#inquiry',0,'Tell me about the project.'],['Email','talk#email',0,'Prefer email? That works too.']]},
+    {id:'campaigns',label:'The Campaigns',hint:'Ads, start to finish',opts:[['PlayStation','playstation','previews/playstation.jpg','“No changes. Just improvements.”'],['Tayst','tayst','previews/tayst.jpg','“Don’t give up your seat.”']]},
+    {id:'fun',label:'The Fun',hint:'Spec work',opts:[['Dove wrappers','fun#dove','previews/dove.jpg','“Yes, there’s other flavors.”'],['Taco Bell packets','fun#tacobell','previews/tacobell.jpg','“Yearn for the burn.”'],['Movie posters','fun#posters','previews/movies.jpg','“Home is never too far.”']]},
+    {id:'talk',label:"Let’s Talk",hint:'Book a quick intro call',action:true,opts:[['Book a call','talk#book',0,'A quick intro call. No pressure.'],['Send an inquiry','talk#inquiry',0,'Tell me about the project.'],['Email','talk#email',0,'Prefer email? That works too.']]},
   ];
   const ANG=[-62,18,138,212];
 
@@ -564,9 +564,9 @@
       :img?`<figure class="svc-proof">${go?`<button class="proof" data-go="${go}">`:'<div class="proof">'}<img src="${img==='__YT__'?YT:img}" alt="${cap}">${go?'</button>':'</div>'}<figcaption>${cap}</figcaption>${go?`<button class="pill" data-go="${go}">See the full campaign</button>`:''}</figure>`
                     :''; // no proof yet: the written offer stands on its own
     if(SVD){ const li=t=>`<ul>${t.split(' · ').map(x=>`<li>${x}</li>`).join('')}</ul>`; // Kel's line in the original style, the two lists side by side, then the proof uncropped
-      return `<h2>${name}</h2><p class="svc-what">${what}</p>${SVT&&go==='__play__'?proof:''}<div class="sv-two"><div><h3>Who it's for</h3>${li(who)}</div><div><h3>What you get</h3>${li(get)}</div></div>${SVT?'':proof}`; }
+      return `<h2>${name}</h2><p class="svc-what">${what}</p>${SVT&&go==='__play__'?proof:''}<div class="sv-two"><div><h3>Who it’s for</h3>${li(who)}</div><div><h3>What you get</h3>${li(get)}</div></div>${SVT?'':proof}`; }
     return `<h2>${name}</h2><p class="svc-what">${what}</p>${proof}
-      <dl><dt>Who it's for</dt><dd>${who}</dd><dt>What you get</dt><dd>${get}</dd></dl>`;
+      <dl><dt>Who it’s for</dt><dd>${who}</dd><dt>What you get</dt><dd>${get}</dd></dl>`;
   }
   function selectSvc(i){
     const tabs=[...panel.querySelectorAll('.svc-tab')], d=panel.querySelector('.svc-detail'); if(!d) return;
@@ -577,7 +577,7 @@
     const pl=e.target.closest('[data-play]'); if(pl){ pl.outerHTML=`<div class="proof"><iframe src="https://www.youtube-nocookie.com/embed/${pl.dataset.play}?autoplay=1&rel=0" title="Boiler Room LA: heds" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen style="width:100%;aspect-ratio:16/9;border:0;display:block"></iframe></div>`; }});
   function renderServices(){
     const SV=[
-      ['copy','Copywriting & Creative Concepts','This is where I bring words to life with the ideas to execute them: taglines, headlines, campaign concepts, ads that people actually remember.','Small businesses launching or refreshing · brands with a campaign to land','Taglines, headlines, and names · a full campaign idea with sample ads · copy for ads, posters, billboards, and social','previews/lg/ps-billboard.jpg','PlayStation: "No changes. Just improvements."','playstation'],
+      ['copy','Copywriting & Creative Concepts','This is where I bring words to life with the ideas to execute them: taglines, headlines, campaign concepts, ads that people actually remember.','Small businesses launching or refreshing · brands with a campaign to land','Taglines, headlines, and names · a full campaign idea with sample ads · copy for ads, posters, billboards, and social','previews/lg/ps-billboard.jpg','PlayStation: “No changes. Just improvements.”','playstation'],
       ['content','Content Creation','Social content built around your brand, so you post with a point of view instead of just posting.','Local businesses and creators who want to show up consistently','Content ideas + scripts · captions · a simple posting plan','','Examples coming soon',''],
       ['hosting','Hosting / MC','Whether it’s an event, a launch, a show, or a night out, I know how to bring a group together for a night to remember.','Music events and nightlife · brand launches and pop-ups · private events and celebrations','A host who keeps the night moving · input on the run of show · a quick prep call beforehand','__YT__','Boiler Room LA: heds · click to play','__play__'],
       ['writing','Writing','Websites, speeches, scripts. If it has to land, I’ll make sure it does.','Small businesses and individuals who need their words sharpened','Writing from scratch · edits of what you already have','','',''],
@@ -590,7 +590,7 @@
         <div class="svc-list" role="tablist" aria-label="Services">${list}</div>
         <div class="svc-detail" role="tabpanel" aria-live="polite">${svcDetail(SV[0])}</div>
       </div>
-      <p class="soft">Not sure which one fits? <button class="pill" data-go="talk#book">That's what the call is for.</button></p>`;
+      <p class="soft">Not sure which one fits? <button class="pill" data-go="talk#book">That’s what the call is for.</button></p>`;
   }
 
   // ---------- The Fun: items, four layout options, one item view ----------
@@ -657,9 +657,9 @@
     const sp=e.target.closest('[data-spot]'); if(sp){ window.__funSpot=+sp.dataset.spot; panel.querySelectorAll('[data-spot]').forEach(b=>b.setAttribute('aria-selected',b===sp)); panel.querySelector('.fun-spot-wrap').innerHTML=spot(window.__funSpot); return; }
     const f=e.target.closest('[data-fun]'); if(f){ openTopic('fun'+(f.dataset.fun?'#'+f.dataset.fun:'')); }
   });
-  // Let's Talk (Section 10): two subsections, Book a call and Send an inquiry, switched in place (like Services)
-  // ?lt=1: proposed (waiting for Kel's yes): same page and words, with How I work and the direct line beside the calendar or form
-  const LT=new URLSearchParams(location.search).get('lt')==='1'; if(LT) document.body.classList.add('lt');
+  // Let’s Talk (Section 10): two subsections, Book a call and Send an inquiry, switched in place (like Services)
+  // Approved by Kel 2026-12-29: How I work and the direct line sit beside the calendar or form. ?lt=0 shows the earlier layout
+  const LT=new URLSearchParams(location.search).get('lt')!=='0'; if(LT) document.body.classList.add('lt');
   const sampleCal=()=>`<div class="cal-ex"><p><b>Example only.</b> Your Calendly calendar goes here.</p><div aria-hidden="true"><b class="mo">January 2027</b><div class="grid">${['S','M','T','W','T','F','S'].map(d=>`<i>${d}</i>`).join('')}${'<span></span>'.repeat(5)}${Array.from({length:31},(_,i)=>`<span class="${[0,6].includes((i+5)%7)?'':'ok'}">${i+1}</span>`).join('')}</div></div></div>`;
   function renderTalk(){
     const tabs=[['book','Book a call'],['inquiry','Send an inquiry']];
@@ -670,7 +670,7 @@
         <div id="talk-panel" class="talk-panel" role="tabpanel">${talkBody('book')}</div></div>
       <aside>${howWork()}<p class="talk-direct">Prefer email or a quick call?<br><span class="ph">Email · Phone (Kel to provide)</span></p></aside></div>`;
     return `<button class="close" data-close aria-label="Close and go back to the nucleus">Close</button>
-      <h1>Let's Talk</h1><p class="lede">${PAGES.talk.l}</p>
+      <h1>Let’s Talk</h1><p class="lede">${PAGES.talk.l}</p>
       <div class="talk-tabs" role="tablist" aria-label="How to reach me">${tabs.map(([id,t],i)=>`<button class="talk-tab" role="tab" id="b-${id}" data-talk="${id}" aria-selected="${i===0}" aria-controls="talk-panel">${t}</button>`).join('')}</div>
       <div id="talk-panel" class="talk-panel" role="tabpanel">${talkBody('book')}</div>
       <p class="talk-direct">Prefer email or a quick call? <span class="ph">Email · Phone (Kel to provide)</span></p>
@@ -705,7 +705,7 @@
   if(reduce) new MutationObserver(()=>panel.querySelectorAll('video[autoplay]').forEach(v=>{ v.removeAttribute('autoplay'); v.pause(); })).observe(panel,{childList:true,subtree:true});
   new MutationObserver(()=>{ panel.querySelectorAll('.inq input[type=date]').forEach(i=>{ if(!i.min) i.min=today(); }); }).observe(panel,{childList:true,subtree:true});
   panel.addEventListener('input',e=>{ const f=e.target.closest('.inq'); if(f) f.querySelector('.inq-err').hidden=true; });
-  // How I work: lives on Let's Talk (what happens after you reach out)
+  // How I work: lives on Let’s Talk (what happens after you reach out)
   const STEPS=[['Talk','A quick intro call. You tell me what you need, I ask the questions that matter.'],['Ideas','I come back with directions, not one guess. We pick together and sharpen it.'],['Make it work','Final copy, content, or the night itself, delivered and ready to use. Need a tweak later? I’m a message away.']];
   const howWork=()=>`<h2 class="how-title" id="b-how">How I work</h2><ol class="flow">${STEPS.map(([h,p])=>`<li><b>${h}</b><span>${p}</span></li>`).join('')}</ol>`;
   document.body.classList.add('cs'); // approved case study layout (Kel, 2026-12-28)
@@ -731,7 +731,7 @@
       ? `<div class="block" ${id?`id="b-${id}"`:''}>${img?`<button class="img zoom" data-zoom="${img}" data-cap="${h.replace(/"/g,'&quot;')}" aria-label="Expand: ${h.replace(/"/g,'&quot;')}">${/\.mp4$/.test(img)?`<video src="${img}" autoplay muted loop playsinline aria-label="${h.replace(/"/g,'&quot;')}"></video>`:`<img src="${img}" alt="${h.replace(/"/g,'&quot;')}" loading="lazy">`}</button>`:`<div class="img">${h}</div>`}${more(x)}<div class="cap">${img?h:(p||'')}${x?` · ${x.length+1} pieces, click to see them all`:''}</div>${img&&p?`<p class="wu">${p}</p>`:''}</div>`
       : `<div class="block" ${id?`id="b-${id}"`:''}><h2>${go?`<button class="linkish" data-go="${go}">${h}</button>`:h}</h2><p>${p}</p>${id==='inquiry'?inquiryForm():''}</div>`).join('');
     const story=arr=>(arr||[]).map(([h,p,art])=>art?`<section class="story fl with-art${art.length>1?' two':''}"><div class="story-text"><h2>${h}</h2><p>${p}</p></div><div class="story-art">${art.map(([im,c,kind])=>`<figure>${zoomBtn(im,c)}<figcaption>${kind?`<span class="kind">${kind}</span>`:''}${c}</figcaption></figure>`).join('')}</div></section>`:`<section class="story fl"><h2>${h}</h2><p>${p}</p></section>`).join('');
-    const facts=P.facts?`<dl class="facts">${P.facts.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`:'';
+    const facts=P.facts?`<dl class="facts">${P.facts.map(([k,v])=>`<div><dt>${k}</dt><dd>${v.replace(' · ','<br>')}</dd></div>`).join('')}</dl>`:'';
     if(D){ const L=P.b.find(b=>b[4]), [ctx,idea,man]=P.before; // same words, new layout: lead picture beside the title, story in two columns, manifesto as a blue moment
       return `<button class="close" data-close aria-label="Close and go back to the nucleus">Close</button>
       <div class="d-open"><div><h1>${P.t.replace(": ",": <br>").replace("flavor, ","flavor, <br>")}</h1>${facts}</div><figure>${zoomBtn(L[4],L[1])}<figcaption>${L[2]?`<span class="kind">${L[2]}</span>`:''}${L[1]}</figcaption></figure></div>
@@ -862,7 +862,7 @@
       center.style.left=P0.cx+'px'; center.style.top=P0.cy+'px';
       // dock: the four nodes sit in one row at the bottom, spaced by their real widths so they never overlap
       // the four sections appear ONCE, in a row at the top next to the photo (they replace the menu)
-      const ROW=[...NODES.slice(0,3),{el:indiv},NODES[3]]; // Services · Campaigns · The Fun · The Individual · Let's Talk (Kel: The Individual leads into Let's Talk)
+      const ROW=[...NODES.slice(0,3),{el:indiv},NODES[3]]; // Services · Campaigns · The Fun · The Individual · Let’s Talk (Kel: The Individual leads into Let’s Talk)
       const ws=ROW.map(n=>n.el.querySelector('button').offsetWidth), sp=phone?5:14;
       const left=FACE===2?(phone?102:148):FACE?(phone?12:24):phone?54:96, maxX=w-(FACE===1&&phone?60:8), y0=phone?34:44, lineH=phone?32:44; let xx=left, line=0;
       ROW.forEach((n,i)=>{ if(xx+ws[i]>maxX && xx>left){ line++; xx=left; } // wraps onto a second line when the screen is too narrow (phones)
@@ -973,7 +973,7 @@
     let c=Math.max(0,Math.min(C.length-1,+(q.get('color')??27)||0)), g=Math.max(1,Math.min(5,+q.get('sig')||5));
     const TALK=[], ON=['Light blue','Black','White outline','Mint','Yellow']; let o=Math.max(1,Math.min(5,+q.get('on')||3)); let k=Math.max(1,Math.min(2,+q.get('talk')||2));
     const SHOW=[27];
-    note.innerHTML='<div class="row"><span>Background:</span>'+SHOW.map(i=>`<button data-c="${i}"><span class="sw" data-c="${i}"></span>${i===27?'Solid blue (your pick)':C[i].replace(' solid','')}</button>`).join('')+'<span>Let’s Talk:</span><a href="?p=talk">Today</a><a href="?p=talk&lt=1">Proposed</a></div><div class="row">'+TALK.map((n,i)=>`<button data-t="${i+1}">${n}</button>`).join('')+'</div>';
+    note.innerHTML='<div class="row"><span>Background:</span>'+SHOW.map(i=>`<button data-c="${i}"><span class="sw" data-c="${i}"></span>${i===27?'Solid blue (your pick)':C[i].replace(' solid','')}</button>`).join('')+'</div><div class="row">'+TALK.map((n,i)=>`<button data-t="${i+1}">${n}</button>`).join('')+'</div>';
     const set=()=>{ const dark=!LIGHT.includes(c); B.dataset.c=c; B.dataset.sig=g; B.dataset.t=k; B.dataset.o=o; B.classList.toggle('solid',c>0); B.classList.toggle('flat',c>12); B.classList.toggle('fade',c>32); B.classList.toggle('dark',dark);
       note.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c?+b.dataset.c===c:b.dataset.o?+b.dataset.o===o:+b.dataset.t===k)); note.querySelectorAll('[data-t],.tl').forEach(b=>b.hidden=!dark); };
     note.addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; if(b.dataset.c) c=+b.dataset.c; else if(b.dataset.o) o=+b.dataset.o; else k=+b.dataset.t; set();

@@ -266,7 +266,7 @@ body.v9.panel-C .slide img,body.v9.panel-C .slide video{height:min(640px,64vh)}
 .ind-2 .ind-photo{border-radius:22px;height:min(520px,58vh)}
 @media (max-width:700px){.ind.ind-1,.ind.ind-2{grid-template-columns:minmax(0,1fr);gap:1.4rem}.ind .ind-photo{order:-1;height:220px}.ind-1 .ind-photo{width:180px;margin:0}.v9 .panel .ind h1{font-size:2.2rem}}
 
-/* Proposed Let's Talk (?p=talk&lt=1, waiting for Kel's yes) */
+/* Let's Talk (approved by Kel 2026-12-29) */
 .lt .lede{max-width:none}
 .lt-grid{display:grid;grid-template-columns:minmax(0,1fr) 290px;column-gap:5rem;margin-top:1.6rem;align-items:start}
 .lt .lt-grid .talk-tabs{margin-top:0}

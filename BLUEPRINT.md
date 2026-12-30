@@ -50,7 +50,7 @@ _Everything still to review, finish, or revisit, sorted by section. Checked at t
 | | Fix the Universal event copy typos | To complete | Build |
 | | Compress the large files (29 MB PNG, 26 MB GIF → video) | To complete | Build |
 | **4. Site map** | Book-a-call level: revisit A vs. B vs. middle ground | To revisit | End review |
-| **8. Imagery** | A picture on The Individual (About) page, e.g. the new headshot or a candid shot: look into it later (Kel, 2026-12-24) | Revisit | When the new photo arrives |
+| **8. Imagery** | The Individual: the spot for Kel's photo is set (right side, 2026-12-29). Add the real photo and check the crop | Revisit | When the new photo arrives |
 | **8. Imagery** | Retest the small photo by the signature with the official photo (Kel, 2026-12-29); compare with the bigger option, `?face=2` | Revisit | When the new photo arrives |
 | **10. Functionality** | Business email: Gmail as is / forward from the name domain / buy workwithktoday.com; phone: Google Voice or personal | Kel's call | Before build |
 | **10. Functionality** | Kel sets up Calendly (free): one 20-min video intro call; Claude embeds it at build | To complete | Before build |
@@ -1691,7 +1691,7 @@ _Open for Kel: 1, 2, 3, or a mix._
 - **✅ The Fun soft line** (Kel, final 2026-12-29: "i like D"): "Got a wild idea? / Let's run with it."
 - **✅ Layout for The Fun approved** (Kel, 2026-12-29: "I like the proposed options lets go with that"): three covers fill the row, uncropped on pale blue (phones still swipe) · each piece has one title · the work on the left, Kel's write-up beside it · blue side arrows on the posters too. Words unchanged. Earlier version: `?p=fun&new=0`.
 - **✅ Small photo before the signature on inner pages** (Kel, 2026-12-29: "by signature works best but we can retest once i have the official photo"): the circle sits in line with the signature and still opens The Individual; the buttons start at the left edge below. Home is unchanged. The bigger option stays at `?p=services&face=2`. **Retest with the official photo.**
-- **The Individual layout** (waiting for Kel's pick, 2026-12-29), same words in both, headline larger, the last line larger with the button right under it: **A** words left, photo right in the Home arch (`?p=about&ind=1`, Claude's pick) · **B** big photo left, words right (`?p=about&ind=2`). On phones the photo comes first in both.
+- **✅ The Individual layout** (Kel, 2026-12-29: "what i have already with the addition of the photo on the right side makes the most sense. A feels a bit too crammed"): the original page, words and sizes unchanged, with Kel's photo on the right in the Home arch. On phones the photo sits after the words, above "Let's create!". Passed on: `?p=about&ind=1` and `&ind=2`. Check again with the real photo.
 - **✅ The Individual soft line** (Kel, 2026-12-29): "Let's create!" (was "Let's talk… and create."). Kel marked the same button twice, once "remove" and once "switch to Let's create!"; the later note was followed, to confirm.
 - **✅ Manifesto speed** (Kel, 2026-12-29: "slow down the speed a little more"): 250 ms a word (was 190).
 - **✅ The Individual's last line** (Kel, 2026-12-29): "But for now, I'll let my work do the talking." (was "my words").
@@ -1705,6 +1705,7 @@ _Open for Kel: 1, 2, 3, or a mix._
  Section 7 gets rewritten when Kel approves the full look.
 
 ## Change Log
+- 2026-12-29: The Individual: original page kept, photo added on the right.
 - 2026-12-29: Small photo goes by the signature (retest with the official photo); two layouts for The Individual mocked up.
 - 2026-12-29: The Fun's layout approved; two placements for the small photo before the signature mocked up.
 - 2026-12-29: The Fun's button is "Let's run with it."; new layout for The Fun mocked up for review.
